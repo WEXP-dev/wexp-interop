@@ -1,6 +1,6 @@
 {
  "wexp-work/interop/gruszka-decision-receipts-v3-001/mapping-1": {
-  "relation_tokens": [],
+  "relation_tokens": ["declared-actor-id-distinct", "expected-public-key-distinct", "policy-permits-executor-attestation"],
   "scope_names": [],
   "tokens": {}
  }

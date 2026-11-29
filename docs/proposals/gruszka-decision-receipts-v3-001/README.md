@@ -1,9 +1,13 @@
-# Gruszka decision receipts -11: V3 mapping to Core-02: local proposal
+# Decision Receipts −12, V3 mapping to WEXP Core −02
 
 **Track: open. Status: PROPOSAL, not a published package.** The mapping, the expectations, the runs and the result are public. The result row and the attribution are agreed with the author of the external format before anything here is described as a result. Nothing here states that the external format conforms or does not conform to WEXP Core.
 
 Opened from interoperability check [WEXP-dev/interop-test-lab#43](https://github.com/WEXP-dev/interop-test-lab/issues/43).
 
+
+The six proposed cases and their expected results are in [MAPPING.md](MAPPING.md). Each expected result has all twenty Core §8.5 components. No freeze or Core run has taken place. [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) collects the readings for author review. [FIELDS.md](FIELDS.md) accounts for the source fields and byte changes.
+
+[Source checks](SOURCE-CHECKS.md) give the November 24 historical record, the November 29 byte comparison and the source verifier commands. The source verifier and the Core appraisers have separate roles.
 
 ## Steps, in order
 
