@@ -1,0 +1,42 @@
+name: External replay of Zhao r12
+
+on:
+  push:
+    branches: [replay/zhao-r12-20261204]
+    paths:
+      - docs/reproductions/zhao-r12-2026-12-04/SOURCE.json
+      - docs/reproductions/zhao-r12-2026-12-04/replay.py
+      - .github/workflows/zhao-r12-external-replay.yml
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact preparation commit
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Replay the exact archive and retain separate command outcomes
+        run: python docs/reproductions/zhao-r12-2026-12-04/replay.py --output "$RUNNER_TEMP/zhao-r12-replay"
+      - name: Retain the actual observations
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: zhao-r12-external-replay
+          path: |
+            ${{ runner.temp }}/zhao-r12-replay/*.json
+            ${{ runner.temp }}/zhao-r12-replay/*.log
+            ${{ runner.temp }}/zhao-r12-replay/network.trace
+          if-no-files-found: error
