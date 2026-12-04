@@ -1,0 +1,46 @@
+{
+ "what": "replay receipt for interop-kit-cose, written by receipt.py",
+ "when_utc": "2026-12-04T18:08:07Z",
+ "host": "f73b8b513395",
+ "os": "Linux 6.18.64 x86_64",
+ "python": "3.12.16",
+ "node": "v24.22.3",
+ "kit_sha256sums_all_ok": true,
+ "layers": {
+  "vectors": {
+   "report": "out_vectors.json",
+   "report_sha256": "0a93d4d5ab2b6d6a841b7655dc71c3f9b6c7a104467c42cb4d47efa59cd8ea6c",
+   "cases": 288,
+   "pass": 288,
+   "fail": 0
+  },
+  "vectors-scitt-cose": {
+   "report": "out_scitt.json",
+   "report_sha256": "08147ba285d424fec5a464889063c7f4f528dae7ebf721a22351fddf1c4ef3b9",
+   "cases": 27,
+   "pass": 26,
+   "fail": 1
+  },
+  "vectors-admission": {
+   "report": "out_admission.json",
+   "report_sha256": "0142bb6ff8105e06deaaa169119e549732ac90f4c3d96e191abb765b06812bfa",
+   "cases": 22,
+   "pass": 22,
+   "fail": 0
+  },
+  "vectors-admission-node": {
+   "report": "out_admission_node.json",
+   "report_sha256": "de750a52b759c2411f32401944e1c7dc8d48fcc620ecf867a4fe7ea2f7070e24",
+   "cases": 22,
+   "pass": 22,
+   "fail": 0
+  }
+ },
+ "verify_frozen": {
+  "exit": 0,
+  "stdout_tail": "matches the frozen expectations: 4 layers, vectors 288/288, vectors-scitt-cose 26/27, vectors-admission 22/22, vectors-admission-node 22/22"
+ },
+ "relationship_to_repo": "External replay for Mikhail Sergeev, maintainer of WEXP check; Zhao previously contributed a replay there. Not an author of this kit.",
+ "note": "Unchanged r12 run.sh replayed with bundled wheels and PIP_NO_INDEX=1. Receipt and frozen comparison invoked separately after preserving the original command's outputs. Known expectations; no independent implementation or endorsement claimed.",
+ "not_claimed": "This file records a run. It does not claim independence, blindness or endorsement; those are the operator's words, not this script's."
+}

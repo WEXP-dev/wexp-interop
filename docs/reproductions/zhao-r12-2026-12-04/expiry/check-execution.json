@@ -1,0 +1,18 @@
+{
+  "executed_at_utc": "2026-12-04T18:03:59.244219+00:00",
+  "normal_command": "python check_expiry_bytes.py > expiry-byte-report.json",
+  "normal_exit_code": 0,
+  "python": "3.12.16",
+  "script_sha256": "0919370fd1fc551ae4f8bace4aeca89636f434f2366e0b3a8f067931d6334ea3",
+  "report_sha256": "58baf82a20546c29bf9164c7f26ebf147de2a62c28e316459187fdc326a33c73",
+  "controls": [
+    {
+      "control": "append one newline to a temporary copy of the cited fixture",
+      "source_corpus_changed": false,
+      "exit_code": 1,
+      "stdout_bytes": 0,
+      "stderr_last_line": "ValueError: pinned input digest mismatch: corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "expected_rejection_observed": true
+    }
+  ]
+}

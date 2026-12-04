@@ -1,0 +1,87 @@
+{
+  "review_status": "PASS",
+  "review_scope": "Historical record PR #7 and the corrected replay commands; no independent implementation or historical-execution validation.",
+  "reviewed_head": "94db3b501c49c0e17d159a41c83c4a40ea067227",
+  "read_only_review": true,
+  "external_publication_performed": false,
+  "merge_performed": false,
+  "actual_pins": {
+    "WEXP-dev/wexp-check": "cfe458b5f90c0a95ad1723b7a0dbba1b8d834fae",
+    "WEXP-dev/wexp-ref": "56289024c9ee748111f1f1d4f42728ffe04d8d69",
+    "WEXP-dev/wexp-vectors": "edd67056873502a2c3cecf5dd2b8db71271c2f57"
+  },
+  "unit_tests": {
+    "total": 37,
+    "result": "OK"
+  },
+  "driver_exit_code": 0,
+  "counts": {
+    "WEXP-CORE-02-VECTORS-001": {
+      "case_count": 89,
+      "equals_expected": 89,
+      "equals_ref": 89,
+      "ref_equals_expected": 89,
+      "corpus_sha256": "d5d2c9d54185f04ac59ac2b5642853a6ebd00c3d28a3239d62682186f5df323f"
+    },
+    "WEXP-CORE-02-VECTORS-002": {
+      "case_count": 35,
+      "equals_expected": 35,
+      "equals_ref": 35,
+      "ref_equals_expected": 35,
+      "corpus_sha256": "9e301333bfdaa4a96068fe44adc0cde3f8eb63bc08f77f164d1d568f609a8bc0"
+    }
+  },
+  "whole_sets_equal_zhao_record": true,
+  "whole_sets_equal_repository_baseline": true,
+  "replayed_vs_zhao_top_level_differences": [
+    "python"
+  ],
+  "zhao_vs_repository_baseline_top_level_differences": [
+    "engines",
+    "python"
+  ],
+  "python": {
+    "replay": "3.12.16",
+    "zhao": "3.12.11",
+    "repository_baseline": "3.12.13"
+  },
+  "engines": {
+    "wexp_check": "wexp_check/__init__.py",
+    "wexp_ref": "wexp_ref/core02/appraiser.py"
+  },
+  "findings": [
+    {
+      "id": "directories-and-command-provenance",
+      "status": "resolved",
+      "detail": "working_directory and layout are explicit; commands_as_run is separated from commands_for_a_replay and the added explicit checkout is identified as a replay instruction."
+    },
+    {
+      "id": "comparison-source",
+      "status": "resolved",
+      "detail": "comparison.json engine fields are module-relative; stdout contains absolute imported paths. Historical comparison.json is unchanged, and size/SHA-256 match RUN-METADATA.json."
+    },
+    {
+      "id": "readme-digest",
+      "status": "verified",
+      "detail": "README is 3336 bytes and sha256 f7d8e9475ed30d48b092d9b735e2d96e79b9b631b1cc5a9c2607ba8373a0363c."
+    },
+    {
+      "id": "pasted-replay-block",
+      "status": "verified",
+      "detail": "Exact six commands extracted from commands_for_a_replay ran with bash -e from a clean /tmp/wexp-replay directory on Linux/Python 3.12.16. No command content or pin was changed."
+    }
+  ],
+  "limits": [
+    "This is a new maintainer-side replay of public implementations and public expectations, not a new independent implementation.",
+    "The fresh replay establishes present reproducibility of the specified instructions; it does not independently establish what happened on 19 November.",
+    "No GitHub Actions run was created for this historical replay.",
+    "No SCITT registration or negative control was repeated."
+  ],
+  "sources": [
+    "https://github.com/WEXP-dev/wexp-check/pull/7",
+    "https://github.com/WEXP-dev/wexp-check/commit/94db3b501c49c0e17d159a41c83c4a40ea067227",
+    "https://github.com/WEXP-dev/wexp-check/pull/7#issuecomment-7057779998",
+    "https://github.com/WEXP-dev/wexp-check/pull/7#issuecomment-7119959290"
+  ],
+  "completed_at": "2026-12-04T18:00:29.257563+00:00"
+}

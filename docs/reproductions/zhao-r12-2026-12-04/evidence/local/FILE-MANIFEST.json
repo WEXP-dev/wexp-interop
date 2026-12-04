@@ -1,0 +1,147 @@
+[
+  {
+    "path": "RESULT.json",
+    "sha256": "7587f557055304964f2ffef9f116e897a8b3d30418dbae4ff3fef83e5fe44ead",
+    "bytes": 3134
+  },
+  {
+    "path": "SOURCE.json",
+    "sha256": "c6e7532bba8cd979e309d11fbd54fcc0dc655c40473e66d00f7d70c829aec2c7",
+    "bytes": 1149
+  },
+  {
+    "path": "after-original-command.json",
+    "sha256": "a0bb08741e2e1434a6cc587c5f536e78123e0f3f08c143c68ae65e7dd5a77ccc",
+    "bytes": 922
+  },
+  {
+    "path": "archive-identity.json",
+    "sha256": "b0286a181ebfd1b1151a76e861c102558b09acb74b24b536a7cc60c9f742bc7c",
+    "bytes": 290
+  },
+  {
+    "path": "environment.json",
+    "sha256": "2fce6fa9baf2a933835869766f0726336ea65ad1f5579b2f50ee6338e69dd18d",
+    "bytes": 1762
+  },
+  {
+    "path": "input-hashes-after.json",
+    "sha256": "635b93d634fdd90188eff1f7351032989f9d43de8334a1066f361020b9c8ad35",
+    "bytes": 10607
+  },
+  {
+    "path": "input-hashes-before.json",
+    "sha256": "635b93d634fdd90188eff1f7351032989f9d43de8334a1066f361020b9c8ad35",
+    "bytes": 10607
+  },
+  {
+    "path": "interop-kit-cose-r12.zip",
+    "sha256": "38687eeb9288e17f385c548fefee80bfd5164c285a200cc314ff32e4ecd178f1",
+    "bytes": 19951654
+  },
+  {
+    "path": "network-observation.json",
+    "sha256": "3a9f8fc044355a1cad40e84c3701227919e3e85f44319056334e2f4257ea984c",
+    "bytes": 88
+  },
+  {
+    "path": "original-out_admission.json",
+    "sha256": "0142bb6ff8105e06deaaa169119e549732ac90f4c3d96e191abb765b06812bfa",
+    "bytes": 9167
+  },
+  {
+    "path": "original-out_admission_node.json",
+    "sha256": "de750a52b759c2411f32401944e1c7dc8d48fcc620ecf867a4fe7ea2f7070e24",
+    "bytes": 9037
+  },
+  {
+    "path": "original-out_scitt.json",
+    "sha256": "08147ba285d424fec5a464889063c7f4f528dae7ebf721a22351fddf1c4ef3b9",
+    "bytes": 31932
+  },
+  {
+    "path": "original-out_vectors.json",
+    "sha256": "0a93d4d5ab2b6d6a841b7655dc71c3f9b6c7a104467c42cb4d47efa59cd8ea6c",
+    "bytes": 305564
+  },
+  {
+    "path": "original-run.command.json",
+    "sha256": "cbf401d2c0ebf96b4161588d14a005a5764b22a975b8f675a812e66ede748fb5",
+    "bytes": 323
+  },
+  {
+    "path": "original-run.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "original-run.stdout.log",
+    "sha256": "35b3c8a6e153dc56e0af579eb7c2f5439a033cc08f2af5e39e80dc755521cd80",
+    "bytes": 1697
+  },
+  {
+    "path": "out_admission.json",
+    "sha256": "0142bb6ff8105e06deaaa169119e549732ac90f4c3d96e191abb765b06812bfa",
+    "bytes": 9167
+  },
+  {
+    "path": "out_admission_node.json",
+    "sha256": "de750a52b759c2411f32401944e1c7dc8d48fcc620ecf867a4fe7ea2f7070e24",
+    "bytes": 9037
+  },
+  {
+    "path": "out_scitt.json",
+    "sha256": "08147ba285d424fec5a464889063c7f4f528dae7ebf721a22351fddf1c4ef3b9",
+    "bytes": 31932
+  },
+  {
+    "path": "out_vectors.json",
+    "sha256": "0a93d4d5ab2b6d6a841b7655dc71c3f9b6c7a104467c42cb4d47efa59cd8ea6c",
+    "bytes": 305564
+  },
+  {
+    "path": "receipt-separate.command.json",
+    "sha256": "7eb6f6d57b84bae62650707788626467ae3f9beb9072e0f962ef4d447d39bf50",
+    "bytes": 917
+  },
+  {
+    "path": "receipt-separate.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "receipt-separate.stdout.log",
+    "sha256": "194bcd6cc3a180056c5fcee15855707546e3852b2700ffbfc72685caba277290",
+    "bytes": 357
+  },
+  {
+    "path": "trace-capability.json",
+    "sha256": "2cc6e5b825de62e16be66ef12eec3ccc8690fa33c8865f9407f2687f3821cd53",
+    "bytes": 382
+  },
+  {
+    "path": "trace-probe.trace",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "verify-frozen-separate.command.json",
+    "sha256": "783d5d1efaac3306d4a4fc6e4ad6997d503fb7fc47fbd0db06eeae362728eb9e",
+    "bytes": 453
+  },
+  {
+    "path": "verify-frozen-separate.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "verify-frozen-separate.stdout.log",
+    "sha256": "23ecd09aa583fe6f679d4aee3afc77109ee95d9a9d37fdc9b98649ea8bd4bcb0",
+    "bytes": 140
+  },
+  {
+    "path": "who.json",
+    "sha256": "bad022e49ba61fb20a021153fc181f483655f0c4d91bbbd99301dc508571f891",
+    "bytes": 1807
+  }
+]

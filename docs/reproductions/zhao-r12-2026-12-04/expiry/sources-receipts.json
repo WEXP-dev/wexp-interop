@@ -1,0 +1,78 @@
+{
+  "retrieved_at": "2026-12-04T17:59:38.760223+00:00",
+  "repository_commit": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/AGENTS.md",
+      "size": 2420,
+      "sha256": "4da00e22f43cbb8d4a8e53fdba940b0a1ca8ee772983cfbca8227f75a778d581"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/CONTRIBUTING.md",
+      "size": 20357,
+      "sha256": "3b7d0863f0df54f97ad3d34eea5ae2e2bff3cf9221f631de56e0b8ca30b87f04"
+    },
+    {
+      "path": "profiles/scitt-cose.md",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/profiles/scitt-cose.md",
+      "size": 19047,
+      "sha256": "2f4782173a701286bb388fc08dab1e3a9819f238b6745a88160fdd53f4789284"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/MANIFEST.json",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/MANIFEST.json",
+      "size": 20586,
+      "sha256": "86a22a1118aaf041d01fb0b3c99d4d307827d3b0803dc4d56e0face04bc770bb"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/README.md",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/README.md",
+      "size": 7669,
+      "sha256": "a87f030df7c30fc2fac64a0dc2630a71be2bd309fcf0b3ab8a52acb61138bcc9"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/gen_vectors.py",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/gen_vectors.py",
+      "size": 65538,
+      "sha256": "37624579d7b190a25bc908c01c5fc246c67c679b8f880bf7fddb5d0c97af95c2"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/check_vectors.py",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/check_vectors.py",
+      "size": 30438,
+      "sha256": "454e2206e7e2a8565275ec7482039c6503b9c1fdd48ce3ff9a64592c3d9f6dab"
+    },
+    {
+      "path": "rfc8392.txt",
+      "url": "https://www.rfc-editor.org/rfc/rfc8392.txt",
+      "size": 46316,
+      "sha256": "9021ff7c4d274cf34873fe4f4fb17c4fe323247dd0f96bfcab54909bfcdc5f13"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/statements/v11816a7dc863a687.json",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/statements/v11816a7dc863a687.json",
+      "size": 2589,
+      "sha256": "11816a7dc863a6874c298011fc8513cad9daf3562a30144c039d780a5835e2b5"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "size": 2603,
+      "sha256": "c1d2e16ca13eaeb331751de95f8320510600b051f6259954286ea91ef16b5d2b"
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/statements/vc8520277aa73cf0a.json",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/87eae0bddf217e242c1d85c25c6271c5725f819f/corpora/vectors-scitt-cose/statements/vc8520277aa73cf0a.json",
+      "size": 2603,
+      "sha256": "c8520277aa73cf0a8c1121f9350d2e8c9e8f879f5c8569bee960ef04a5612646"
+    },
+    {
+      "path": "rfc7519.txt",
+      "url": "https://www.rfc-editor.org/rfc/rfc7519.txt",
+      "size": 63039,
+      "sha256": "fecd930e9ccf2276b95c0017c6c4ff5d09352e4bc3c7629946447894e0f97248"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "main_commit": "12169cf1fb071325602a8d99f5a9a3294a7d6c01",
+  "files": [
+    {
+      "path": "corpora/vectors-scitt-cose/gen_vectors.py",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/12169cf1fb071325602a8d99f5a9a3294a7d6c01/corpora/vectors-scitt-cose/gen_vectors.py",
+      "bytes": 65538,
+      "sha256": "37624579d7b190a25bc908c01c5fc246c67c679b8f880bf7fddb5d0c97af95c2",
+      "equals_v0_39_0": true,
+      "clock_constants": {
+        "VERIFICATION_TIME": "2026-09-09T12:00:00Z",
+        "NOW_EPOCH": 1789041600
+      }
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/check_vectors.py",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/12169cf1fb071325602a8d99f5a9a3294a7d6c01/corpora/vectors-scitt-cose/check_vectors.py",
+      "bytes": 30438,
+      "sha256": "454e2206e7e2a8565275ec7482039c6503b9c1fdd48ce3ff9a64592c3d9f6dab",
+      "equals_v0_39_0": true,
+      "clock_constants": {
+        "NOW_EPOCH": 1789041600
+      }
+    },
+    {
+      "path": "corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "url": "https://raw.githubusercontent.com/probityai/agent-evidence-vectors/12169cf1fb071325602a8d99f5a9a3294a7d6c01/corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "bytes": 2603,
+      "sha256": "c1d2e16ca13eaeb331751de95f8320510600b051f6259954286ea91ef16b5d2b",
+      "equals_v0_39_0": true,
+      "verificationTime": "2026-09-09T12:00:00Z"
+    }
+  ]
+}

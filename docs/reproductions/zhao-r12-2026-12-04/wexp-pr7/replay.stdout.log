@@ -1,0 +1,6 @@
+wexp_check imported from /tmp/wexp-replay/wexp-check/wexp_check/__init__.py
+wexp_ref imported from /tmp/wexp-replay/wexp-ref/src/wexp_ref/core02/appraiser.py
+WEXP-CORE-02-VECTORS-001 wexp_check==expected 89/89; wexp_check==wexp_ref 89/89
+wexp_check imported from /tmp/wexp-replay/wexp-check/wexp_check/__init__.py
+wexp_ref imported from /tmp/wexp-replay/wexp-ref/src/wexp_ref/core02/appraiser.py
+WEXP-CORE-02-VECTORS-002 wexp_check==expected 35/35; wexp_check==wexp_ref 35/35

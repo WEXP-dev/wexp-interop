@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/runner/work/_temp/zhao-r12-replay/venv/bin/python",
+    "verify_frozen.py",
+    "--from-reports",
+    "."
+  ],
+  "cwd": "/home/runner/work/_temp/zhao-r12-replay/interop-kit-cose",
+  "started_at": "2026-12-04T18:08:36.333114Z",
+  "finished_at": "2026-12-04T18:08:36.391567Z",
+  "exit_code": 0,
+  "stdout": "verify-frozen-separate.stdout.log",
+  "stderr": "verify-frozen-separate.stderr.log"
+}

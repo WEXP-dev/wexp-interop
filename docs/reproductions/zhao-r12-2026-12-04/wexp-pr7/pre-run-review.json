@@ -1,0 +1,36 @@
+{
+  "reviewed_pr_head": "94db3b501c49c0e17d159a41c83c4a40ea067227",
+  "actual_upstream_main": "fd3470854d09f88a4145af5ca890475735d17176",
+  "checked_at": "2026-12-04T17:59:31.189310+00:00",
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "release": "6.18.64",
+    "machine": "x86_64"
+  },
+  "files": {
+    "README.md": {
+      "bytes": 3336,
+      "sha256": "f7d8e9475ed30d48b092d9b735e2d96e79b9b631b1cc5a9c2607ba8373a0363c",
+      "recorded_bytes_match": true,
+      "recorded_sha256_match": true
+    },
+    "RUN-METADATA.json": {
+      "bytes": 5737,
+      "sha256": "938c4b309ed0e069f4dbed326ac837bd9f4bafd01010070e4814fed3cf82fd15"
+    },
+    "comparison.json": {
+      "bytes": 20046,
+      "sha256": "eaa7775c714f1b4fbc6b120b8b4fb5501a146d6b7030ffca60738a52741bdbe4",
+      "recorded_bytes_match": true,
+      "recorded_sha256_match": true,
+      "unchanged_from_parent": true
+    }
+  },
+  "replay_command_sha256": "ffeae1e4c785c17d31d09024e9653823772c7527b0f3d06e6f8509be566c51f3",
+  "pins": {
+    "WEXP-dev/wexp-check": "cfe458b5f90c0a95ad1723b7a0dbba1b8d834fae",
+    "WEXP-dev/wexp-ref": "56289024c9ee748111f1f1d4f42728ffe04d8d69",
+    "WEXP-dev/wexp-vectors": "edd67056873502a2c3cecf5dd2b8db71271c2f57"
+  }
+}

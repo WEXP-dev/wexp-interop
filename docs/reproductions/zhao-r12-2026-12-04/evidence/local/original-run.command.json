@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "bash",
+    "run.sh"
+  ],
+  "cwd": "/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose",
+  "started_at": "2026-12-04T18:07:24.862562Z",
+  "finished_at": "2026-12-04T18:08:07.649647Z",
+  "exit_code": 0,
+  "stdout": "original-run.stdout.log",
+  "stderr": "original-run.stderr.log"
+}

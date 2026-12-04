@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/bin/python",
+    "receipt.py",
+    "--relationship",
+    "External replay for Mikhail Sergeev, maintainer of WEXP check; Zhao previously contributed a replay there. Not an author of this kit.",
+    "--note",
+    "Unchanged r12 run.sh replayed with bundled wheels and PIP_NO_INDEX=1. Receipt and frozen comparison invoked separately after preserving the original command's outputs. Known expectations; no independent implementation or endorsement claimed.",
+    "--out",
+    "/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/who.json"
+  ],
+  "cwd": "/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose",
+  "started_at": "2026-12-04T18:08:07.717277Z",
+  "finished_at": "2026-12-04T18:08:07.872055Z",
+  "exit_code": 0,
+  "stdout": "receipt-separate.stdout.log",
+  "stderr": "receipt-separate.stderr.log"
+}

@@ -1,0 +1,7 @@
+wrote /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/who.json
+{"os": "Linux 6.18.64 x86_64", "python": "3.12.16", "node": "v24.22.3", "kit_sha256sums_all_ok": true}
+  vectors: 288/288 pass, 0 fail
+  vectors-scitt-cose: 26/27 pass, 1 fail
+  vectors-admission: 22/22 pass, 0 fail
+  vectors-admission-node: 22/22 pass, 0 fail
+  verify_frozen exit=0

@@ -1,0 +1,62 @@
+Cloning into 'wexp-check'...
+Note: switching to 'cfe458b5f90c0a95ad1723b7a0dbba1b8d834fae'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at cfe458b Merge pull request #6 from WEXP-dev/reproductions/bu-20261115
+Cloning into 'wexp-ref'...
+Note: switching to '56289024c9ee748111f1f1d4f42728ffe04d8d69'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 5628902 Core-02: reject JSON exponent overflow before appraisal; locked run from frozen corpus; lock to vectors#14 (#20)
+Cloning into 'wexp-vectors'...
+Note: switching to 'edd67056873502a2c3cecf5dd2b8db71271c2f57'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at edd6705 Add the independent re-derivation of WEXP-CORE-02-VECTORS-001 (#17)
+.....................................
+----------------------------------------------------------------------
+Ran 37 tests in 0.272s
+
+OK

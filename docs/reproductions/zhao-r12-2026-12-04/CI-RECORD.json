@@ -1,0 +1,18 @@
+{
+  "preparation_commit": "697172532984772bc84cbdbc990e8cfa19a98155",
+  "workflow_run_id": 47394270351,
+  "workflow_url": "https://github.com/WEXP-dev/wexp-interop/actions/runs/47394270351",
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "job_id": 145255487692,
+  "artifact": {
+    "id": 15872547203,
+    "name": "zhao-r12-external-replay",
+    "bytes": 60912,
+    "sha256": "5228008ad700e010e48451abe3accfebe93e351f48ea64f13dc5ba10615acf48",
+    "source": "https://api.github.com/repos/WEXP-dev/wexp-interop/actions/artifacts/15872547203",
+    "preservation": "Extracted text and JSON observations are retained here; the ZIP container and kit wheels are not duplicated in this directory."
+  },
+  "local_and_ci_layer_totals_identical": true,
+  "operator_relationship": "Same WEXP-side operator for local and CI; separate from author of the kit; prior WEXP collaboration with Zhao disclosed."
+}

@@ -1,0 +1,22 @@
+{
+  "wheel_name": "agent_evidence_vectors-0.39.0-py3-none-any.whl",
+  "wheel_bytes": 16482849,
+  "wheel_sha256": "a385488f68b5a856e04b1bc7412d12e1ae4c63ec1bcd20c823ff459cfc1fe9d0",
+  "source_commit": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+  "members": [
+    {
+      "wheel_member": "agent_evidence_vectors/corpora/vectors-scitt-cose/MANIFEST.json",
+      "bytes": 20586,
+      "sha256": "86a22a1118aaf041d01fb0b3c99d4d307827d3b0803dc4d56e0face04bc770bb",
+      "source_path": "corpora/vectors-scitt-cose/MANIFEST.json",
+      "matches_pinned_source": true
+    },
+    {
+      "wheel_member": "agent_evidence_vectors/corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "bytes": 2603,
+      "sha256": "c1d2e16ca13eaeb331751de95f8320510600b051f6259954286ea91ef16b5d2b",
+      "source_path": "corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "matches_pinned_source": true
+    }
+  ]
+}

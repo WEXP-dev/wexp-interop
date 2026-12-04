@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/bin/python",
+    "verify_frozen.py",
+    "--from-reports",
+    "."
+  ],
+  "cwd": "/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose",
+  "started_at": "2026-12-04T18:08:07.651975Z",
+  "finished_at": "2026-12-04T18:08:07.716988Z",
+  "exit_code": 0,
+  "stdout": "verify-frozen-separate.stdout.log",
+  "stderr": "verify-frozen-separate.stderr.log"
+}

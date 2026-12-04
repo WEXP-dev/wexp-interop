@@ -1,0 +1,9 @@
+{
+  "traced": true,
+  "namespace_isolation": false,
+  "package_index_disabled": true,
+  "trace_sha256": "ce431feb4a70d5b67474f766b652b55e7c166d81d54b6198a6ff98cb8ce343d1",
+  "trace_lines": 4239,
+  "ip_connect_calls": [],
+  "ip_connect_count": 0
+}

@@ -1,0 +1,106 @@
+{
+  "status": "expected-output-reproduced",
+  "source_archive_sha256": "38687eeb9288e17f385c548fefee80bfd5164c285a200cc314ff32e4ecd178f1",
+  "original_exit_code": 0,
+  "after_original_command": {
+    "recorded_at": "2026-12-04T18:08:36.332951Z",
+    "original_exit": 0,
+    "who_json_exists": false,
+    "reports_snapshotted": {
+      "vectors": {
+        "file": "original-out_vectors.json",
+        "sha256": "d15f32bfbef15a0864d99d8f86f3c0e7f521fb2336a87471e3c4dea9dc58bcc0"
+      },
+      "vectors-scitt-cose": {
+        "file": "original-out_scitt.json",
+        "sha256": "93425657e359ae1f0bab9c3d1b32fd0d44ebcf528d3dbec5be9cdb4626b50b80"
+      },
+      "vectors-admission": {
+        "file": "original-out_admission.json",
+        "sha256": "f18ec5f881629e526a4993c73bdba03177da7549c528d9994cc6fc6e8390a665"
+      },
+      "vectors-admission-node": {
+        "file": "original-out_admission_node.json",
+        "sha256": "ada5d4847ffe6fb651b460f6593d72e88cf66dd13425676b9d18728d493f1736"
+      }
+    },
+    "reports_present": {
+      "vectors": true,
+      "vectors-scitt-cose": true,
+      "vectors-admission": true,
+      "vectors-admission-node": true
+    }
+  },
+  "separate_verify_exit_code": 0,
+  "separate_receipt_exit_code": 0,
+  "input_hashes_unchanged": true,
+  "original_reports_unchanged": true,
+  "layers": {
+    "vectors": {
+      "file": "out_vectors.json",
+      "sha256": "d15f32bfbef15a0864d99d8f86f3c0e7f521fb2336a87471e3c4dea9dc58bcc0",
+      "totals": {
+        "vectors": 288,
+        "pass": 288,
+        "fail": 0,
+        "conform": 288,
+        "reasonParityMismatch": 0,
+        "suiteRefusals": 0,
+        "notExercised": 0
+      },
+      "expected_counts_match": true
+    },
+    "vectors-scitt-cose": {
+      "file": "out_scitt.json",
+      "sha256": "93425657e359ae1f0bab9c3d1b32fd0d44ebcf528d3dbec5be9cdb4626b50b80",
+      "totals": {
+        "vectors": 27,
+        "pass": 26,
+        "fail": 1,
+        "conform": 26,
+        "reasonParityMismatch": 0,
+        "suiteRefusals": 0,
+        "notExercised": 0
+      },
+      "expected_counts_match": true
+    },
+    "vectors-admission": {
+      "file": "out_admission.json",
+      "sha256": "f18ec5f881629e526a4993c73bdba03177da7549c528d9994cc6fc6e8390a665",
+      "totals": {
+        "vectors": 22,
+        "pass": 22,
+        "fail": 0,
+        "conform": 22,
+        "reasonParityMismatch": 0,
+        "suiteRefusals": 0,
+        "notExercised": 0
+      },
+      "expected_counts_match": true
+    },
+    "vectors-admission-node": {
+      "file": "out_admission_node.json",
+      "sha256": "ada5d4847ffe6fb651b460f6593d72e88cf66dd13425676b9d18728d493f1736",
+      "totals": {
+        "vectors": 22,
+        "pass": 22,
+        "fail": 0,
+        "conform": 22,
+        "reasonParityMismatch": 0,
+        "suiteRefusals": 0,
+        "notExercised": 0
+      },
+      "expected_counts_match": true
+    }
+  },
+  "network_observation": {
+    "traced": true,
+    "namespace_isolation": false,
+    "package_index_disabled": true,
+    "trace_sha256": "ce431feb4a70d5b67474f766b652b55e7c166d81d54b6198a6ff98cb8ce343d1",
+    "trace_lines": 4239,
+    "ip_connect_calls": [],
+    "ip_connect_count": 0
+  },
+  "scope": "Non-blind external replay of supplied readers on pinned fixtures; same operator for local and CI runs."
+}

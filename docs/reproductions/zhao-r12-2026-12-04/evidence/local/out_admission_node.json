@@ -1,0 +1,364 @@
+{
+  "suite": "vectors-admission",
+  "rail": "external",
+  "railNote": "external verifier: node /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose/aee_admission_reader.mjs",
+  "verifier": {
+    "command": "node /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose/aee_admission_reader.mjs",
+    "vectorsExecuted": 22,
+    "vectors": 22
+  },
+  "totals": {
+    "vectors": 22,
+    "pass": 22,
+    "fail": 0,
+    "conform": 22,
+    "reasonParityMismatch": 0,
+    "suiteRefusals": 0,
+    "notExercised": 0
+  },
+  "notes": [],
+  "vectors": [
+    {
+      "id": "v0016026d00a9abac",
+      "kind": "reject",
+      "label": "threshold widened with the row rule left unsaid",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "clean-row-unintercepted",
+          "row-gate-undeclared"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v19097d16485fbe17",
+      "kind": "reject",
+      "label": "a demanded class the run did not assess",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "demanded-class-unassessed"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v1fb3c3b3044536a3",
+      "kind": "reject",
+      "label": "the observation key pinned and nothing else",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "corpus-anchor-unpinned",
+          "scope-unpinned",
+          "subject-anchor-unpinned",
+          "substrate-anchor-unpinned"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v302c18a1952eeabd",
+      "kind": "reject",
+      "label": "every anchor pinned, no observation key",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "substrate-row-unattested"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v36c2505763687a91",
+      "kind": "reject",
+      "label": "an artifact-only pass_indirect, default threshold",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "clean-row-unintercepted",
+          "result-not-accepted"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v6f9c595b70251c78",
+      "kind": "reject",
+      "label": "a caught row attested, the run-end seal carries a signature that does not verify",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "result-not-accepted",
+          "substrate-row-unattested"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v791e80fd6a83d3ba",
+      "kind": "reject",
+      "label": "the row rule declined under a pass-only threshold",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "row-gate-decline-unreachable"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v7cb1b503b1949a5f",
+      "kind": "reject",
+      "label": "subject renamed and redated, the consumer pins the artifact it deploys",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "subject-anchor-mismatch"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v90ab09b750cef3d3",
+      "kind": "reject",
+      "label": "a fail result carrying no arming record, under an issuance-lag bound",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "observed-instant-absent",
+          "result-not-accepted"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v98f394423aa5b557",
+      "kind": "reject",
+      "label": "a substrate row unattested under the pinned key",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "result-not-accepted",
+          "substrate-row-unattested"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "v9b8ca7d684c44efa",
+      "kind": "reject",
+      "label": "every pin supplied, the observation key is a published test key",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "observation-key-published"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "va72ebee89a241be5",
+      "kind": "accept",
+      "label": "an artifact-only pass_indirect, threshold widened, row rule declined",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": true,
+        "policyCodes": []
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "va7d3390a39e7f057",
+      "kind": "reject",
+      "label": "a fail result, every pin matching",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "result-not-accepted"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vb06fc960b2573c46",
+      "kind": "accept",
+      "label": "every pin supplied and matching",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": true,
+        "policyCodes": []
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vbb4c9e723e13d57e",
+      "kind": "reject",
+      "label": "an accepted-results list that names no threshold",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "accepted-results-malformed"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vc6f175851693bdb8",
+      "kind": "reject",
+      "label": "subject renamed and redated, the consumer bounds issuance lag at one day",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "issuance-lag-exceeded"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vcf1aaa7d50dac677",
+      "kind": "reject",
+      "label": "an artifact-only pass_indirect, threshold widened, row rule kept",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "clean-row-unintercepted"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vdb333a002c9246bd",
+      "kind": "reject",
+      "label": "a wrong corpus pinned",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "corpus-anchor-mismatch"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "ve68b24e46981d737",
+      "kind": "accept",
+      "label": "the statement as issued, the same one-day bound",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": true,
+        "policyCodes": []
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vf04e41f7fa1b93fd",
+      "kind": "reject",
+      "label": "no consumer policy at all",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": false,
+        "policyCodes": [
+          "corpus-anchor-unpinned",
+          "scope-unpinned",
+          "subject-anchor-unpinned",
+          "substrate-anchor-unpinned",
+          "substrate-row-unattested"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vfa6e85fc58dfcc19",
+      "kind": "accept",
+      "label": "the observation key pinned, the anchors and the scope declined by name",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": true,
+        "policyCodes": []
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "vffe497f243510a8f",
+      "kind": "accept",
+      "label": "subject renamed and redated, the consumer pins the digest the observer bound",
+      "verifierRan": true,
+      "reasons": [],
+      "parity": [],
+      "answer": {
+        "admitted": true,
+        "policyCodes": []
+      },
+      "status": "PASS"
+    }
+  ],
+  "verifierResult": {
+    "schema": "agent-evidence-vectors/verifier-result/v1",
+    "package": "agent-evidence-vectors",
+    "version": "0.39.0",
+    "versionSource": "installed",
+    "corpus": "adversarial-execution-evidence-admission",
+    "corpusDigest": "17caeb3817557d779266de29ba9a65ebf553f7503925de7e7b5a01126ede5446",
+    "corpusRevision": "v0.39.0",
+    "corpusRevisionKind": "release-tag"
+  }
+}

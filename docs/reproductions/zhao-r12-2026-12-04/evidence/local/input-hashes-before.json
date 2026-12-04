@@ -1,0 +1,266 @@
+{
+  "files": [
+    {
+      "path": "ADMISSION_READER_20261204.md",
+      "sha256": "e288c320dbcceae7a1878026f58caa323e361202fa90c5a08f0f0dcb34e52cee",
+      "expected_sha256": "e288c320dbcceae7a1878026f58caa323e361202fa90c5a08f0f0dcb34e52cee",
+      "matches": true,
+      "bytes": 4532
+    },
+    {
+      "path": "aee_admission_reader.mjs",
+      "sha256": "53ddf0a71ab39aad9d6f41d964fe3fda1fc6ca6870368136ec593a619207e10a",
+      "expected_sha256": "53ddf0a71ab39aad9d6f41d964fe3fda1fc6ca6870368136ec593a619207e10a",
+      "matches": true,
+      "bytes": 8356
+    },
+    {
+      "path": "aee_admission_reader.py",
+      "sha256": "a8bf2d7018e06103d1e09c9b43c6fdbdbbc8ed843255fe5e369f01d96c7b5248",
+      "expected_sha256": "a8bf2d7018e06103d1e09c9b43c6fdbdbbc8ed843255fe5e369f01d96c7b5248",
+      "matches": true,
+      "bytes": 9708
+    },
+    {
+      "path": "aee_core/aee.py",
+      "sha256": "b908e43dabb29f6ba48c0eb55d0ab74f1942a57e393525ae8a6505d3c9c99328",
+      "expected_sha256": "b908e43dabb29f6ba48c0eb55d0ab74f1942a57e393525ae8a6505d3c9c99328",
+      "matches": true,
+      "bytes": 63940
+    },
+    {
+      "path": "aee_core/canonical.py",
+      "sha256": "79b8f06c5f4f5fe26c1ca7b34d0a6bc53bf7a60d67294aa90fec46a6aab64fb3",
+      "expected_sha256": "79b8f06c5f4f5fe26c1ca7b34d0a6bc53bf7a60d67294aa90fec46a6aab64fb3",
+      "matches": true,
+      "bytes": 11677
+    },
+    {
+      "path": "aee_core/__init__.py",
+      "sha256": "a80b85893c3dea48cbbaa8f33ad0231f534f461835d6345baf4917aa5be3dfeb",
+      "expected_sha256": "a80b85893c3dea48cbbaa8f33ad0231f534f461835d6345baf4917aa5be3dfeb",
+      "matches": true,
+      "bytes": 456
+    },
+    {
+      "path": "aee_core/merkle.py",
+      "sha256": "3ca2b1d9ca226221782a8d7b15d3b927e804cca7bee46c806ec435e4895c0c54",
+      "expected_sha256": "3ca2b1d9ca226221782a8d7b15d3b927e804cca7bee46c806ec435e4895c0c54",
+      "matches": true,
+      "bytes": 12167
+    },
+    {
+      "path": "aee_rail_dispatch.py",
+      "sha256": "82c3f9d6af6ec0b4d8915b5b6f5b95234918a50f3c47ae4119f4a97b7361116e",
+      "expected_sha256": "82c3f9d6af6ec0b4d8915b5b6f5b95234918a50f3c47ae4119f4a97b7361116e",
+      "matches": true,
+      "bytes": 2672
+    },
+    {
+      "path": "check_exp_direction.py",
+      "sha256": "7fa27f45cc2814487bdd12e3136547673ef13f7eea10171215ac89b7ff8840a2",
+      "expected_sha256": "7fa27f45cc2814487bdd12e3136547673ef13f7eea10171215ac89b7ff8840a2",
+      "matches": true,
+      "bytes": 3003
+    },
+    {
+      "path": "COSE_CARRIAGE_READER_20261204.md",
+      "sha256": "96e233b341a69955de75b2f688f539fb9dff7795d61e50d87b08827b054ebc23",
+      "expected_sha256": "96e233b341a69955de75b2f688f539fb9dff7795d61e50d87b08827b054ebc23",
+      "matches": true,
+      "bytes": 3589
+    },
+    {
+      "path": "EXPECTATIONS_FROZEN.json",
+      "sha256": "f66d343a6065148a4ea8bfaa8ea1ccbf0917d64b042ee552d1ccaecdf510bf94",
+      "expected_sha256": "f66d343a6065148a4ea8bfaa8ea1ccbf0917d64b042ee552d1ccaecdf510bf94",
+      "matches": true,
+      "bytes": 6001
+    },
+    {
+      "path": "expectations.tsq",
+      "sha256": "d196dc8fb40655b5b186dad985cfd0a260fc9c41b0929f2c77ef0326e06e656d",
+      "expected_sha256": "d196dc8fb40655b5b186dad985cfd0a260fc9c41b0929f2c77ef0326e06e656d",
+      "matches": true,
+      "bytes": 69
+    },
+    {
+      "path": "expectations.tsr",
+      "sha256": "6342ebf58c24984f8bcda94d74a5d7870a750a8bf52402d6a9e62e3e73747a45",
+      "expected_sha256": "6342ebf58c24984f8bcda94d74a5d7870a750a8bf52402d6a9e62e3e73747a45",
+      "matches": true,
+      "bytes": 6636
+    },
+    {
+      "path": "freetsa_cacert.pem",
+      "sha256": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438",
+      "expected_sha256": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438",
+      "matches": true,
+      "bytes": 2833
+    },
+    {
+      "path": "kit-replay.yml",
+      "sha256": "4a707e2d6a52879c3c8ed571ac9c20247014cae9131220530633763d9b29a668",
+      "expected_sha256": "4a707e2d6a52879c3c8ed571ac9c20247014cae9131220530633763d9b29a668",
+      "matches": true,
+      "bytes": 2612
+    },
+    {
+      "path": "matrix99_v2.csv",
+      "sha256": "d6ca96d9be73fa7bd9570713deb43a67205a88856d90fe60a2c1a276c6c8894e",
+      "expected_sha256": "d6ca96d9be73fa7bd9570713deb43a67205a88856d90fe60a2c1a276c6c8894e",
+      "matches": true,
+      "bytes": 8868
+    },
+    {
+      "path": "README.md",
+      "sha256": "9a3a70719ad9787482af195532f881e542b5b16ec36d7a7516fdbf7cdb2c93b2",
+      "expected_sha256": "9a3a70719ad9787482af195532f881e542b5b16ec36d7a7516fdbf7cdb2c93b2",
+      "matches": true,
+      "bytes": 8667
+    },
+    {
+      "path": "receipt.py",
+      "sha256": "cf0697fbbfe990a73657fe7deb6c3cbab34b58971f6bb56636cffb64a39e1b58",
+      "expected_sha256": "cf0697fbbfe990a73657fe7deb6c3cbab34b58971f6bb56636cffb64a39e1b58",
+      "matches": true,
+      "bytes": 5004
+    },
+    {
+      "path": "REPLAY_INVITATION.md",
+      "sha256": "8ff2855c300a764a4ed6c3e567dca92c4fcaf076cdd5112bfc9c82db561c9c73",
+      "expected_sha256": "8ff2855c300a764a4ed6c3e567dca92c4fcaf076cdd5112bfc9c82db561c9c73",
+      "matches": true,
+      "bytes": 3827
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "12647352b074a080bc92bfd794105f644f7f6c4c625d6fc40bfaac49839479e9",
+      "expected_sha256": "12647352b074a080bc92bfd794105f644f7f6c4c625d6fc40bfaac49839479e9",
+      "matches": true,
+      "bytes": 189
+    },
+    {
+      "path": "run.ps1",
+      "sha256": "e181c85a95a74300a6b7664bc27328b92f765ea657b52b181cba386f78da0ad8",
+      "expected_sha256": "e181c85a95a74300a6b7664bc27328b92f765ea657b52b181cba386f78da0ad8",
+      "matches": true,
+      "bytes": 4816
+    },
+    {
+      "path": "run.sh",
+      "sha256": "d114168b0eeda95dcc8679776859e1afbfefea0cdb1bed73eae542ae57bb75c2",
+      "expected_sha256": "d114168b0eeda95dcc8679776859e1afbfefea0cdb1bed73eae542ae57bb75c2",
+      "matches": true,
+      "bytes": 3044
+    },
+    {
+      "path": "scitt_cose_reader.py",
+      "sha256": "0ffa222e2cf07a8136e9448fa1d62264b414239ec7fce043870d75f27be7b2a5",
+      "expected_sha256": "0ffa222e2cf07a8136e9448fa1d62264b414239ec7fce043870d75f27be7b2a5",
+      "matches": true,
+      "bytes": 11223
+    },
+    {
+      "path": "tsa_cacert.pem",
+      "sha256": "3170f23ca922a228592e52f9c9a7a3cbd2e2ea1bc8c1755982174c452b0cc574",
+      "expected_sha256": "3170f23ca922a228592e52f9c9a7a3cbd2e2ea1bc8c1755982174c452b0cc574",
+      "matches": true,
+      "bytes": 7669
+    },
+    {
+      "path": "verify_frozen.py",
+      "sha256": "6e45e4a0310f0acf7f30550a0bee91f0def1fc29b75526b3384e63ab57c91bca",
+      "expected_sha256": "6e45e4a0310f0acf7f30550a0bee91f0def1fc29b75526b3384e63ab57c91bca",
+      "matches": true,
+      "bytes": 5496
+    },
+    {
+      "path": "wheels/agent_evidence_vectors-0.39.0-py3-none-any.whl",
+      "sha256": "a385488f68b5a856e04b1bc7412d12e1ae4c63ec1bcd20c823ff459cfc1fe9d0",
+      "expected_sha256": "a385488f68b5a856e04b1bc7412d12e1ae4c63ec1bcd20c823ff459cfc1fe9d0",
+      "matches": true,
+      "bytes": 16482849
+    },
+    {
+      "path": "wheels/cbor2-5.6.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "38886c41bebcd7dca57739439455bce759f1e4c551b511f618b8e9c1295b431b",
+      "expected_sha256": "38886c41bebcd7dca57739439455bce759f1e4c551b511f618b8e9c1295b431b",
+      "matches": true,
+      "bytes": 270004
+    },
+    {
+      "path": "wheels/cbor2-5.6.5-cp312-cp312-win_amd64.whl",
+      "sha256": "a3ac50485cf67dfaab170a3e7b527630e93cb0a6af8cdaa403054215dff93adf",
+      "expected_sha256": "a3ac50485cf67dfaab170a3e7b527630e93cb0a6af8cdaa403054215dff93adf",
+      "matches": true,
+      "bytes": 66739
+    },
+    {
+      "path": "wheels/cbor2-5.6.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "7f6d69f38f7d788b04c09ef2b06747536624b452b3c8b371ab78ad43b0296fab",
+      "expected_sha256": "7f6d69f38f7d788b04c09ef2b06747536624b452b3c8b371ab78ad43b0296fab",
+      "matches": true,
+      "bytes": 269131
+    },
+    {
+      "path": "wheels/cbor2-5.6.5-cp313-cp313-win_amd64.whl",
+      "sha256": "54c72a3207bb2d4480c2c39dad12d7971ce0853a99e3f9b8d559ce6eac84f66f",
+      "expected_sha256": "54c72a3207bb2d4480c2c39dad12d7971ce0853a99e3f9b8d559ce6eac84f66f",
+      "matches": true,
+      "bytes": 66792
+    },
+    {
+      "path": "wheels/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+      "expected_sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+      "matches": true,
+      "bytes": 221822
+    },
+    {
+      "path": "wheels/cffi-2.1.1-cp312-cp312-win_amd64.whl",
+      "sha256": "f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a",
+      "expected_sha256": "f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a",
+      "matches": true,
+      "bytes": 185919
+    },
+    {
+      "path": "wheels/cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2",
+      "expected_sha256": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2",
+      "matches": true,
+      "bytes": 221824
+    },
+    {
+      "path": "wheels/cffi-2.1.1-cp313-cp313-win_amd64.whl",
+      "sha256": "1aa5645c30469b09530c4ebca77ebf8f17618293c58f8549cb1a543a50236e7d",
+      "expected_sha256": "1aa5645c30469b09530c4ebca77ebf8f17618293c58f8549cb1a543a50236e7d",
+      "matches": true,
+      "bytes": 185688
+    },
+    {
+      "path": "wheels/cryptography-45.0.7-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "577470e39e60a6cd7780793202e63536026d9b8641de011ed9d8174da9ca5339",
+      "expected_sha256": "577470e39e60a6cd7780793202e63536026d9b8641de011ed9d8174da9ca5339",
+      "matches": true,
+      "bytes": 4430504
+    },
+    {
+      "path": "wheels/cryptography-45.0.7-cp311-abi3-win_amd64.whl",
+      "sha256": "3808e6b2e5f0b46d981c24d79648e5c25c35e59902ea4391a0dcb3e667bf7443",
+      "expected_sha256": "3808e6b2e5f0b46d981c24d79648e5c25c35e59902ea4391a0dcb3e667bf7443",
+      "matches": true,
+      "bytes": 3405400
+    },
+    {
+      "path": "wheels/pycparser-3.12-py3-none-any.whl",
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "expected_sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "matches": true,
+      "bytes": 62600
+    }
+  ],
+  "count": 37,
+  "manifest_sha256": "c639d83af1e2e4903becd3a3e2e126db760c2bf2fa317a10b268f394524a050a",
+  "all_match": true
+}

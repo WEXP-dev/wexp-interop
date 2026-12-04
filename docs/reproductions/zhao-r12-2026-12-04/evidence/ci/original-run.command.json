@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/usr/bin/strace",
+    "-f",
+    "-e",
+    "trace=network",
+    "-o",
+    "/home/runner/work/_temp/zhao-r12-replay/network.trace",
+    "--",
+    "bash",
+    "run.sh"
+  ],
+  "cwd": "/home/runner/work/_temp/zhao-r12-replay/interop-kit-cose",
+  "started_at": "2026-12-04T18:07:30.746766Z",
+  "finished_at": "2026-12-04T18:08:36.332052Z",
+  "exit_code": 0,
+  "stdout": "original-run.stdout.log",
+  "stderr": "original-run.stderr.log"
+}

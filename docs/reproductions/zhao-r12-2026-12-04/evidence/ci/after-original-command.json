@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-12-04T18:08:36.332951Z",
+  "original_exit": 0,
+  "who_json_exists": false,
+  "reports_snapshotted": {
+    "vectors": {
+      "file": "original-out_vectors.json",
+      "sha256": "d15f32bfbef15a0864d99d8f86f3c0e7f521fb2336a87471e3c4dea9dc58bcc0"
+    },
+    "vectors-scitt-cose": {
+      "file": "original-out_scitt.json",
+      "sha256": "93425657e359ae1f0bab9c3d1b32fd0d44ebcf528d3dbec5be9cdb4626b50b80"
+    },
+    "vectors-admission": {
+      "file": "original-out_admission.json",
+      "sha256": "f18ec5f881629e526a4993c73bdba03177da7549c528d9994cc6fc6e8390a665"
+    },
+    "vectors-admission-node": {
+      "file": "original-out_admission_node.json",
+      "sha256": "ada5d4847ffe6fb651b460f6593d72e88cf66dd13425676b9d18728d493f1736"
+    }
+  },
+  "reports_present": {
+    "vectors": true,
+    "vectors-scitt-cose": true,
+    "vectors-admission": true,
+    "vectors-admission-node": true
+  }
+}

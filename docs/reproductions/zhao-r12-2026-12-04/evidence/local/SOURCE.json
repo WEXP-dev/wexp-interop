@@ -1,0 +1,21 @@
+{
+  "record_kind": "external-replay-preparation",
+  "repository": "zhaoxinghua09-cell/lgd-passport",
+  "release_tag": "v2026.12.04-interop-cose",
+  "asset_id": 832676761,
+  "asset_name": "interop-kit-cose-r12.zip",
+  "asset_url": "https://github.com/zhaoxinghua09-cell/lgd-passport/releases/download/v2026.12.04-interop-cose/interop-kit-cose-r12.zip",
+  "asset_bytes": 19951654,
+  "asset_sha256": "38687eeb9288e17f385c548fefee80bfd5164c285a200cc314ff32e4ecd178f1",
+  "harness_version": "0.39.0",
+  "expected_totals_from_author": {
+    "vectors": {"vectors": 288, "pass": 288, "fail": 0},
+    "vectors-scitt-cose": {"vectors": 27, "pass": 26, "fail": 1},
+    "vectors-admission": {"vectors": 22, "pass": 22, "fail": 0},
+    "vectors-admission-node": {"vectors": 22, "pass": 22, "fail": 0}
+  },
+  "expectations_known_before_replay": true,
+  "blind": false,
+  "source_of_expectations": "Author's release and WEXP-dev/wexp-check pull request 7 comments of 2026-12-04",
+  "scope": "Replay the published readers against their bundled inputs; separately inspect the disputed expiry bytes. No WEXP mapping or cross-protocol interoperability is asserted."
+}

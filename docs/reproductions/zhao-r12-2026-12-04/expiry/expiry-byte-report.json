@@ -1,0 +1,102 @@
+{
+  "boundary_arithmetic_no_clock_leeway": [
+    {
+      "clock_minus_exp_seconds": -1,
+      "expired": false
+    },
+    {
+      "clock_minus_exp_seconds": 0,
+      "expired": true
+    },
+    {
+      "clock_minus_exp_seconds": 1,
+      "expired": true
+    }
+  ],
+  "case_id": "vc1d2e16ca13eaeb3",
+  "conclusion": "The fixture's declared verificationTime does not support its expected statement-expired reason. The generator and checker use a numeric clock one day later than the fixture's clock.",
+  "decoded": {
+    "cose_tag": 18,
+    "exp_epoch": 1789038000,
+    "exp_utc": "2026-09-10T11:00:00Z",
+    "expiry_minus_verification_seconds": 82800,
+    "protected_exp_label_path": [
+      15,
+      4
+    ],
+    "protected_header_bytes": 261,
+    "protected_header_sha256": "46078019cbf999f9688d533a130daad4a506c3b8fc1d72119c915f39f1d0deb9",
+    "transparent_statement_bytes": 942,
+    "transparent_statement_sha256": "dfae14f43cf374cede3520a5ec937702dd2236916c5f07deda2aee4ccdfe7634",
+    "verification_time_epoch": 1788955200,
+    "verification_time_text": "2026-09-09T12:00:00Z"
+  },
+  "full_statement_conformance": "not_evaluated",
+  "input_digest_pins_verified": true,
+  "inputs": [
+    {
+      "bytes": 20586,
+      "path": "corpora/vectors-scitt-cose/MANIFEST.json",
+      "sha256": "86a22a1118aaf041d01fb0b3c99d4d307827d3b0803dc4d56e0face04bc770bb"
+    },
+    {
+      "bytes": 2603,
+      "path": "corpora/vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "sha256": "c1d2e16ca13eaeb331751de95f8320510600b051f6259954286ea91ef16b5d2b"
+    },
+    {
+      "bytes": 65538,
+      "path": "corpora/vectors-scitt-cose/gen_vectors.py",
+      "sha256": "37624579d7b190a25bc908c01c5fc246c67c679b8f880bf7fddb5d0c97af95c2"
+    },
+    {
+      "bytes": 30438,
+      "path": "corpora/vectors-scitt-cose/check_vectors.py",
+      "sha256": "454e2206e7e2a8565275ec7482039c6503b9c1fdd48ce3ff9a64592c3d9f6dab"
+    },
+    {
+      "bytes": 19047,
+      "path": "profiles/scitt-cose.md",
+      "sha256": "2f4782173a701286bb388fc08dab1e3a9819f238b6745a88160fdd53f4789284"
+    }
+  ],
+  "limits": [
+    "The issue and expected result were known before this check; this is not blind validation.",
+    "No Zhao reader, corpus generator or corpus checker was executed or imported by this script.",
+    "Statement signatures, receipt signatures, inclusion proofs, trust policy and other refusal grounds were not evaluated.",
+    "This result does not establish the entire statement's valid verdict.",
+    "Boundary arithmetic uses zero clock leeway; an explicit leeway policy is a separate input."
+  ],
+  "manifest_expected": {
+    "codes": [
+      "statement-expired"
+    ],
+    "verdict": "invalid"
+  },
+  "python": "3.12.16",
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc8392.html#section-3.1.4",
+    "https://www.rfc-editor.org/rfc/rfc7519.html#section-4.1.4",
+    "https://github.com/probityai/agent-evidence-vectors/blob/87eae0bddf217e242c1d85c25c6271c5725f819f/profiles/scitt-cose.md#6-what-a-consumer-must-check"
+  ],
+  "release": "v0.39.0",
+  "repository": "probityai/agent-evidence-vectors",
+  "repository_commit": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+  "scope": "directed-byte-and-clock-consistency-check",
+  "script_sha256": "0919370fd1fc551ae4f8bace4aeca89636f434f2366e0b3a8f067931d6334ea3",
+  "source_clock_diagnostic": {
+    "checker_clock_utc": "2026-09-10T12:00:00Z",
+    "checker_exp_lt_constant": true,
+    "checker_minus_fixture_seconds": 86400,
+    "checker_now_epoch": 1789041600,
+    "expiry_equals_generator_clock_minus_one_hour": true,
+    "expiry_lt_fixture_clock": false,
+    "generator_now_epoch": 1789041600,
+    "generator_one_hour": 3600
+  },
+  "zero_leeway_expiry_evaluation": {
+    "expired_at_fixture_clock": false,
+    "manifest_expired_reason_supported": false,
+    "rule": "expired when verification_time >= exp"
+  }
+}

@@ -1,0 +1,17 @@
+no agent-evidence-vectors on PATH; building /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv
+installed from offline wheels
+bootstrapped: /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/bin/agent-evidence-vectors
+corpora=/workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/lib/python3.12/site-packages/agent_evidence_vectors/corpora
+--- 1. one declared profile: AEE predicate corpus
+verifier: /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/bin/python /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose/aee_rail_dispatch.py ran on 288 of 288 vectors
+--- 2. second declared profile: COSE_Sign1 carriage
+verifier: /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/bin/python /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose/scitt_cose_reader.py ran on 27 of 27 vectors
+--- 3. third declared profile: consumer admission (policy-conditioned)
+verifier: /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/venv/bin/python /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose/aee_rail_dispatch.py ran on 22 of 22 vectors
+--- 3b. same admission corpus, second implementation (Node), same answer
+verifier: node /workspace/scratch/45b5d23e3081/zhao-replay/execution-001/interop-kit-cose/aee_admission_reader.mjs ran on 22 of 22 vectors
+--- 4. the assertion this kit asks upstream to add, run here
+CONTRADICTION  vc1d2e16ca13eaeb3 declares statement-expired but exp=1789038000 sits +82800 s from verificationTime=1788955200
+OK       vc8520277aa73cf0a  statement-not-yet-valid nbf=1820577600  verificationTime=1788955200  (+31622400 s)
+
+checked=2 contradictions=1

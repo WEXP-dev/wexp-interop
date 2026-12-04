@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "path": "pre-run-review.json",
+      "bytes": 1242,
+      "sha256": "562c93df66eec39500634df608b2f328c8cd9036c06771f6064debfee7733010"
+    },
+    {
+      "path": "original-RUN-METADATA.json",
+      "bytes": 5737,
+      "sha256": "938c4b309ed0e069f4dbed326ac837bd9f4bafd01010070e4814fed3cf82fd15"
+    },
+    {
+      "path": "original-README.md",
+      "bytes": 3336,
+      "sha256": "f7d8e9475ed30d48b092d9b735e2d96e79b9b631b1cc5a9c2607ba8373a0363c"
+    },
+    {
+      "path": "original-comparison.json",
+      "bytes": 20046,
+      "sha256": "eaa7775c714f1b4fbc6b120b8b4fb5501a146d6b7030ffca60738a52741bdbe4"
+    },
+    {
+      "path": "replay-commands.sh",
+      "bytes": 761,
+      "sha256": "ffeae1e4c785c17d31d09024e9653823772c7527b0f3d06e6f8509be566c51f3"
+    },
+    {
+      "path": "replay.stdout.log",
+      "bytes": 476,
+      "sha256": "aa66944147979b2888ddf03d3d94b4897c1d82e728631ba7de5313d9b922ccf6"
+    },
+    {
+      "path": "replay.stderr.log",
+      "bytes": 2275,
+      "sha256": "f46c6c030a6340a2a46d501b0955f9747fc65e87973b1bc1eef32fe012a6ae09"
+    },
+    {
+      "path": "replay-exit.json",
+      "bytes": 74,
+      "sha256": "d9c16c54d2c04954db18d54c0a12c862a5ab1cace90509d3018a2c4649aecf67"
+    },
+    {
+      "path": "replayed-comparison.json",
+      "bytes": 20046,
+      "sha256": "294f4cdc047994b838ede57d655beab8ec8ef3c05342903cc62d8884e1a0c9ab"
+    },
+    {
+      "path": "review-result.json",
+      "bytes": 3452,
+      "sha256": "bec829d2616c1993f361c9af6fb812b1229eed673ef6b0a74cab6c74e0f039a2"
+    },
+    {
+      "path": "review.md",
+      "bytes": 4835,
+      "sha256": "312c181f9077dbcc8b3a6609671f720e852002df6cfeb2ca5452a6257085bfc4"
+    }
+  ]
+}

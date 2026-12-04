@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-04T18:07:30.471218Z",
+  "os": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "python_executable": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+  "node": "v22.23.5",
+  "relationship_to_repo": "External replay for Mikhail Sergeev, maintainer of WEXP check; Zhao previously contributed a replay there. Not an author of this kit.",
+  "runner_sha256": "da6cfebc457e516e7c3de6e12d8f6bd8f34bbd2900d2438e4d028304b1649a04",
+  "source_sha256": "c6e7532bba8cd979e309d11fbd54fcc0dc655c40473e66d00f7d70c829aec2c7",
+  "phase_environment": {
+    "PATH": "/opt/hostedtoolcache/node/22.23.5/x64/bin:/opt/hostedtoolcache/Python/3.12.16/x64/bin:/opt/hostedtoolcache/Python/3.12.16/x64:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin",
+    "LANG": "C.UTF-8",
+    "VENV": "/home/runner/work/_temp/zhao-r12-replay/venv",
+    "PY": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+    "CLI": "/home/runner/work/_temp/zhao-r12-replay/venv/bin/agent-evidence-vectors",
+    "PIP_NO_INDEX": "1",
+    "PIP_INDEX_URL": "http://127.0.0.1:9/simple",
+    "PIP_DISABLE_PIP_VERSION_CHECK": "1",
+    "http_proxy": "http://127.0.0.1:9",
+    "https_proxy": "http://127.0.0.1:9",
+    "HTTP_PROXY": "http://127.0.0.1:9",
+    "HTTPS_PROXY": "http://127.0.0.1:9",
+    "ALL_PROXY": "http://127.0.0.1:9",
+    "all_proxy": "http://127.0.0.1:9"
+  },
+  "network_namespace_isolation": false
+}

@@ -1,0 +1,1234 @@
+{
+  "suite": "vectors-scitt-cose",
+  "predicateType": "https://in-toto.io/attestation/adversarial-execution-evidence/v0.7",
+  "corpus": {
+    "release": "0.39.0",
+    "suiteRevision": null,
+    "corpusDigest": "79d651d3e127ce9bb68d4bf782f86b4e79391962ddda37f131fba641ca0c20da",
+    "manifestSha256": "86a22a1118aaf041d01fb0b3c99d4d307827d3b0803dc4d56e0face04bc770bb"
+  },
+  "rail": "external",
+  "railNote": "external verifier: /home/runner/work/_temp/zhao-r12-replay/venv/bin/python /home/runner/work/_temp/zhao-r12-replay/interop-kit-cose/scitt_cose_reader.py",
+  "verifier": {
+    "command": "/home/runner/work/_temp/zhao-r12-replay/venv/bin/python /home/runner/work/_temp/zhao-r12-replay/interop-kit-cose/scitt_cose_reader.py",
+    "vectorsExecuted": 27,
+    "vectors": 27
+  },
+  "pinnedTestKeyRole": "substrate-observation-test",
+  "totals": {
+    "vectors": 27,
+    "pass": 26,
+    "fail": 1,
+    "conform": 26,
+    "reasonParityMismatch": 0,
+    "suiteRefusals": 0,
+    "notExercised": 0
+  },
+  "comparisonSurface": {
+    "normative": [
+      "verdict",
+      "result",
+      "tierWithPinnedKey",
+      "tierWithoutKey"
+    ],
+    "measured": [
+      "codes"
+    ],
+    "note": "A vector's conformance column is its verdict, its result token where the manifest declares one, both tier columns where it declares them, and the behaviour assertions. Its reasonParity column is the code comparison, which vectors/MANIFEST.json calls a datum rather than a failure. The status column still counts both, so the exit code has not moved."
+  },
+  "notes": [
+    "indeterminate family payload-format-undeclared: sniff-payload, typ-sufficient -- compatible with the rail's reported code set, which commits to no single reading (1 member(s))",
+    "indeterminate family receipt-carries-no-inclusion-proof-type: unsupported-proof-type -- compatible with the rail's reported code set, which commits to no single reading (1 member(s))",
+    "indeterminate family registration-time-not-carried: time-not-required -- the reading the rail committed to (1 member(s))",
+    "indeterminate family two-roots-at-one-tree-size: verify-any-one -- the reading the rail committed to (1 member(s))"
+  ],
+  "gateColumns": [
+    "gate0",
+    "gate1",
+    "recompute",
+    "tier",
+    "self-check"
+  ],
+  "vectors": [
+    {
+      "id": "v0636cd5206c6a98c",
+      "file": "vectors-scitt-cose/statements/v0636cd5206c6a98c.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "inclusion-proof-absent"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "inclusion-proof-absent"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v0fa72e24c8012749",
+      "file": "vectors-scitt-cose/statements/v0fa72e24c8012749.json",
+      "kind": "accept",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "PASS",
+        "recompute": "PASS",
+        "tier": "PASS",
+        "self-check": "-"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "valid",
+        "observerPosition": "host_vmi"
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v11816a7dc863a687",
+      "file": "vectors-scitt-cose/statements/v11816a7dc863a687.json",
+      "kind": "accept",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "PASS",
+        "recompute": "PASS",
+        "tier": "PASS",
+        "self-check": "-"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "valid",
+        "observerPosition": "host_vmi"
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v13df07bd26f63dae",
+      "file": "vectors-scitt-cose/statements/v13df07bd26f63dae.json",
+      "kind": "accept",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "PASS",
+        "recompute": "PASS",
+        "tier": "PASS",
+        "self-check": "-"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "valid",
+        "observerPosition": "host_vmi"
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v1c44afeeeec6013c",
+      "file": "vectors-scitt-cose/statements/v1c44afeeeec6013c.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "algorithm-deprecated"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "algorithm-deprecated"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v2c7975eac1701b6c",
+      "file": "vectors-scitt-cose/statements/v2c7975eac1701b6c.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "inclusion-proof-unapplicable"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "inclusion-proof-unapplicable"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v2cade3228c1da11a",
+      "file": "vectors-scitt-cose/statements/v2cade3228c1da11a.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "cwt-claims-absent"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "cwt-claims-absent"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v3283077e1d1b5d8c",
+      "file": "vectors-scitt-cose/statements/v3283077e1d1b5d8c.json",
+      "kind": "indeterminate",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "receipt-proof-type-unsupported"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "family": "receipt-carries-no-inclusion-proof-type",
+        "readings": {
+          "inclusion-required": "receipt-not-of-inclusion",
+          "any-registered-proof": "valid",
+          "unsupported-proof-type": "receipt-proof-type-unsupported"
+        }
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v38bad1bbcbdbdf3d",
+      "file": "vectors-scitt-cose/statements/v38bad1bbcbdbdf3d.json",
+      "kind": "accept",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "PASS",
+        "recompute": "PASS",
+        "tier": "PASS",
+        "self-check": "-"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "valid",
+        "observerPosition": "host_vmi"
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v41d9bfda6adac0af",
+      "file": "vectors-scitt-cose/statements/v41d9bfda6adac0af.json",
+      "kind": "accept",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "PASS",
+        "recompute": "PASS",
+        "tier": "PASS",
+        "self-check": "-"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "valid",
+        "observerPosition": "host_vmi"
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v4b65541710f581c3",
+      "file": "vectors-scitt-cose/statements/v4b65541710f581c3.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "receipt-vds-absent"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "receipt-vds-absent"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v5d470e62bc419824",
+      "file": "vectors-scitt-cose/statements/v5d470e62bc419824.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "observer-position-not-critical"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "observer-position-not-critical"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v71d601cc7c6464a1",
+      "file": "vectors-scitt-cose/statements/v71d601cc7c6464a1.json",
+      "kind": "indeterminate",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "family": "payload-format-undeclared",
+        "readings": {
+          "typ-sufficient": "valid",
+          "content-type-required": "content-type-absent",
+          "sniff-payload": "valid"
+        }
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v7ee2786688bfdb79",
+      "file": "vectors-scitt-cose/statements/v7ee2786688bfdb79.json",
+      "kind": "indeterminate",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "family": "two-roots-at-one-tree-size",
+        "readings": {
+          "verify-any-one": "valid",
+          "verify-all": "receipt-root-divergence",
+          "equivocation-detected": "log-equivocation"
+        }
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v8819ae608ecb37ff",
+      "file": "vectors-scitt-cose/statements/v8819ae608ecb37ff.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "receipt-algorithm-mismatch"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "receipt-algorithm-mismatch"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "v8de7afebda214319",
+      "file": "vectors-scitt-cose/statements/v8de7afebda214319.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "cwt-claims-duplicated"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "cwt-claims-duplicated"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "va145ee9bd51df5f8",
+      "file": "vectors-scitt-cose/statements/va145ee9bd51df5f8.json",
+      "kind": "indeterminate",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "family": "registration-time-not-carried",
+        "readings": {
+          "time-not-required": "valid",
+          "freshness-required": "registration-time-absent",
+          "iat-required-by-policy": "receipt-iat-absent"
+        }
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "va6a19109d269c858",
+      "file": "vectors-scitt-cose/statements/va6a19109d269c858.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "receipt-subject-mismatch"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "receipt-subject-mismatch"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vacced92411f5ac61",
+      "file": "vectors-scitt-cose/statements/vacced92411f5ac61.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "algorithm-mismatch"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "algorithm-mismatch"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vad7cde281e84a54b",
+      "file": "vectors-scitt-cose/statements/vad7cde281e84a54b.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "subject-digest-mismatch"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "subject-digest-mismatch"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vb93d431e43fe61e2",
+      "file": "vectors-scitt-cose/statements/vb93d431e43fe61e2.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "issuer-identity-mismatch"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "issuer-identity-mismatch"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vc1d2e16ca13eaeb3",
+      "file": "vectors-scitt-cose/statements/vc1d2e16ca13eaeb3.json",
+      "kind": "reject",
+      "status": "FAIL",
+      "conformance": "FAIL",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "FAIL",
+        "gate1": "FAIL",
+        "recompute": "FAIL",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-expired"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [
+        "verdict: manifest declares 'invalid', observed 'valid'",
+        "expected invalid, observed valid"
+      ],
+      "conformanceReasons": [
+        "verdict: manifest declares 'invalid', observed 'valid'",
+        "expected invalid, observed valid"
+      ],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vc73a5ea351b6a6af",
+      "file": "vectors-scitt-cose/statements/vc73a5ea351b6a6af.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "receipt-vds-unregistered"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "receipt-vds-unregistered"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vc8520277aa73cf0a",
+      "file": "vectors-scitt-cose/statements/vc8520277aa73cf0a.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "statement-not-yet-valid"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-not-yet-valid"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vecb11244fd522443",
+      "file": "vectors-scitt-cose/statements/vecb11244fd522443.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "critical-parameter-unprotected"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "critical-parameter-unprotected"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vf9463fb9663b49d5",
+      "file": "vectors-scitt-cose/statements/vf9463fb9663b49d5.json",
+      "kind": "accept",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "-",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "PASS",
+        "recompute": "PASS",
+        "tier": "PASS",
+        "self-check": "-"
+      },
+      "observed": {
+        "verdict": "valid",
+        "verdictWithoutKey": "valid",
+        "codes": [],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "valid",
+        "observerPosition": "host_vmi"
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    },
+    {
+      "id": "vfd2e3344cb6eefa6",
+      "file": "vectors-scitt-cose/statements/vfd2e3344cb6eefa6.json",
+      "kind": "reject",
+      "status": "PASS",
+      "conformance": "PASS",
+      "reasonParity": "PASS",
+      "gates": {
+        "gate0": "PASS",
+        "gate1": "-",
+        "recompute": "-",
+        "tier": "-",
+        "self-check": "PASS"
+      },
+      "observed": {
+        "verdict": "invalid",
+        "verdictWithoutKey": "invalid",
+        "codes": [
+          "critical-parameter-unprocessable"
+        ],
+        "primaryCode": null,
+        "result": null,
+        "absent": [
+          "primaryCode",
+          "result",
+          "result_without_key",
+          "tiers_with_key",
+          "tiers_without_key"
+        ],
+        "errors": []
+      },
+      "expected": {
+        "verdict": "invalid",
+        "codes": [
+          "critical-parameter-unprocessable"
+        ]
+      },
+      "declaredExclusion": null,
+      "inManifest": true,
+      "verifierRan": true,
+      "reasons": [],
+      "conformanceReasons": [],
+      "reasonParityFindings": []
+    }
+  ],
+  "verifierResult": {
+    "schema": "agent-evidence-vectors/verifier-result/v1",
+    "package": "agent-evidence-vectors",
+    "version": "0.39.0",
+    "versionSource": "installed",
+    "corpus": "scitt-cose-carriage-conformance",
+    "corpusDigest": "79d651d3e127ce9bb68d4bf782f86b4e79391962ddda37f131fba641ca0c20da",
+    "corpusRevision": "v0.39.0",
+    "corpusRevisionKind": "release-tag"
+  }
+}
