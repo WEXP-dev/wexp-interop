@@ -1,0 +1,303 @@
+{
+  "method": "Directed independent stdlib CBOR byte/time comparison; no imported upstream/reader code; two-case signature/root disambiguation using cryptography primitive",
+  "scope_limit": "Not general signature validation, inclusion-proof validation, full conformance, blind study, or independent-source claim; signature/root check limited to the base-vs-wrong-subject normalized collision",
+  "source_pins": {
+    "v039": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+    "v040": "67bf0158810bd224f50f9d6ee4689d8ea3ce2e6f",
+    "main_old28": "ec9ff76cfdad65390be2d28eb57b45a0b7db9681",
+    "pr833_new28": "f235c9ec06b0fd8f4bff1504e412e787865809ee"
+  },
+  "source_summaries": {
+    "v039": {
+      "commit": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+      "manifest_sha256": "86a22a1118aaf041d01fb0b3c99d4d307827d3b0803dc4d56e0face04bc770bb",
+      "vectors": 27,
+      "kinds": {
+        "reject": 17,
+        "accept": 6,
+        "indeterminate": 4
+      },
+      "all_content_ids_match_file_sha256": true,
+      "receipt_count": 29,
+      "receipt_iat_present": 28,
+      "receipt_iat_absent": 1,
+      "receipt_iat_deltas": {
+        "86400": 28,
+        "None": 1
+      },
+      "members_with_receipt_iat": 26,
+      "exp_claims": {
+        "vc1d2e16ca13eaeb3": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": 1789038000,
+          "nbf": null,
+          "exp_minus_time": 82800,
+          "nbf_minus_time": null,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": false,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1789041600,
+              "iat_minus_time": 86400
+            }
+          ]
+        }
+      },
+      "nbf_claims": {
+        "vc8520277aa73cf0a": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": null,
+          "nbf": 1820577600,
+          "exp_minus_time": null,
+          "nbf_minus_time": 31622400,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": true,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1789041600,
+              "iat_minus_time": 86400
+            }
+          ]
+        }
+      }
+    },
+    "v040": {
+      "commit": "67bf0158810bd224f50f9d6ee4689d8ea3ce2e6f",
+      "manifest_sha256": "86a22a1118aaf041d01fb0b3c99d4d307827d3b0803dc4d56e0face04bc770bb",
+      "vectors": 27,
+      "kinds": {
+        "reject": 17,
+        "accept": 6,
+        "indeterminate": 4
+      },
+      "all_content_ids_match_file_sha256": true,
+      "receipt_count": 29,
+      "receipt_iat_present": 28,
+      "receipt_iat_absent": 1,
+      "receipt_iat_deltas": {
+        "86400": 28,
+        "None": 1
+      },
+      "members_with_receipt_iat": 26,
+      "exp_claims": {
+        "vc1d2e16ca13eaeb3": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": 1789038000,
+          "nbf": null,
+          "exp_minus_time": 82800,
+          "nbf_minus_time": null,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": false,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1789041600,
+              "iat_minus_time": 86400
+            }
+          ]
+        }
+      },
+      "nbf_claims": {
+        "vc8520277aa73cf0a": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": null,
+          "nbf": 1820577600,
+          "exp_minus_time": null,
+          "nbf_minus_time": 31622400,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": true,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1789041600,
+              "iat_minus_time": 86400
+            }
+          ]
+        }
+      }
+    },
+    "main_old28": {
+      "commit": "ec9ff76cfdad65390be2d28eb57b45a0b7db9681",
+      "manifest_sha256": "04cba9409368c634ea31dfb8099d005ee94a9f88d9c38c5be75889318d8e72d1",
+      "vectors": 28,
+      "kinds": {
+        "reject": 17,
+        "accept": 7,
+        "indeterminate": 4
+      },
+      "all_content_ids_match_file_sha256": true,
+      "receipt_count": 30,
+      "receipt_iat_present": 29,
+      "receipt_iat_absent": 1,
+      "receipt_iat_deltas": {
+        "86400": 29,
+        "None": 1
+      },
+      "members_with_receipt_iat": 27,
+      "exp_claims": {
+        "vc1d2e16ca13eaeb3": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": 1789038000,
+          "nbf": null,
+          "exp_minus_time": 82800,
+          "nbf_minus_time": null,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": false,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1789041600,
+              "iat_minus_time": 86400
+            }
+          ]
+        }
+      },
+      "nbf_claims": {
+        "vc8520277aa73cf0a": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": null,
+          "nbf": 1820577600,
+          "exp_minus_time": null,
+          "nbf_minus_time": 31622400,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": true,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1789041600,
+              "iat_minus_time": 86400
+            }
+          ]
+        }
+      }
+    },
+    "pr833_new28": {
+      "commit": "f235c9ec06b0fd8f4bff1504e412e787865809ee",
+      "manifest_sha256": "91f04087d274640ff820e091af861dd4c75ae7ad61c57ed0ac627b1c7ba8244a",
+      "vectors": 28,
+      "kinds": {
+        "accept": 7,
+        "reject": 17,
+        "indeterminate": 4
+      },
+      "all_content_ids_match_file_sha256": true,
+      "receipt_count": 30,
+      "receipt_iat_present": 29,
+      "receipt_iat_absent": 1,
+      "receipt_iat_deltas": {
+        "0": 29,
+        "None": 1
+      },
+      "members_with_receipt_iat": 27,
+      "exp_claims": {
+        "vdd64a0d5c4f5a14a": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": 1788951600,
+          "nbf": null,
+          "exp_minus_time": -3600,
+          "nbf_minus_time": null,
+          "expired_zero_leeway": true,
+          "not_yet_valid_zero_leeway": false,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1788955200,
+              "iat_minus_time": 0
+            }
+          ]
+        }
+      },
+      "nbf_claims": {
+        "v52ba32fbd5ce07a1": {
+          "verification_time": "2026-09-09T12:00:00Z",
+          "epoch": 1788955200,
+          "exp": null,
+          "nbf": 1820491200,
+          "exp_minus_time": null,
+          "nbf_minus_time": 31536000,
+          "expired_zero_leeway": false,
+          "not_yet_valid_zero_leeway": true,
+          "receipts": [
+            {
+              "index": 0,
+              "iat_present": true,
+              "iat": 1788955200,
+              "iat_minus_time": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mapping_basis": "Normalized full fixture and expanded CBOR content, excluding only time values and signature bytes; the base-vs-wrong-subject collision is disambiguated by a receipt signature over independently recomputed root, not expected verdict metadata",
+  "signature_disambiguation": {
+    "new": {
+      "v67653217de557cfb": [
+        false
+      ],
+      "vb597197fe839c601": [
+        true
+      ]
+    },
+    "old": {
+      "v11816a7dc863a687": [
+        true
+      ],
+      "va6a19109d269c858": [
+        false
+      ]
+    }
+  },
+  "cryptography_version": "50.0.0",
+  "bijection_count": 28,
+  "renamed": 27,
+  "byte_identical": [
+    "va145ee9bd51df5f8"
+  ],
+  "v039_v040_all_27_fixture_bytes_identical": true,
+  "v039_v040_all_27_still_identical_on_main_old28": true,
+  "added_since_v040": [
+    "v209ac6253e0be7dd"
+  ],
+  "wire_change_counts": {
+    "receipt-iat": 29,
+    "receipt-signature": 29,
+    "statement-exp-or-nbf": 2,
+    "statement-signature": 2
+  },
+  "all_observed_wire_changes_allowlisted": true,
+  "all_cbor_objects_roundtrip_in_independent_encoder_preserving_original_map_order": true,
+  "all_decoded_header_map_orders_unchanged": true,
+  "all_json_fixture_serializations_roundtrip_byte_for_byte": true,
+  "all_present_time_changes_minus_86400_seconds": true,
+  "all_receipt_unprotected_headers_and_contained_proof_bytes_unchanged": true,
+  "expected_verdicts_codes_readings_per_case_conditions_and_cites_preserved": true,
+  "all_parent_links_preserved_under_id_map": true,
+  "global_condition_description_changes": {
+    "sc-c-9": {
+      "old": "exp, where present, is in the future",
+      "new": "exp, where present, is after verificationTime (expired at or after exp)"
+    },
+    "sc-c-10": {
+      "old": "nbf, where present, is in the past",
+      "new": "nbf, where present, is at or before verificationTime (not yet valid only before nbf)"
+    }
+  },
+  "script_sha256": "b8aac1ebbc3df42d420cb108b100ae0b2d101e5205e6b6f3f112329b117efe12"
+}

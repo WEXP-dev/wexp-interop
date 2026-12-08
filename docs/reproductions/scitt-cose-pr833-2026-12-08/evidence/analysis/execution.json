@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-12-08T19:27:29.172277+00:00",
+  "command": [
+    "python",
+    "/workspace/scratch/b6f1dec89059/evidence/analysis/audit_corpus.py"
+  ],
+  "stdout": "audit.stdout.json",
+  "exit_code": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "script_sha256": "b8aac1ebbc3df42d420cb108b100ae0b2d101e5205e6b6f3f112329b117efe12",
+  "artifacts": {
+    "mapping.csv": {
+      "bytes": 6345,
+      "sha256": "5df3b609f763d6af68fb1dfff651efccc28115a9fcbfe01676bf418aad2c6380"
+    },
+    "audit.json": {
+      "bytes": 9343,
+      "sha256": "9d37a294049ddf4c638858c81d50b74ebb286f0ff4c0b9e9951106519ac074b7"
+    },
+    "source-pins.json": {
+      "bytes": 11591,
+      "sha256": "6e68a5472970dd9cb0c872373614c7b65dc00347b5ce331e1f83f3ade5b034a2"
+    },
+    "mapping.json": {
+      "bytes": 77814,
+      "sha256": "c2cb84169164acbda44ff25c825bb456cb35267a88a42342a0a51c338a75409f"
+    }
+  },
+  "limitations": "Directed non-blind byte/time audit; cryptographic check only used to disambiguate two content-normalized members. No upstream generator/checker or Zhao reader was imported or executed."
+}

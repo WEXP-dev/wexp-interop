@@ -1,0 +1,37 @@
+rail: external  (external verifier: /workspace/scratch/b6f1dec89059/venv/bin/python /workspace/scratch/b6f1dec89059/evidence/prior/scitt_cose_reader.py)
+vector                                     status gate0      gate1      recompute  tier       self-check
+--------------------------------------------------------------------------------------------------------
+v139c7c9da64f5f2d                          PASS   PASS       PASS       PASS       PASS       -         
+v14d9149df97767ec                          PASS   PASS       -          -          -          PASS      
+v1f530825c049b5c6                          PASS   PASS       -          -          -          PASS      
+v2453f5d3874e67eb                          PASS   PASS       -          -          -          PASS      
+v2882ed105002be6d                          PASS   PASS       -          -          -          PASS      
+v49c7465a9620d71d                          PASS   PASS       -          -          -          PASS      
+v4e2a5ef173cb4151                          PASS   PASS       -          -          -          PASS      
+v52ba32fbd5ce07a1                          PASS   PASS       -          -          -          PASS      
+v535d8c48a6ca2454                          PASS   PASS       PASS       PASS       PASS       -         
+v6553f106e080e984                          PASS   PASS       -          -          -          PASS      
+v67653217de557cfb                          PASS   PASS       -          -          -          PASS      
+v73734de23f3e36e2                          PASS   PASS       -          -          -          PASS      
+v8147254c0dd7be34                          PASS   PASS       -          -          -          PASS      
+v8c69cad086d75110                          PASS   PASS       -          -          -          PASS      
+v9f584e38cad2a470                          PASS   PASS       -          -          -          PASS      
+va145ee9bd51df5f8                          PASS   PASS       -          -          -          PASS      
+va91b90f7f6e3cdfb                          PASS   PASS       -          -          -          PASS      
+vb3ac8275e26acd4f                          PASS   PASS       PASS       PASS       PASS       -         
+vb597197fe839c601                          PASS   PASS       PASS       PASS       PASS       -         
+vbb78b42e8fd4951a                          PASS   PASS       PASS       PASS       PASS       -         
+vbb94f6b4a1ef6ad8                          PASS   PASS       -          -          -          PASS      
+vc4bd31284bd34361                          PASS   PASS       -          -          -          PASS      
+vc5d48b7e4b46aa09                          PASS   PASS       -          -          -          PASS      
+vdd64a0d5c4f5a14a                          PASS   PASS       -          -          -          PASS      
+ve53ee4ad8ae6add4                          PASS   PASS       PASS       PASS       PASS       -         
+vea4375c1a0f44bdc                          PASS   PASS       -          -          -          PASS      
+vf468a8351c554358                          PASS   PASS       PASS       PASS       PASS       -         
+vf5d98f6f693fa412                          PASS   PASS       -          -          -          PASS      
+note: indeterminate family payload-format-undeclared: sniff-payload, typ-sufficient -- compatible with the rail's reported code set, which commits to no single reading (1 member(s))
+note: indeterminate family receipt-carries-no-inclusion-proof-type: unsupported-proof-type -- compatible with the rail's reported code set, which commits to no single reading (1 member(s))
+note: indeterminate family registration-time-not-carried: time-not-required -- the reading the rail committed to (1 member(s))
+note: indeterminate family two-roots-at-one-tree-size: verify-any-one -- the reading the rail committed to (1 member(s))
+totals: 28 vectors, 28 pass, 0 fail; report written to /workspace/scratch/b6f1dec89059/evidence/runs/reader/corrected-harness-report.json
+verifier: /workspace/scratch/b6f1dec89059/venv/bin/python /workspace/scratch/b6f1dec89059/evidence/prior/scitt_cose_reader.py ran on 28 of 28 vectors

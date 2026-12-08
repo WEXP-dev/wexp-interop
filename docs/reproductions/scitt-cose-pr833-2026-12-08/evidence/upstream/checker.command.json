@@ -1,0 +1,13 @@
+{
+  "name": "checker",
+  "command": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "corpora/vectors-scitt-cose/check_vectors.py",
+    "--json"
+  ],
+  "cwd": "/workspace/scratch/b6f1dec89059/pr833",
+  "started_at": "2026-12-08T19:23:31.083739+00:00",
+  "finished_at": "2026-12-08T19:23:31.245099+00:00",
+  "exit_code": 0,
+  "environment_overrides": {}
+}

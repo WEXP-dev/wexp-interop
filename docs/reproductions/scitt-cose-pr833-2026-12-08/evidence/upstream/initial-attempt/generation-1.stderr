@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/scitt-pr833-generation-1-s8p9u4en/corpora/vectors-scitt-cose/gen_vectors.py", line 1677, in <module>
+    main()
+  File "/tmp/scitt-pr833-generation-1-s8p9u4en/corpora/vectors-scitt-cose/gen_vectors.py", line 1581, in main
+    emit()
+  File "/tmp/scitt-pr833-generation-1-s8p9u4en/corpora/vectors-scitt-cose/gen_vectors.py", line 704, in emit
+    write(rel, body)
+  File "/tmp/scitt-pr833-generation-1-s8p9u4en/corpora/vectors-scitt-cose/gen_vectors.py", line 666, in write
+    with open(os.path.join(HERE, rel), "wb") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/scitt-pr833-generation-1-s8p9u4en/corpora/vectors-scitt-cose/statements/vb597197fe839c601.json'

@@ -1,0 +1,285 @@
+{
+  "cases": [
+    {
+      "id": "diagnostic-exp-before",
+      "field": "exp",
+      "claim_minus_verification_seconds": -1,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955199,
+      "file": "boundary-inputs/diagnostic-exp-before.json",
+      "file_sha256": "607bcad76abd96e8fc7329981b91b7c74f79a97b9f2804b6b09017a63d6ba729",
+      "expected_profile_time_verdict": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-expired"
+        ]
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 1,
+      "reader_result": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-expired"
+        ],
+        "profile": "aee-scitt-cose/v0.1"
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-exp-equal",
+      "field": "exp",
+      "claim_minus_verification_seconds": 0,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955200,
+      "file": "boundary-inputs/diagnostic-exp-equal.json",
+      "file_sha256": "4ea9e1e24e2fbf3896eae346b60b3f288a9051d424d39dacf0ef7609e25295a3",
+      "expected_profile_time_verdict": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-expired"
+        ]
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "4551e0a3d65494b1"
+        ]
+      },
+      "reader_matches_profile_time_expectation": false,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-exp-after",
+      "field": "exp",
+      "claim_minus_verification_seconds": 1,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955201,
+      "file": "boundary-inputs/diagnostic-exp-after.json",
+      "file_sha256": "00c21b7b86373c571222bd70ffc19253a806262d92b49584c6daf5d4ddc52cdd",
+      "expected_profile_time_verdict": {
+        "verdict": "valid",
+        "codes": []
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "095b9cbb8f3b8011"
+        ]
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-nbf-before",
+      "field": "nbf",
+      "claim_minus_verification_seconds": -1,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955199,
+      "file": "boundary-inputs/diagnostic-nbf-before.json",
+      "file_sha256": "33179a5d390470990c170ee2c5a68f6595291745b07a84d5531b9836aaa5fc69",
+      "expected_profile_time_verdict": {
+        "verdict": "valid",
+        "codes": []
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "5808fe4b2600aff5"
+        ]
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-nbf-equal",
+      "field": "nbf",
+      "claim_minus_verification_seconds": 0,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955200,
+      "file": "boundary-inputs/diagnostic-nbf-equal.json",
+      "file_sha256": "597f6eefe1c69b71d43c744c95451c059be0e0caede8ee840043e37434a0bea9",
+      "expected_profile_time_verdict": {
+        "verdict": "valid",
+        "codes": []
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "4b580ab99560f417"
+        ]
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-nbf-after",
+      "field": "nbf",
+      "claim_minus_verification_seconds": 1,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955201,
+      "file": "boundary-inputs/diagnostic-nbf-after.json",
+      "file_sha256": "88babff3cc2c6998b038ad37eee9ca4b1405700b3efcd80ffb624ce2ae2c686d",
+      "expected_profile_time_verdict": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-not-yet-valid"
+        ]
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 1,
+      "reader_result": {
+        "verdict": "invalid",
+        "codes": [
+          "statement-not-yet-valid"
+        ],
+        "profile": "aee-scitt-cose/v0.1"
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-iat-before",
+      "field": "iat",
+      "claim_minus_verification_seconds": -1,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955199,
+      "file": "boundary-inputs/diagnostic-iat-before.json",
+      "file_sha256": "568d5639feddb9226d660e407a55fdc52668dd9b5fcc8521a62683b41064779f",
+      "expected_profile_time_verdict": {
+        "verdict": "valid",
+        "codes": []
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "cb973ece6a5c9285"
+        ]
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-iat-equal",
+      "field": "iat",
+      "claim_minus_verification_seconds": 0,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955200,
+      "file": "boundary-inputs/diagnostic-iat-equal.json",
+      "file_sha256": "b772b50c179f9da4a57201343cd6b4399ebe530dc41f5b3595aaa39e22a606e9",
+      "expected_profile_time_verdict": {
+        "verdict": "valid",
+        "codes": []
+      },
+      "expected_receipt_chronology_consistent": true,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "cb973ece6a5c9285"
+        ]
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [],
+      "checker_other_failures": []
+    },
+    {
+      "id": "diagnostic-iat-after",
+      "field": "iat",
+      "claim_minus_verification_seconds": 1,
+      "verification_epoch": 1788955200,
+      "claim_value": 1788955201,
+      "file": "boundary-inputs/diagnostic-iat-after.json",
+      "file_sha256": "f53061b05204381571cce625cd8210fbbac580a70ce9474bb7e6500a3919c49a",
+      "expected_profile_time_verdict": {
+        "verdict": "valid",
+        "codes": []
+      },
+      "expected_receipt_chronology_consistent": false,
+      "statement_signature_valid": true,
+      "receipt_signature_over_recomputed_single_leaf_root_valid": true,
+      "construction": "Fresh local diagnostic generated with published fixture test keys; both signatures and single-leaf receipt regenerated; fixed verificationTime; not an upstream corpus member.",
+      "reader_exit_code": 0,
+      "reader_result": {
+        "verdict": "valid",
+        "codes": [],
+        "profile": "aee-scitt-cose/v0.1",
+        "receiptsVerified": 1,
+        "roots": [
+          "cb973ece6a5c9285"
+        ]
+      },
+      "reader_matches_profile_time_expectation": true,
+      "checker_clock_failures": [
+        "diagnostic-iat-after: receipt 0 carries iat 1788955201, +1 s after its verificationTime 1788955200: a registration recorded after the instant the statement is verified at"
+      ],
+      "checker_other_failures": []
+    }
+  ],
+  "reader_profile_time_mismatches": [
+    "diagnostic-exp-equal"
+  ],
+  "checker_chronology_expected_diagnostics": [
+    "diagnostic-iat-after"
+  ],
+  "scope": "Nine signed out-of-corpus controls. iat future is corpus chronology inconsistency, not a normative profile rejection inferred from RFC7519 alone."
+}

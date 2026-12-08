@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "/workspace/scratch/b6f1dec89059/evidence/prior/scitt_cose_reader.py",
+    "/workspace/scratch/b6f1dec89059/evidence/runs/reader/boundary-inputs/diagnostic-nbf-after.json"
+  ],
+  "cwd": "/workspace/scratch/b6f1dec89059/pr833",
+  "started_at": "2026-12-08T19:23:42.367287+00:00",
+  "finished_at": "2026-12-08T19:23:42.409907+00:00",
+  "exit_code": 1
+}

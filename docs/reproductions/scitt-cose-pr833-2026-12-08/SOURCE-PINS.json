@@ -1,0 +1,109 @@
+{
+  "record_id": "SCITT-COSE-CLOCK-FIX-20261208-001",
+  "source_repository": "https://github.com/probityai/agent-evidence-vectors",
+  "corpus_commits": {
+    "v039": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+    "v040": "67bf0158810bd224f50f9d6ee4689d8ea3ce2e6f",
+    "main_old28": "ec9ff76cfdad65390be2d28eb57b45a0b7db9681",
+    "pr833_new28": "f235c9ec06b0fd8f4bff1504e412e787865809ee"
+  },
+  "corrected_manifest": {
+    "path": "corpora/vectors-scitt-cose/MANIFEST.json",
+    "sha256": "91f04087d274640ff820e091af861dd4c75ae7ad61c57ed0ac627b1c7ba8244a",
+    "corpus_digest": "2930066c05045601b7a3702d3bd8c058ca798f7a82ecdae7dc99b04ae98f81dd"
+  },
+  "all_fixture_hashes": "evidence/analysis/source-pins.json",
+  "reader": {
+    "repository": "https://github.com/zhaoxinghua09-cell/lgd-passport",
+    "commit": "0dc0f3213f2a611b9c35afa8ca796adfefa50281",
+    "path": "interop/scitt_cose_reader.py",
+    "sha256": "0ffa222e2cf07a8136e9448fa1d62264b414239ec7fce043870d75f27be7b2a5"
+  },
+  "historical_wexp_record": {
+    "repository": "https://github.com/WEXP-dev/wexp-interop",
+    "commit": "8dcb8965355cb891072f232dd0371273939cafc1",
+    "path": "docs/reproductions/zhao-r12-2026-12-04/README.md"
+  },
+  "integration_status_as_observed": {
+    "checked_at_utc": "2026-12-08 19:25:13 UTC",
+    "pr833": {
+      "state": "open",
+      "merged": false,
+      "head_sha": "f235c9ec06b0fd8f4bff1504e412e787865809ee",
+      "base_sha": "0a3889e5d23ddcde22fbf3fc82f281835672f08b",
+      "closed_at": null,
+      "updated_at": "2026-12-06T12:49:08Z",
+      "url": "https://github.com/probityai/agent-evidence-vectors/pull/833"
+    },
+    "pr855": {
+      "state": "closed",
+      "merged": false,
+      "head_sha": "ce4818508cc90908680f5a82e854b19fe6e517c4",
+      "base_sha": "3d0128616ef4608e3089ed6771b1721899476c00",
+      "closed_at": "2026-12-08T17:59:58Z",
+      "updated_at": "2026-12-08T17:59:58Z",
+      "url": "https://github.com/probityai/agent-evidence-vectors/pull/855"
+    },
+    "pr862": {
+      "url": "https://github.com/probityai/agent-evidence-vectors/pull/862",
+      "number": 862,
+      "state": "open",
+      "merged": false,
+      "head_sha": "8654c9af856842ba0b60cc6114b769a8458ab099"
+    },
+    "pr862_listed_members": [
+      752,
+      757,
+      787,
+      844,
+      849
+    ],
+    "status_scope": "Historical API observation; not a prediction of current status."
+  },
+  "primary_sources": [
+    {
+      "role": "original byte finding",
+      "url": "https://github.com/WEXP-dev/wexp-interop/blob/8dcb8965355cb891072f232dd0371273939cafc1/docs/reproductions/zhao-r12-2026-12-04/expiry/EXPIRY-REVIEW.md"
+    },
+    {
+      "role": "original user comment",
+      "url": "https://github.com/probityai/agent-evidence-vectors/issues/821#issuecomment-7420521569"
+    },
+    {
+      "role": "Zhao causal acknowledgement",
+      "url": "https://github.com/probityai/agent-evidence-vectors/issues/821#issuecomment-7428545490"
+    },
+    {
+      "role": "prior corrected 27-member replay",
+      "url": "https://github.com/probityai/agent-evidence-vectors/pull/833#issuecomment-7454892149"
+    },
+    {
+      "role": "maintainer response on boundary text",
+      "url": "https://github.com/probityai/agent-evidence-vectors/pull/833#issuecomment-7455287507"
+    },
+    {
+      "role": "maintainer confirmation",
+      "url": "https://github.com/probityai/agent-evidence-vectors/issues/821#issuecomment-7522260072"
+    },
+    {
+      "role": "prospective Zhao rerun",
+      "url": "https://github.com/probityai/agent-evidence-vectors/issues/821#issuecomment-7527916861"
+    },
+    {
+      "role": "batch closure comment",
+      "url": "https://github.com/probityai/agent-evidence-vectors/pull/855#issuecomment-7526104206"
+    },
+    {
+      "role": "pinned temporal profile",
+      "url": "https://github.com/probityai/agent-evidence-vectors/blob/f235c9ec06b0fd8f4bff1504e412e787865809ee/profiles/scitt-cose.md"
+    },
+    {
+      "role": "CWT claim definitions",
+      "url": "https://www.rfc-editor.org/rfc/rfc8392.html#section-3.1"
+    },
+    {
+      "role": "JWT claim definitions inherited by CWT",
+      "url": "https://www.rfc-editor.org/rfc/rfc7519.html#section-4.1"
+    }
+  ]
+}

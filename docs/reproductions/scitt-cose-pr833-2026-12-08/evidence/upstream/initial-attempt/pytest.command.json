@@ -1,0 +1,15 @@
+{
+  "name": "pytest",
+  "command": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "corpora/vectors-scitt-cose/tests",
+    "tests/test_epoch_literals.py"
+  ],
+  "cwd": "/workspace/scratch/b6f1dec89059/pr833",
+  "started_at": "2026-12-08T19:23:03.763283+00:00",
+  "finished_at": "2026-12-08T19:23:05.518366+00:00",
+  "exit_code": 0
+}

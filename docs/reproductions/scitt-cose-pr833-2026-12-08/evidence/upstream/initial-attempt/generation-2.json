@@ -1,0 +1,17 @@
+{
+  "name": "generation-2",
+  "command": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "corpora/vectors-scitt-cose/gen_vectors.py"
+  ],
+  "cwd": "/tmp/scitt-pr833-generation-2-f41xugxd",
+  "started_at": "2026-12-08T19:23:03.765688+00:00",
+  "finished_at": "2026-12-08T19:23:03.973154+00:00",
+  "exit_code": 1,
+  "inputs": {
+    "corpora/vectors-scitt-cose/gen_vectors.py": "2bdafa60c0fa1d8f6fd6ad940ec0b48eb4d99c7c961291824ab6360d70c1a083",
+    "corpora/vectors-scitt-cose/digest.py": "cadf433459d43919b993bd8939e6f10009d98ed526929a315d4c936c20c423c3",
+    "vectors/MANIFEST.json": "5f828f57e4e6845a48d802ae6c9a32d3365b092aa7d23969a2daa7438ac7f368"
+  },
+  "generated_hashes": {}
+}

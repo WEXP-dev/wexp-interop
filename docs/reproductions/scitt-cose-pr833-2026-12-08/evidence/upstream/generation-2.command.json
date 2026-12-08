@@ -1,0 +1,12 @@
+{
+  "name": "generation-2",
+  "command": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "corpora/vectors-scitt-cose/gen_vectors.py"
+  ],
+  "cwd": "/tmp/scitt-pr833-generation-2-n8rj0kt9",
+  "started_at": "2026-12-08T19:23:31.086077+00:00",
+  "finished_at": "2026-12-08T19:23:31.250610+00:00",
+  "exit_code": 0,
+  "environment_overrides": {}
+}

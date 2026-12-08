@@ -1,0 +1,126 @@
+{
+  "record_id": "SCITT-COSE-CLOCK-FIX-20261208-001",
+  "record_kind": "directed-correction-review-and-pinned-reader-replay",
+  "schema_status": "Bounded study record; not a standardized WEXP appraisal or certificate",
+  "date": "2026-12-08",
+  "publication_state": "Repository record; the containing Git commit identifies this edition. No release, DOI or catalog admission is claimed.",
+  "auditor_question": "Do the corrected SCITT/COSE fixture bytes support the intended temporal predicates at each fixture verificationTime, preserve scenario correspondence, and reproduce with the pinned supplied reader, including exact time boundaries?",
+  "corpus_commit": "f235c9ec06b0fd8f4bff1504e412e787865809ee",
+  "corpus_digest": "2930066c05045601b7a3702d3bd8c058ca798f7a82ecdae7dc99b04ae98f81dd",
+  "manifest_sha256": "91f04087d274640ff820e091af861dd4c75ae7ad61c57ed0ac627b1c7ba8244a",
+  "reader_commit": "0dc0f3213f2a611b9c35afa8ca796adfefa50281",
+  "reader_sha256": "0ffa222e2cf07a8136e9448fa1d62264b414239ec7fce043870d75f27be7b2a5",
+  "previous_record": "https://github.com/WEXP-dev/wexp-interop/blob/8dcb8965355cb891072f232dd0371273939cafc1/docs/reproductions/zhao-r12-2026-12-04/README.md",
+  "previous_corrected_27_record": "https://github.com/probityai/agent-evidence-vectors/pull/833#issuecomment-7454892149",
+  "source_pins": {
+    "v039": "87eae0bddf217e242c1d85c25c6271c5725f819f",
+    "v040": "67bf0158810bd224f50f9d6ee4689d8ea3ce2e6f",
+    "main_old28": "ec9ff76cfdad65390be2d28eb57b45a0b7db9681",
+    "pr833_new28": "f235c9ec06b0fd8f4bff1504e412e787865809ee"
+  },
+  "relationships": {
+    "execution": "Analysis scripts and runs prepared and executed by an AI assistant at Mikhail Sergeev's request; no separate manual rerun or fresh Zhao-operated run is claimed.",
+    "expectations_known_before_execution": true,
+    "blind": false,
+    "prior_collaboration_disclosed_in_historical_record": true,
+    "unchanged_supplied_reader": true,
+    "new_independent_full_verifier": false,
+    "separate_byte_decoder": true,
+    "shared_cryptographic_primitive": "cryptography Ed25519",
+    "local_boundary_plan": "Written before reader/checker execution, after source inspection; not independently preregistered"
+  },
+  "observed": {
+    "source_fixtures_decoded": 110,
+    "current_corpus": {
+      "accept": 7,
+      "reject": 17,
+      "indeterminate": 4
+    },
+    "id_mapping_count": 28,
+    "renamed": 27,
+    "unchanged_id": "va145ee9bd51df5f8",
+    "expected_results_preserved": true,
+    "parent_links_preserved": true,
+    "all_30_receipt_proof_headers_byte_identical": true,
+    "receipt_iat_claims": 29,
+    "members_with_iat": 27,
+    "receipt_iat_absent": 1,
+    "all_present_iat_equal_verification_time": true,
+    "reader_corpus": {
+      "executed": 28,
+      "pass": 28,
+      "fail": 0,
+      "reasonParityMismatch": 0,
+      "suiteRefusals": 0
+    },
+    "upstream_checker_passed_members": 28,
+    "upstream_targeted_tests_passed": 37,
+    "clean_generations": 2,
+    "generated_files_per_run": 30,
+    "generation_bytes_identical": true
+  },
+  "temporal_policy": {
+    "verification_time": "2026-09-09T12:00:00Z",
+    "epoch": 1788955200,
+    "leeway_seconds": 0,
+    "expired_predicate": "T >= exp",
+    "not_yet_valid_predicate": "T < nbf",
+    "receipt_chronology_conflict": "iat > T, corpus coherence check; not a universal CWT/profile rejection rule"
+  },
+  "separate_diagnostics": {
+    "out_of_corpus": true,
+    "new_signed_local_inputs": 9,
+    "exp_nbf_cases": 6,
+    "reader_exp_nbf_matches": 5,
+    "reader_exp_equality_actual": "valid",
+    "reader_exp_equality_expected": "invalid / statement-expired",
+    "receipt_iat_cases": 3,
+    "reader_iat_results": [
+      "valid",
+      "valid",
+      "valid"
+    ],
+    "checker_detected_only_future_iat": true,
+    "receipt_iat_on_all_exp_nbf_cases": "T; no future-iat confound",
+    "upstream_source_modified": false,
+    "reader_source_modified": false
+  },
+  "supported_conclusions": [
+    "The specific issue821 byte-clock contradiction is corrected at the pinned PR head.",
+    "The supplied reader matches the corrected corpus, including odd-tree-right-edge.",
+    "All historical 27 fixture bytes are identical between v0.39.0 and v0.40.0.",
+    "Content ID migration preserves expected semantics and parent links.",
+    "The pinned reader still mishandles exp equality on a separately signed local case.",
+    "Finite-corpus agreement does not establish complete temporal semantics."
+  ],
+  "not_established": [
+    "merge or release of the inspected correction",
+    "fresh Zhao-operator replay of the corrected 28-member corpus",
+    "blind independence",
+    "new independent full verifier implementation",
+    "universal CWT or SCITT conformance",
+    "real-world registration time",
+    "truth or completeness of observations",
+    "source independence",
+    "non-equivocation or complete log size",
+    "WEXP Core/Coverage conformance or cross-protocol interoperability",
+    "current results for other r12 corpus layers"
+  ],
+  "historical_disposition": "Preserve r12 26/27 and other layer counts with original version scope; append this record, do not relabel prior results.",
+  "evidence": {
+    "byte_audit": "evidence/analysis/audit.json",
+    "id_map": "evidence/analysis/mapping.json",
+    "byte_run": "evidence/analysis/execution.json",
+    "reader_run": "evidence/reader/corrected-harness-report.json",
+    "boundary_plan": "evidence/reader/boundary-plan.json",
+    "boundary_results": "evidence/reader/boundary-results.json",
+    "upstream_checks": "evidence/upstream/summary.json",
+    "integration_status": "SOURCE-PINS.json#/integration_status_as_observed",
+    "file_manifest": "FILES.sha256"
+  },
+  "record_revision": 1,
+  "integrity": "Source-byte IDs, saved evidence hashes and mapping checked; this does not authenticate the truth of the asserted times.",
+  "execution": "local-run-completed",
+  "external_reproduction_of_this_record": "not-performed",
+  "author_review_of_this_record": "not-performed"
+}

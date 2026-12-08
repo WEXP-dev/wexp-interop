@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "corpus_commit": "f235c9ec06b0fd8f4bff1504e412e787865809ee",
+  "reader_commit": "0dc0f3213f2a611b9c35afa8ca796adfefa50281",
+  "reader_sha256": "0ffa222e2cf07a8136e9448fa1d62264b414239ec7fce043870d75f27be7b2a5",
+  "manifest_sha256": "91f04087d274640ff820e091af861dd4c75ae7ad61c57ed0ac627b1c7ba8244a",
+  "harness_sha256": "390b9dc36eb302813297517a6a643f2dcc92b4531424dc9ca94a9c6671b7e587",
+  "packages": {
+    "cbor2": "5.9.0",
+    "cryptography": "50.0.0",
+    "pycose": "1.1.0",
+    "pytest": "9.2.0"
+  },
+  "relationship": "Directed verification after inspecting known expectations and prior collaborative reports; one operator, non-blind; supplied reader unchanged.",
+  "network": "No network isolation is asserted. Reviewed reader makes local file/crypto computations."
+}

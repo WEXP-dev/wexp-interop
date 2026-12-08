@@ -1,0 +1,18 @@
+{
+  "name": "pytest",
+  "command": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "corpora/vectors-scitt-cose/tests",
+    "tests/test_epoch_literals.py"
+  ],
+  "cwd": "/workspace/scratch/b6f1dec89059/pr833",
+  "started_at": "2026-12-08T19:23:31.084099+00:00",
+  "finished_at": "2026-12-08T19:23:32.630448+00:00",
+  "exit_code": 0,
+  "environment_overrides": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+  }
+}

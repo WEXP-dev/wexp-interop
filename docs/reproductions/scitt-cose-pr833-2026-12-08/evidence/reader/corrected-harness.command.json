@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/workspace/scratch/b6f1dec89059/venv/bin/python",
+    "/workspace/scratch/b6f1dec89059/pr833/packaging/run_vectors.py",
+    "--corpus",
+    "vectors-scitt-cose",
+    "--verifier",
+    "/workspace/scratch/b6f1dec89059/venv/bin/python /workspace/scratch/b6f1dec89059/evidence/prior/scitt_cose_reader.py",
+    "--report",
+    "/workspace/scratch/b6f1dec89059/evidence/runs/reader/corrected-harness-report.json"
+  ],
+  "cwd": "/workspace/scratch/b6f1dec89059/pr833",
+  "started_at": "2026-12-08T19:23:39.549194+00:00",
+  "finished_at": "2026-12-08T19:23:42.099290+00:00",
+  "exit_code": 0
+}
