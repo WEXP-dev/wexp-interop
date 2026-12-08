@@ -1,5 +1,7 @@
 # Collection structure and card contract
 
+The existing card contract applies to admitted experimental packages. Adjacent appraisal and composition reviews may be staged separately under `docs/reviews/`; they are not catalog entries, Core-02 mappings or interoperability results by default. See [research tracks](RESEARCH-TRACKS.md).
+
 The collection uses one hierarchy for every experiment:
 
 ```text

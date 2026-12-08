@@ -1,6 +1,10 @@
 # WEXP interoperability records
 
-This repository collects versioned experimental packages and their reproduction materials. Each experiment has the same location under `experiments/`; each package has an external card and a separately identified payload. The [generated catalog](catalog.json) is an index of those cards, not a second source of experimental results.
+This repository collects reproducible engineering studies of evidence appraisal, interoperability and cross-specification composition. The existing versioned experimental packages and their reproduction materials retain their original scope and status. Each experiment has the same location under `experiments/`; each package has an external card and a separately identified payload. The [generated catalog](catalog.json) is an index of those cards, not a second source of experimental results.
+
+## Research tracks
+
+See [research tracks and admission boundaries](docs/RESEARCH-TRACKS.md). Adjacent reviews are separate from the historical catalog.
 
 ## Experimental records
 
