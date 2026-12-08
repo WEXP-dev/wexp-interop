@@ -1,0 +1,223 @@
+[
+  {
+    "id": "Z01",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "accept"
+  },
+  {
+    "id": "Z02",
+    "policy": "A",
+    "proof": "C",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "zone-input"
+  },
+  {
+    "id": "Z03",
+    "policy": "A",
+    "proof": "B",
+    "mode": "digest",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "zone-input"
+  },
+  {
+    "id": "Z04",
+    "policy": "A",
+    "proof": "B",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "accept"
+  },
+  {
+    "id": "Z05",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "C",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "result-digest"
+  },
+  {
+    "id": "Z06",
+    "policy": "H",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "H",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "zone-input"
+  },
+  {
+    "id": "Z07",
+    "policy": "H",
+    "proof": "H",
+    "mode": "geometry",
+    "result": "H",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "predicate"
+  },
+  {
+    "id": "Z08",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      3,
+      2
+    ],
+    "expected": "accept"
+  },
+  {
+    "id": "Z09",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": false,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "commitment"
+  },
+  {
+    "id": "Z10",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": false,
+    "age": 40,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "challenge"
+  },
+  {
+    "id": "M01",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 61,
+    "subject": true,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "age"
+  },
+  {
+    "id": "M02",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": false,
+    "observed": true,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "subject"
+  },
+  {
+    "id": "M03",
+    "policy": "A",
+    "proof": "A",
+    "mode": "geometry",
+    "result": "A",
+    "commitment": true,
+    "challenge": true,
+    "age": 40,
+    "subject": true,
+    "observed": false,
+    "point": [
+      2,
+      2
+    ],
+    "expected": "time-missing"
+  }
+]

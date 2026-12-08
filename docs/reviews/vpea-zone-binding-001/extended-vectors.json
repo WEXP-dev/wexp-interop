@@ -1,0 +1,113 @@
+{
+  "mno": [
+    {
+      "id": "S01",
+      "changes": {},
+      "expected": "accept",
+      "tamper": false
+    },
+    {
+      "id": "S02",
+      "changes": {
+        "observed-at": 939
+      },
+      "expected": "age",
+      "tamper": false
+    },
+    {
+      "id": "S03",
+      "changes": {
+        "subject-ref": "other"
+      },
+      "expected": "subject",
+      "tamper": false
+    },
+    {
+      "id": "S04",
+      "changes": {
+        "location-commitment": "other"
+      },
+      "expected": "commitment",
+      "tamper": false
+    },
+    {
+      "id": "S05",
+      "changes": {
+        "challenge": "other"
+      },
+      "expected": "challenge",
+      "tamper": false
+    },
+    {
+      "id": "S06",
+      "changes": {
+        "profile": "unknown"
+      },
+      "expected": "profile",
+      "tamper": false
+    },
+    {
+      "id": "S07",
+      "changes": {
+        "observed-at": 940
+      },
+      "expected": "accept",
+      "tamper": false
+    },
+    {
+      "id": "S08",
+      "changes": {
+        "observed-at": 1001
+      },
+      "expected": "future",
+      "tamper": false
+    },
+    {
+      "id": "S09",
+      "changes": {
+        "observed-at": null
+      },
+      "expected": "time-missing",
+      "tamper": false
+    },
+    {
+      "id": "S10",
+      "changes": {},
+      "expected": "signature",
+      "tamper": true
+    }
+  ],
+  "geometry": [
+    {
+      "id": "G01",
+      "kind": "rounding",
+      "boundary": "1.04",
+      "point": "1.03",
+      "expected": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "uncertainty",
+      "boundary": "4",
+      "point": "3.8",
+      "radius": "0.3",
+      "expected": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "boundary",
+      "boundary": "4",
+      "point": "4",
+      "expected": [
+        false,
+        true
+      ]
+    }
+  ]
+}

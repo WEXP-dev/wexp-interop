@@ -1,0 +1,9 @@
+{
+  "executable_input_changes": [],
+  "documentation_changes": [
+    "public README and license scope",
+    "exclude private reports"
+  ],
+  "expected_outcome_changes": [],
+  "execution": "pending"
+}
