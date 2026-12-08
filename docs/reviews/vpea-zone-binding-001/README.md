@@ -1,5 +1,5 @@
 # Geographic zone binding: differential appraisal review
-Unilateral research preparation; not WEXP conformance or independent interop. 26 expected cases: 13 semantic, 10 synthetic Ed25519, 3 decimal controls. Equal parsed geometry does not identify exact source bytes. A verifier must derive geometry and digest from the same trusted policy bytes. See SOURCES.md and proposed-text.md. No real ZKP, TPM, MNO, certificate chain, commitment opening or general geographic engine. The public composition has not yet been executed; results are pending.
+Unilateral research preparation; not WEXP conformance or independent interop. 26 expected cases: 13 semantic, 10 synthetic Ed25519, 3 decimal controls. Equal parsed geometry does not identify exact source bytes. A verifier must derive geometry and digest from the same trusted policy bytes. See SOURCES.md and proposed-text.md. No real ZKP, TPM, MNO, certificate chain, commitment opening or general geographic engine. The frozen public composition was executed successfully on 2026-12-08; see REPLAY.md for evidence and limits.
 
 ## Reproduce
 ```sh
