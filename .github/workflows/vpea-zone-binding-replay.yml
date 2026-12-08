@@ -1,0 +1,47 @@
+name: V-PEA synthetic review replay
+on:
+  pull_request:
+    paths:
+      - 'docs/reviews/vpea-zone-binding-001/**'
+      - '.github/workflows/vpea-zone-binding-replay.yml'
+  push:
+    branches: [main, review/vpea-zone-binding-001]
+    paths:
+      - 'docs/reviews/vpea-zone-binding-001/**'
+      - '.github/workflows/vpea-zone-binding-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: docs/reviews/vpea-zone-binding-001
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Replay frozen inputs twice
+        run: |
+          set -eu
+          python -m pip install cryptography==46.0.4
+          python --version
+          python -m pip show cryptography
+          sha256sum -c VERIFIED.sha256
+          for n in 1 2; do
+            (python appraiser.py && python extended_checks.py) > run-$n.txt
+          done
+          cmp run-1.txt run-2.txt
+          test "$(grep -Ec '^(Z|M|S|G)[0-9]{2} ' run-1.txt)" -eq 26
+          cat run-1.txt
+          sha256sum run-1.txt run-2.txt
+          sha256sum -c VERIFIED.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vpea-replay
+          path: docs/reviews/vpea-zone-binding-001/run-*.txt
+          if-no-files-found: error

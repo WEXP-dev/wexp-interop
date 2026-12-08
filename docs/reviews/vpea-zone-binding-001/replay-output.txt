@@ -1,0 +1,32 @@
+{
+  "A": "4e659b30c414ed89220845a6d23af62355e4d6be6bd85ace887e6ed3da622061",
+  "B": "321b3398890d54c15036d2150eb5665b51ce6d8fdf3b7d15cec0863249c1a63a",
+  "C": "f326c1f1e8cc8004dca927a21e69b1bec7920174d5a7a7484727713567b94d9c",
+  "H": "6969a4351f39e61f6a6713f3b96f8b9049d9d41c1adce2481f118e8756c8b96a"
+}
+Z01 accept
+Z02 zone-input
+Z03 zone-input
+Z04 accept
+Z05 result-digest
+Z06 zone-input
+Z07 predicate
+Z08 accept
+Z09 commitment
+Z10 challenge
+M01 age
+M02 subject
+M03 time-missing
+S01 accept
+S02 age
+S03 subject
+S04 commitment
+S05 challenge
+S06 profile
+S07 accept
+S08 future
+S09 time-missing
+S10 signature
+G01 [True, False]
+G02 [True, False]
+G03 [False, True]
