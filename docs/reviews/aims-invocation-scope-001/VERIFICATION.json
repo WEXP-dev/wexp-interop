@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-09T06:25:11.806485+00:00",
+  "command": "python3 verify_artifacts.py",
+  "python_version": "3.12.16",
+  "implementation": "CPython",
+  "exit_code": 0,
+  "stderr": "",
+  "verifier_sha256": "0a60523d43dab3fa93b0f13fb09fd839b4a350e3239802489ea3d2d7cfc0eec0",
+  "expected_delta_sha256_before_run": "f7058630f58fe646a2016b6e2450eea718027ca3e7d8e3ec0241fb8fa6f4a2de",
+  "stdout_sha256": "cc2c0eedba5e5f4c07ba1c98e2b3eba6bef448dd018eb05ff207d449109d1434",
+  "scope": "Artifact and answer comparison during publication preparation; not a new external semantic reading."
+}

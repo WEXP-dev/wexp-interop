@@ -1,0 +1,257 @@
+{
+  "scope": "Exact artifact and answer comparison; not a semantic reader implementation.",
+  "challenge_sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d",
+  "reveal_sha256": "8f38d361e5743a39f2c56f17e681a4d7948236912b64fecf6f573b60fcce6acd",
+  "original_response_sha256": "e641e0b1338e1ba9a443c363086de7cb7f6457b3a70603418a4f1058f6b4ffca",
+  "pairs": 7,
+  "scored_fields_per_pair": 5,
+  "field_matches": 35,
+  "field_comparisons": [
+    {
+      "case_id": "Q-2230201711",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-2230201711",
+      "field": "resolved_invocation_refs",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-2230201711",
+      "field": "invocation_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-2230201711",
+      "field": "final_event_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-2230201711",
+      "field": "final_claims",
+      "expected": "conflict",
+      "actual": "conflict",
+      "match": true
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "field": "resolved_invocation_refs",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "field": "invocation_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "field": "final_event_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "field": "final_claims",
+      "expected": "consistent",
+      "actual": "consistent",
+      "match": true
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "field": "resolved_invocation_refs",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "field": "invocation_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "field": "final_event_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "field": "final_claims",
+      "expected": "consistent",
+      "actual": "consistent",
+      "match": true
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "field": "resolved_invocation_refs",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "field": "invocation_refs_in_pair",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "field": "final_event_refs_in_pair",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "field": "final_claims",
+      "expected": "consistent",
+      "actual": "consistent",
+      "match": true
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "field": "resolved_invocation_refs",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "field": "invocation_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "field": "final_event_refs_in_pair",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "field": "final_claims",
+      "expected": "consistent",
+      "actual": "consistent",
+      "match": true
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "field": "resolved_invocation_refs",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "field": "invocation_refs_in_pair",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "field": "final_event_refs_in_pair",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "field": "final_claims",
+      "expected": "consistent",
+      "actual": "consistent",
+      "match": true
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "field": "raw_reports",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "field": "resolved_invocation_refs",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "field": "invocation_refs_in_pair",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "field": "final_event_refs_in_pair",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "field": "final_claims",
+      "expected": "unresolved",
+      "actual": "unresolved",
+      "match": true
+    }
+  ],
+  "reasons": "Seven free-text reasons reviewed for semantic consistency; not scored against expected text."
+}

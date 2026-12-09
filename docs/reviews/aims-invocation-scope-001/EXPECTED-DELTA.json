@@ -1,0 +1,84 @@
+{
+  "study_id": "AIMS-INVOCATION-SCOPE-001",
+  "prepared_before_packaged_check": true,
+  "purpose": "Package existing semantic-reading evidence and verify artifact identity and answer agreement.",
+  "input_changes": [],
+  "expected_answer_changes": [],
+  "new_external_semantic_readings": 0,
+  "preserved_artifacts": [
+    {
+      "path": "AIMS_Scope_Blind_Response.json",
+      "bytes": 3139,
+      "sha256": "e641e0b1338e1ba9a443c363086de7cb7f6457b3a70603418a4f1058f6b4ffca"
+    },
+    {
+      "path": "aims-scope-reader-pack.zip",
+      "bytes": 3328,
+      "sha256": "b2bc739badcab6ce41843675bb85bd0502a850ff670ca3f9c06437be18406da3"
+    },
+    {
+      "path": "reader-pack/README.md",
+      "bytes": 2799,
+      "sha256": "a3a692be2f94826f73e073430b0df42a74ddcf794384a3fa1a4ff17d1b5b5b38"
+    },
+    {
+      "path": "reader-pack/challenge.json",
+      "bytes": 6525,
+      "sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d"
+    },
+    {
+      "path": "reader-pack/commitment.json",
+      "bytes": 424,
+      "sha256": "12ed601c77099faf8a1208f8e74cdea975739741d4a99ab3b021ba858c93d22f"
+    },
+    {
+      "path": "reader-pack/response-template.json",
+      "bytes": 1747,
+      "sha256": "e95d721cb4089bf21b770329fb025189d6df56b00e2f103be421bb275f4b95ff"
+    },
+    {
+      "path": "reveal.json",
+      "bytes": 1739,
+      "sha256": "8f38d361e5743a39f2c56f17e681a4d7948236912b64fecf6f573b60fcce6acd"
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 5769,
+      "sha256": "f715b62620e53793470b3c6a60aa1935a3ee0275290324bc150b7dfa82ee294b"
+    },
+    {
+      "path": "section11-proposed.txt",
+      "bytes": 1283,
+      "sha256": "eae8f86d061e46c44c171192e806b1f1eac3c25da67e2a5c277af1cd771e60aa"
+    },
+    {
+      "path": "verify_artifacts.py",
+      "bytes": 3883,
+      "sha256": "0a60523d43dab3fa93b0f13fb09fd839b4a350e3239802489ea3d2d7cfc0eec0"
+    }
+  ],
+  "new_documentation": [
+    "README.md",
+    "SOURCES.json",
+    "LICENSE-SCOPE.md",
+    "EXPECTED-DELTA.json",
+    "VERIFICATION.md"
+  ],
+  "generated_check_output": [
+    "artifact-check-output.json",
+    "VERIFICATION.json",
+    "VERIFIED.sha256"
+  ],
+  "expected_check": {
+    "command": "python3 verify_artifacts.py",
+    "exit_code": 0,
+    "case_matches": 7,
+    "field_matches": 35,
+    "outcome_distribution": {
+      "consistent": 5,
+      "conflict": 1,
+      "unresolved": 1
+    }
+  },
+  "limits": "No new semantic evaluator, live execution, signature verification, completeness test or WEXP conformance run."
+}

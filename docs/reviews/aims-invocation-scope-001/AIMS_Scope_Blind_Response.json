@@ -1,0 +1,70 @@
+{
+  "reader": "Standards review",
+  "method": "Semantic reading of the supplied case records, with Python 3.12.1 used to check the response structure and challenge checksum.",
+  "challenge_sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d",
+  "results": [
+    {
+      "case_id": "Q-2230201711",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "conflict",
+      "reason": "The accepted origin contexts identify the same allocating application, allocation period, call and final event, but the protected results are accepted and denied."
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "consistent",
+      "reason": "Both keys are independently bound to the same allocating application and allocation period, and the call, final-event label and protected result agree."
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "consistent",
+      "reason": "Both accepted origins identify the same allocating application and allocation period, and the call, final-event label and accepted result agree."
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 2,
+      "invocation_refs_in_pair": 2,
+      "final_event_refs_in_pair": 2,
+      "final_claims": "consistent",
+      "reason": "The same allocating application assigned the repeated local call ID in two known, different periods, so the two compatible claims concern distinct invocations and final events."
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "consistent",
+      "reason": "Two reporters forward the same independently established originating claim with the same call, final event and protected result."
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 2,
+      "invocation_refs_in_pair": 2,
+      "final_event_refs_in_pair": 2,
+      "final_claims": "consistent",
+      "reason": "Different allocating applications give the repeated call and event labels separate scopes, so the two compatible claims concern distinct invocations and final events."
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": null,
+      "final_event_refs_in_pair": null,
+      "final_claims": "unresolved",
+      "reason": "If the unknown period is the known period, there is one invocation and one final event with matching ok results. A different period gives two invocations and two final events with compatible separate ok claims. Whether the reports describe the same final event is undetermined."
+    }
+  ]
+}

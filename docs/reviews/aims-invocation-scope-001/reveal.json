@@ -1,0 +1,63 @@
+{
+  "edition": "aims-scope-reader-1",
+  "challenge_sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d",
+  "salt_hex": "910a01a4edf0a12926cb3a8ce2d244afdccb740b17eaa6c91cc0127483c077e8",
+  "results": [
+    {
+      "case_id": "Q-2230201711",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "conflict"
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "consistent"
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "consistent"
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 2,
+      "invocation_refs_in_pair": 2,
+      "final_event_refs_in_pair": 2,
+      "final_claims": "consistent"
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": 1,
+      "final_event_refs_in_pair": 1,
+      "final_claims": "consistent"
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 2,
+      "invocation_refs_in_pair": 2,
+      "final_event_refs_in_pair": 2,
+      "final_claims": "consistent"
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "raw_reports": 2,
+      "resolved_invocation_refs": 1,
+      "invocation_refs_in_pair": null,
+      "final_event_refs_in_pair": null,
+      "final_claims": "unresolved"
+    }
+  ]
+}
