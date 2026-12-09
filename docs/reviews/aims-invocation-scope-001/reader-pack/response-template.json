@@ -1,0 +1,70 @@
+{
+  "reader": "",
+  "method": "",
+  "challenge_sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d",
+  "results": [
+    {
+      "case_id": "Q-2230201711",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "raw_reports": "",
+      "resolved_invocation_refs": "",
+      "invocation_refs_in_pair": "",
+      "final_event_refs_in_pair": "",
+      "final_claims": "",
+      "reason": ""
+    }
+  ]
+}

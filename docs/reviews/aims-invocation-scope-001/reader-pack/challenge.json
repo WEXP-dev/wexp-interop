@@ -1,0 +1,231 @@
+{
+  "edition": "aims-scope-reader-1",
+  "cases": [
+    {
+      "case_id": "Q-2230201711",
+      "origin_contexts": {
+        "O-8c0227c96a": {
+          "application": "A-e0ebfc7ac0",
+          "origin_signing_key": "K-c4dabe8fde",
+          "allocation_period": "P-5a0f5bcf50"
+        },
+        "O-23c5c243af": {
+          "application": "A-e0ebfc7ac0",
+          "origin_signing_key": "K-0b7cfc47ac",
+          "allocation_period": "P-5a0f5bcf50"
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-e0ebfc7ac0",
+          "delivery_envelope": "D-cb2547065a",
+          "origin_basis": "O-8c0227c96a",
+          "call": "I-619e0994a4",
+          "final_event": "E-b538829925",
+          "result": "accepted"
+        },
+        {
+          "reporter": "A-e0ebfc7ac0",
+          "delivery_envelope": "D-bf9d051804",
+          "origin_basis": "O-23c5c243af",
+          "call": "I-619e0994a4",
+          "final_event": "E-b538829925",
+          "result": "denied"
+        }
+      ]
+    },
+    {
+      "case_id": "Q-344d7c01c0",
+      "origin_contexts": {
+        "O-2395391ca6": {
+          "application": "A-b50e1a558f",
+          "origin_signing_key": "K-3cf0532937",
+          "allocation_period": "P-df09747f08"
+        },
+        "O-3c0a6bd991": {
+          "application": "A-b50e1a558f",
+          "origin_signing_key": "K-7087e33f2e",
+          "allocation_period": "P-df09747f08"
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-b50e1a558f",
+          "delivery_envelope": "D-0a41c3dd98",
+          "origin_basis": "O-2395391ca6",
+          "call": "I-1762e762a9",
+          "final_event": "E-8584e1fc17",
+          "result": "ok"
+        },
+        {
+          "reporter": "A-b50e1a558f",
+          "delivery_envelope": "D-5c5de2f19d",
+          "origin_basis": "O-3c0a6bd991",
+          "call": "I-1762e762a9",
+          "final_event": "E-8584e1fc17",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "case_id": "Q-d441bc583a",
+      "origin_contexts": {
+        "O-7917a3a7ea": {
+          "application": "A-aebc81e955",
+          "origin_signing_key": "K-8f738265aa",
+          "allocation_period": "P-4f37b53d21"
+        },
+        "O-fbbb4ca91f": {
+          "application": "A-aebc81e955",
+          "origin_signing_key": "K-57d240e4c9",
+          "allocation_period": "P-4f37b53d21"
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-aebc81e955",
+          "delivery_envelope": "D-542a8d8629",
+          "origin_basis": "O-7917a3a7ea",
+          "call": "I-b8191460b3",
+          "final_event": "E-2da0130bdc",
+          "result": "accepted"
+        },
+        {
+          "reporter": "A-aebc81e955",
+          "delivery_envelope": "D-2652c76b8c",
+          "origin_basis": "O-fbbb4ca91f",
+          "call": "I-b8191460b3",
+          "final_event": "E-2da0130bdc",
+          "result": "accepted"
+        }
+      ]
+    },
+    {
+      "case_id": "Q-315e74583d",
+      "origin_contexts": {
+        "O-b8098600e7": {
+          "application": "A-7cff09e5b4",
+          "origin_signing_key": "K-cc191f2873",
+          "allocation_period": "P-61673ec68a"
+        },
+        "O-9338d4bbf1": {
+          "application": "A-7cff09e5b4",
+          "origin_signing_key": "K-ca257d5758",
+          "allocation_period": "P-e04d0f5291"
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-7cff09e5b4",
+          "delivery_envelope": "D-76b4fac529",
+          "origin_basis": "O-b8098600e7",
+          "call": "I-b999afc487",
+          "final_event": "E-6ffe522f90",
+          "result": "ok"
+        },
+        {
+          "reporter": "A-7cff09e5b4",
+          "delivery_envelope": "D-b5a077d549",
+          "origin_basis": "O-9338d4bbf1",
+          "call": "I-b999afc487",
+          "final_event": "E-6ffe522f90",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "case_id": "Q-fd048bbb37",
+      "origin_contexts": {
+        "O-0a76ef5781": {
+          "application": "A-7bcddf60c3",
+          "origin_signing_key": "K-72c3452ace",
+          "allocation_period": "P-c9e44b4f2d"
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-bf1eae67e2",
+          "delivery_envelope": "D-2fc5949756",
+          "origin_basis": "O-0a76ef5781",
+          "call": "I-264d2e4cec",
+          "final_event": "E-647466534a",
+          "result": "ok"
+        },
+        {
+          "reporter": "A-0e8abf4893",
+          "delivery_envelope": "D-fb6384c23c",
+          "origin_basis": "O-0a76ef5781",
+          "call": "I-264d2e4cec",
+          "final_event": "E-647466534a",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "case_id": "Q-fba9072058",
+      "origin_contexts": {
+        "O-1547796d53": {
+          "application": "A-fe0b8ebb56",
+          "origin_signing_key": "K-4a10848a04",
+          "allocation_period": "P-1ce268b2d7"
+        },
+        "O-045aa844bc": {
+          "application": "A-e15de7fdf2",
+          "origin_signing_key": "K-5f9ae886cd",
+          "allocation_period": "P-1ce268b2d7"
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-fe0b8ebb56",
+          "delivery_envelope": "D-0b2b1ec5c4",
+          "origin_basis": "O-1547796d53",
+          "call": "I-b9cf6025fc",
+          "final_event": "E-5ed6aeed65",
+          "result": "ok"
+        },
+        {
+          "reporter": "A-e15de7fdf2",
+          "delivery_envelope": "D-7f57ef8a4f",
+          "origin_basis": "O-045aa844bc",
+          "call": "I-b9cf6025fc",
+          "final_event": "E-5ed6aeed65",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "case_id": "Q-36c6ce9ebd",
+      "origin_contexts": {
+        "O-77eb547122": {
+          "application": "A-c0ff917bbf",
+          "origin_signing_key": "K-1c12b2b6c5",
+          "allocation_period": "P-1012010c6f"
+        },
+        "O-bb692da152": {
+          "application": "A-c0ff917bbf",
+          "origin_signing_key": "K-b8358d3333",
+          "allocation_period": null
+        }
+      },
+      "reports": [
+        {
+          "reporter": "A-c0ff917bbf",
+          "delivery_envelope": "D-8e8d72289f",
+          "origin_basis": "O-77eb547122",
+          "call": "I-2dee6b1153",
+          "final_event": "E-9a9a90e0a1",
+          "result": "ok"
+        },
+        {
+          "reporter": "A-c0ff917bbf",
+          "delivery_envelope": "D-02b6b027f8",
+          "origin_basis": "O-bb692da152",
+          "call": "I-2dee6b1153",
+          "final_event": "E-9a9a90e0a1",
+          "result": "ok"
+        }
+      ]
+    }
+  ]
+}

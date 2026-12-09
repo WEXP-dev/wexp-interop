@@ -1,0 +1,7 @@
+{
+  "edition": "aims-scope-reader-1",
+  "algorithm": "SHA-256",
+  "challenge_sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d",
+  "reveal_sha256": "8f38d361e5743a39f2c56f17e681a4d7948236912b64fecf6f573b60fcce6acd",
+  "preimage": "Exact bytes of the private UTF-8 reveal.json, including its trailing LF. It contains a 32-byte random salt, the challenge digest, and the complete expected results."
+}

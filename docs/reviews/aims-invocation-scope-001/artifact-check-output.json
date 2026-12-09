@@ -1,0 +1,18 @@
+{
+  "verification": "passed",
+  "scope": "Artifact integrity and exact field agreement only; no semantic evaluation, signature verification or execution test.",
+  "case_matches": 7,
+  "field_matches": 35,
+  "scored_fields_per_pair": 5,
+  "outcome_distribution": {
+    "conflict": 1,
+    "consistent": 5,
+    "unresolved": 1
+  },
+  "challenge_sha256": "02f7984250de64bae7873ef6c12212829d37294b55835777d6e88ce8eac1f34d",
+  "reveal_sha256": "8f38d361e5743a39f2c56f17e681a4d7948236912b64fecf6f573b60fcce6acd",
+  "response_sha256": "e641e0b1338e1ba9a443c363086de7cb7f6457b3a70603418a4f1058f6b4ffca",
+  "reader_pack_sha256": "b2bc739badcab6ce41843675bb85bd0502a850ff670ca3f9c06437be18406da3",
+  "zip_members_verified": 4,
+  "reasons_scored_as_exact_matches": false
+}
