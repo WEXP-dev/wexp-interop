@@ -1,14 +1,56 @@
-# Questions for the source author and mapping reviewers
+# Review disposition and remaining questions
 
-These proposed readings carry forward the November 25 exchange and the public [issue 43 discussion](https://github.com/WEXP-dev/interop-test-lab/issues/43). The November 29 follow-up moved the candidate to −12. No reply agreeing to these Decision Receipts readings or result attribution has been recorded. The questions are ready for review in the existing PR.
+## Replies received — recorded December 9, 2026
 
-| Question | Reading used in this revision | What a different answer changes |
+The source author [replied on December 2](https://github.com/WEXP-dev/interop-test-lab/issues/43#issuecomment-7357232742) after reading the proposal at `e5f609e9f4d9ab0ebcddbccacbf33dd8d897cea3` against Decision Receipts −12. The AER-1-side reviewer [answered later that day](https://github.com/WEXP-dev/interop-test-lab/issues/43#issuecomment-7360372450). These replies supersede this file's earlier statement that no answer had been recorded. They concern source provenance and the mapping; they are not a completed-run result or attribution agreement.
+
+| Question from the November 29 revision | Answer received | Disposition |
 |---|---|---|
-| What action does the pair evidence? Is a decision-scoped description adequate, or is the intended claim about one particular physical write? | The target is an action under one specific decision with committed arguments. Repeated occurrences are indistinguishable. The pair is the evidence. | A unique-occurrence claim requires a separately defined and validated discriminator. It cannot inherit C1 execution support. |
-| What can V3-decision establish on its own? Is commitment to arguments sufficient for this intent reading? | C5 authenticates the decision and accepts attribution of the decision-making boundary, up to intent. C0 uses that boundary for the good pair under receipt-only trust. A.3 defines no standalone Case 3 decision verdict. | If the relying context requires the actual action bytes or additional evidence of a decision-making boundary, revise the applicable finding, basis and ceiling. |
-| When does the outcome link become necessary? Which evidence identifies the execution boundary, and what ceiling is justified? | C1–C4 require the outcome to bind to the same decision and parameter commitment. The execution context specifically assumes a deployed observer at the controlled write boundary. A.1 alone does not supply that fact. C2 rejects attributed grounding under its stricter threshold. | Review whether such a trust premise is appropriate for this example and what artifact could substantiate it. Without it the receipt-only case C0 stops at intent. |
-| When decisionRef fails, can the mapper still supply a complete, valid input? Can intent survive *inside* the pair appraisal? | C4 retains authenticated, safely parsed statements and a completed negative target comparison. Its single boundary binding fails. Intent survives only under a separately justified boundary in C5. The source short-circuit leaves execution semantics unassessed in C4. | A pass-only adapter yields no Core input. A mapper that separately completes the remaining assessment will produce a different input and diagnostic. Neither alternative is an implementation divergence. |
-| Do the two signers provide any evidence for IV or execution provenance beyond the stated policy? | Distinct ids/keys and a permission are descriptive. In this domain no separate verifier report or validated execution-provenance trail was supplied. C3 therefore selects the absent-IV branch. | If a real IV candidate is supplied, record its exact coverage, performed checks and administrative/operational/technical criteria. A skipped assessment and a failed independence assessment have different diagnostics. |
-| Which exact bytes supported the historical V3-bad recomputation? | The −11 hashes in the November 24 report match Figure 3. Our new replay independently locates the same wrong V1 reference in both revisions. | Please confirm whether the three −11 files listed in the report are the ones used in the external recomputation. A successful replay here does not identify someone else's inputs. |
+| Which exact −11 bytes supported the external V3-bad recomputation? | The source author confirmed the same archive, manifest and 1,430 entries, including the three Figure 3 receipts. | The historical file-identity question is answered. Retain the original pins and historical report; do not ask for the same confirmation again. |
+| Were the −12 byte changes and source-step readings correct? | The source author checked this head against −12, agreed the archive comparison and changed roots, recomputed the target digest and confirmed the checked readings of §§3.2, 3.4, 3.6 and 3.10. | Retain the exact −12 composition for this trial. This answer does not cover a later draft revision. |
+| Does policyBoundary establish an observed or controlled deployment boundary? | The source author agreed it is a signed description; form and expected maker identity are checked. | Carry it as the signer's statement. It does not establish observer placement, boundary control or the truth of a reported effect. |
+| Does intent survive a failed outcome link inside this pair appraisal? | Both replies prefer requiring the outcome binding for the pair and appraising the decision separately as C5. The source author identifies this as a mapping decision. | Retain C4 with no supported base and no usable ceiling; retain C5 as its own appraisal. This is not a Core-wide requirement or a finding about every possible adapter. |
+| Is this ready to freeze? | The replies offer a reading of the next mapping revision before freeze. | Keep that review step. No freeze, Core run, final result-row agreement or naming consent is recorded by these replies. |
 
-The November 25 public reply preferred the outcome-dependent boundary for this appraisal and a separate appraisal of the decision. That is a reviewer's preference. It does not settle the source author's reading of the boundary, the deployment premise, the normalized input or the expected outputs.
+## Version decision
+
+This is a historical **Decision Receipts −12 / Core −02** trial. Decision Receipts
+[−14](https://datatracker.ietf.org/doc/html/draft-gruszka-audit-decision-receipts-14)
+is dated December 4 and was current when this status was checked on December 9.
+The existence of −14 is recorded as provenance, not as a semantic delta review.
+No −14 text, vector, verifier or binding is substituted into SOURCE-PINS.json or
+the six cases. A claim about −14 would require its own exact source comparison,
+mapping review and expectations.
+
+## Experimental premises retained for review
+
+The following are already explicit in MAPPING.md. Choosing them defines a bounded
+test condition; it does not establish that a real deployment satisfies them.
+This status update changes no normalized input or expected result.
+
+| Premise or adapter choice | Scope of the test | What would require a different case or further evidence |
+|---|---|---|
+| Exact target | The action type, method, URI and parameter commitment under this one decision; execution is existential. Repeated occurrences are indistinguishable. | A unique occurrence or actual parameter-byte claim needs an additional validated binding. It cannot inherit C1's expected support. |
+| Decision-report boundary, C0/C5 | The configured context accepts the authenticated gate's signed report as evidence at its decision-making boundary, with an intent ceiling. | A context requiring actual action bytes or other boundary evidence needs its own findings and expectation. A.3 has no standalone Case 3 decision verdict. |
+| Controlled-write observer, C1–C4 | An explicitly hypothetical observer placement/control premise. C1/C3 accept attributed grounding; C2 requires attestation that the supplied corpus does not contain. | Reporting a real observer at that boundary would require evidence beyond the receipt and A.1 policy. The source author need not assert a real deployment for this conditional fixture. |
+| Safely parsed failed binding, C4 | Retain authenticated material and the completed negative target comparison; skip subsequent execution semantics for this target. Intent is considered separately in C5. | A pass-only adapter may produce no Core input. A later executable adapter must demonstrate the complete logical input and the assessments it actually performs; the source verifier's early exit does not demonstrate them. |
+| IV/PROV domain | Discovery over these selected receipts finds no separate IV report or validated execution-provenance trail. Distinct keys and ids remain descriptive. | A supplied but unassessed report, a failed independence assessment or a larger evidence domain needs separate inputs and diagnostics. |
+
+## Still required before freeze
+
+1. Let the source author and the participating reviewer read this disposition
+   and the retained mapping as offered on December 2. Record any correction
+   before selecting the final composition. The question is whether the mapping
+   misreads −12, not whether the author can certify a hypothetical deployment.
+2. Complete the mapping-side review of exact target construction, C4's valid
+   logical-input construction and all twenty components of each expected
+   result. This work concerns the chosen Core profile and adapter, not a new
+   promise from the source author. The native source replay and an appraiser
+   run over supplied normalized inputs exercise different stages.
+3. If a reading or premise changes, revise the mapping, affected inputs and
+   expectations before freeze. If they do not change, retain their current
+   bytes and record that disposition.
+
+After review, freeze the selected files in their own commit before any Core
+appraiser runs. The result row and attribution are agreed at the later result
+stage; the draft RESULT-ROW.json remains unnamed and has no run summary.

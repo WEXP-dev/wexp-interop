@@ -71,3 +71,17 @@ Additional −12 decision-only check, from its archive root:
 ```
 
 Independent recomputation in this revision covers byte digests, leaf comparisons and bindings. Source-procedure verdicts above come from replaying the publisher's implementation. The exact historical files used by the external participant for their own recomputation remain an author-review question.
+
+## December 2 external confirmation — recorded December 9
+
+The source author [confirmed the historical file identity](https://github.com/WEXP-dev/interop-test-lab/issues/43#issuecomment-7357232742):
+the November 23 recomputation used the same −11 archive, manifest and 1,430 entries
+recorded above. The reply also confirms the −12 comparison at proposal head
+`e5f609e9f4d9ab0ebcddbccacbf33dd8d897cea3`, the changed decision and V1 roots,
+the target digest and the checked source-step readings. It answers the historical
+question left open at the end of the November 29 record.
+
+This later confirmation does not change the historical bytes, add a new source
+verifier or Core run here, or establish observer placement and boundary control.
+The retained −12 scope and the review before freeze are recorded in
+[OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
