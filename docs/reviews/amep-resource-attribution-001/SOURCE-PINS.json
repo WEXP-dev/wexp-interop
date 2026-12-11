@@ -1,0 +1,70 @@
+{
+  "schema": "amep-resource-attribution-source-pins/1",
+  "study_id": "amep-resource-attribution-001",
+  "historical_packet_prepared_on": "2026-12-03",
+  "carrier_description_prepared_on": "2026-12-12",
+  "source_archive": {
+    "path": "source-archive/AMEP-Agent-Receipts-Resource-Attribution-2026-12-03.zip",
+    "bytes": 425307,
+    "sha256": "dbff3165a098e701be3dc1182c6100b782d8e2b2d17df0aedeb88149f87f5f85"
+  },
+  "inputs": [
+    {
+      "path": "inputs/no-target.json",
+      "bytes": 904,
+      "sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525"
+    },
+    {
+      "path": "inputs/host-commands.json",
+      "bytes": 959,
+      "sha256": "426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb"
+    },
+    {
+      "path": "inputs/host-batch.json",
+      "bytes": 956,
+      "sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc"
+    }
+  ],
+  "amep": [
+    {
+      "role": "historical experiment",
+      "repository": "stafordtituss/amep",
+      "commit": "9c4f4a3f4804cbb58b36714f01c46fdd34e055bc"
+    },
+    {
+      "role": "3 December source check; archive label current",
+      "repository": "stafordtituss/amep",
+      "commit": "a92e9db995cf82a88bdfc03cec0d67cd095d2110"
+    }
+  ],
+  "obsigna": {
+    "repository": "agent-receipts/obsigna",
+    "commit": "7c5a02ccabfb4092bb4c2ec7bbcfcd677565c22f",
+    "path": "cross-sdk-tests/v040_vectors.json",
+    "git_blob_sha1": "b384d4801db6510179fe5b10a6c2d504e5b8b401",
+    "bytes": 5700,
+    "sha256": "0553610b3257dd758f0c95fa98910302e7f460a5c6b9c741b1a58a2b34b7f4dd"
+  },
+  "subsequent_transport_fix": {
+    "pull_request": "https://github.com/stafordtituss/amep/pull/117",
+    "merged_at": "2026-12-07T18:33:44Z",
+    "merge_commit": "da4b2ed39308f95785ece072ac148bcd186e8cd6",
+    "scope": "Drop absent members before signing imported effects for every profile. This does not by itself add full-source resource attribution."
+  },
+  "nested_historical_archive": {
+    "member": "historical/witnessing-amep-resource-transfer-001.zip",
+    "bytes": 7444,
+    "sha256": "25fe375fda11f9f937f08fe5081fe8c13eec733c0792ab036c9b8436b6f48e49"
+  },
+  "archived_run": {
+    "node": "24.22.3",
+    "baseline_report": "outputs/baseline/test-results.json",
+    "baseline_saved_passed": 39,
+    "candidate_report": "outputs/candidate/test-report.json",
+    "candidate_saved_passed": 45,
+    "rerun_for_carrier_preparation": false
+  },
+  "wexp_mapping": null,
+  "core_execution": false,
+  "coverage_execution": false
+}

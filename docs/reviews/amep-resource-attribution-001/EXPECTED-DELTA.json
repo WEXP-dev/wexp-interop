@@ -1,0 +1,21 @@
+{
+  "schema": "amep-resource-attribution-carrier-delta/1",
+  "study_id": "amep-resource-attribution-001",
+  "scope": "Preservation and public carrier preparation, not a new experimental procedure.",
+  "source_archive_changed": false,
+  "copied_inputs_changed": false,
+  "archived_results_changed": false,
+  "new_archived_suite_executions": 0,
+  "new_wexp_engine_executions": 0,
+  "additions": [
+    "External current description and PR 117 status",
+    "Pinned provenance and license scope",
+    "Reproduction instructions",
+    "Read-only artifact and source-signature verification",
+    "Public file allowlist and manifest"
+  ],
+  "historical_wording_retained": true,
+  "experimental_catalog_entry_added": false,
+  "new_expected_protocol_outcomes": [],
+  "future_execution_rule": "Freeze a new public composition and explicit expectations before a changed experimental procedure; retain its source, command and output identities separately."
+}

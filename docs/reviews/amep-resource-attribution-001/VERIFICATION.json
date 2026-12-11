@@ -1,0 +1,90 @@
+{
+  "archive": {
+    "bytes": 425307,
+    "crc": "PASS",
+    "internal_sha256_entries": 126,
+    "members": 127,
+    "path": "source-archive/AMEP-Agent-Receipts-Resource-Attribution-2026-12-03.zip",
+    "sha256": "dbff3165a098e701be3dc1182c6100b782d8e2b2d17df0aedeb88149f87f5f85"
+  },
+  "archived_suite_executions": 0,
+  "canonical_domain": "ASCII strings; safe integers; booleans; null; arrays; string-keyed objects",
+  "independent_protocol_implementation": false,
+  "inputs": [
+    {
+      "archive_equality": "PASS",
+      "bytes": 904,
+      "canonical_full_record_hash": "PASS",
+      "historical_hash_match": "PASS",
+      "path": "inputs/no-target.json",
+      "sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525",
+      "source_signature": "PASS"
+    },
+    {
+      "archive_equality": "PASS",
+      "bytes": 959,
+      "canonical_full_record_hash": "PASS",
+      "historical_hash_match": "PASS",
+      "path": "inputs/host-commands.json",
+      "sha256": "426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb",
+      "source_signature": "PASS"
+    },
+    {
+      "archive_equality": "PASS",
+      "bytes": 956,
+      "canonical_full_record_hash": "PASS",
+      "historical_hash_match": "PASS",
+      "path": "inputs/host-batch.json",
+      "sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc",
+      "source_signature": "PASS"
+    }
+  ],
+  "limits": [
+    "Saved 39/45 suite counters and statuses are inspected, not regenerated.",
+    "No archived code is executed; no general AMEP or Agent Receipts implementation is tested.",
+    "Fixture-key signatures do not establish real execution, truthful observation or operator independence.",
+    "Checksums do not establish a trusted timestamp, authorship, maintainer endorsement or adoption."
+  ],
+  "nested_historical_archive": {
+    "bytes": 7444,
+    "crc": "PASS",
+    "historical_copy_equality": "PASS",
+    "members": 5,
+    "path": "historical/witnessing-amep-resource-transfer-001.zip",
+    "sha256": "25fe375fda11f9f937f08fe5081fe8c13eec733c0792ab036c9b8436b6f48e49"
+  },
+  "package_manifest": {
+    "coverage": "all case files except this manifest",
+    "entries": 13,
+    "path": "PACKAGE-MANIFEST.sha256",
+    "status": "PASS"
+  },
+  "saved_reports": {
+    "baseline": {
+      "check_list_length": 39,
+      "reported_failed": 0,
+      "reported_passed": 39,
+      "saved_PASS_statuses": 39
+    },
+    "candidate": {
+      "check_list_length": 45,
+      "reported_failed": 0,
+      "reported_passed": 45,
+      "saved_PASS_statuses": 45
+    }
+  },
+  "schema": "wexp-interop-preserved-artifact-verification/1",
+  "source_key": {
+    "fixture_commit": "7c5a02ccabfb4092bb4c2ec7bbcfcd677565c22f",
+    "fixture_path": "vendor/obsigna/cross-sdk-tests/v040_vectors.json",
+    "fixture_public_key_match": "PASS",
+    "fixture_sha256": "0553610b3257dd758f0c95fa98910302e7f460a5c6b9c741b1a58a2b34b7f4dd",
+    "private_keys_used": 0,
+    "public_pem_path": "test-keys/source-issuer.test-only.public.pem",
+    "public_pem_sha256": "624e98becceecb2208dd6bb0d800579ce6b8290ca633dda4ef0231a639e7e547"
+  },
+  "source_signature_scope": "Ed25519 over limited canonical JSON with top-level proof removed",
+  "status": "PASS",
+  "wexp_engine_executions": 0,
+  "wexp_mapping_checked": false
+}
