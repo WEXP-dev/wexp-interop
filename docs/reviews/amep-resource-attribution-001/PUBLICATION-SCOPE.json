@@ -1,0 +1,45 @@
+{
+  "schema": "amep-resource-attribution-publication-scope/1",
+  "study_id": "amep-resource-attribution-001",
+  "primary_track": "cross-specification composition",
+  "secondary_track": "evidence appraisal",
+  "outside_experimental_catalog": true,
+  "public_files_relative_to_this_directory": [
+    "EXPECTED-DELTA.json",
+    "LICENSE-SCOPE.md",
+    "PACKAGE-MANIFEST.sha256",
+    "PUBLICATION-SCOPE.json",
+    "README.md",
+    "REPRODUCE.md",
+    "SOURCE-PINS.json",
+    "VERIFICATION.json",
+    "VERIFICATION.md",
+    "inputs/host-batch.json",
+    "inputs/host-commands.json",
+    "inputs/no-target.json",
+    "source-archive/AMEP-Agent-Receipts-Resource-Attribution-2026-12-03.zip",
+    "verify_artifacts.py"
+  ],
+  "source_archive": {
+    "path": "source-archive/AMEP-Agent-Receipts-Resource-Attribution-2026-12-03.zip",
+    "bytes": 425307,
+    "sha256": "dbff3165a098e701be3dc1182c6100b782d8e2b2d17df0aedeb88149f87f5f85"
+  },
+  "historical_cover_note": {
+    "member": "COVER-NOTE.md",
+    "status": "Author-prepared unsent historical draft; contains correspondence-derived wording. Retained as part of the exact original package.",
+    "establishes_delivery_or_maintainer_confirmation": false,
+    "establishes_endorsement_or_adoption": false
+  },
+  "disclosure_review": {
+    "all_outer_and_nested_archive_text_leaves_reviewed": true,
+    "test_keys": "Three deterministic test-only private keys and the public upstream fixture are deliberately preserved; no production trust is claimed.",
+    "raw_correspondence_included": false,
+    "private_preparation_records_included": false
+  },
+  "new_archived_suite_execution": false,
+  "new_independent_implementation": false,
+  "wexp_core_mapping": false,
+  "wexp_coverage_mapping": false,
+  "license_scope": "LICENSE-SCOPE.md"
+}

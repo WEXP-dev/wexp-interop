@@ -6,6 +6,11 @@ This repository collects reproducible engineering studies of evidence appraisal,
 
 See [research tracks and admission boundaries](docs/RESEARCH-TRACKS.md). Adjacent reviews are separate from the historical catalog.
 
+[Agent Receipts to AMEP: resource attribution](docs/reviews/amep-resource-attribution-001/README.md)
+preserves the 3 December 2026 packet and three signed synthetic inputs as a
+cross-specification composition review. Its saved 39/45 check reports are
+historical; carrier verification adds no suite run or WEXP mapping.
+
 ## Experimental records
 
 | Experiment | Package | Recorded result | Scope |
