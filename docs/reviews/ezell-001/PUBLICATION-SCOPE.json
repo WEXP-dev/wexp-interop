@@ -1,0 +1,36 @@
+{
+  "study_id": "ezell-001",
+  "version": "0.2.0",
+  "primary_track": "evidence appraisal",
+  "outside_experimental_catalog": true,
+  "public_files_relative_to_this_directory": [
+    "EXPECTED-DELTA.json",
+    "LICENSE-SCOPE.md",
+    "PACKAGE-MANIFEST.sha256",
+    "PROPOSED-EDITS.md",
+    "PUBLICATION-SCOPE.json",
+    "README.md",
+    "REPLAY-CHECK.json",
+    "SOURCE-PINS.json",
+    "replay.py",
+    "source-archive/EZELL-001-v0.2.0.zip"
+  ],
+  "source_archive": {
+    "path": "source-archive/EZELL-001-v0.2.0.zip",
+    "bytes": 60043,
+    "sha256": "2a9b60f0cf1a6e499b578f6fc423b9e54b017f0ab5bfda51065ae573511a3707"
+  },
+  "manifest_covers": "All preparation inputs except the manifest itself and the later REPLAY-CHECK.json record.",
+  "comparison_scope": "Two internal scoring programs, 24 synthetic cases and two saved rounds of four loopback HTTP trials.",
+  "archive_integrity": "Exact study ZIP and individual member SHA-256 pins in SOURCE-PINS.json.",
+  "historical_execution": "Local model and controlled HTTP fixture only.",
+  "external_reproduction": "No external reproduction reported.",
+  "independently_authored_external_implementation": "No external implementation evaluated.",
+  "author_review": "No review by the Internet-Draft author claimed.",
+  "publication_and_attribution": "Unilateral review. Names identify source attribution only. No joint publication or consent to name collaborators is inferred.",
+  "wexp_core_mapping": false,
+  "wexp_coverage_mapping": false,
+  "third_party_corpus_redistributed": false,
+  "raw_correspondence_included": false,
+  "license_scope": "LICENSE-SCOPE.md"
+}

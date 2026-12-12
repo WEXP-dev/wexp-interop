@@ -1,0 +1,112 @@
+{
+  "study_id": "ezell-001",
+  "version": "0.2.0",
+  "source_archive": {
+    "path": "source-archive/EZELL-001-v0.2.0.zip",
+    "bytes": 60043,
+    "sha256": "2a9b60f0cf1a6e499b578f6fc423b9e54b017f0ab5bfda51065ae573511a3707"
+  },
+  "editorial_copy": {
+    "PROPOSED-EDITS.md": "public/edits.en.md"
+  },
+  "references": [
+    {
+      "document": "draft-ezell-wimse-delegation-interop-profile-00",
+      "url": "https://datatracker.ietf.org/doc/draft-ezell-wimse-delegation-interop-profile/00/",
+      "sections": [
+        "4.1",
+        "4.2",
+        "6",
+        "7"
+      ],
+      "role": "Review target. Section 6 remains provisional."
+    },
+    {
+      "document": "draft-asor-wimse-agent-delegation-chain-04",
+      "url": "https://datatracker.ietf.org/doc/draft-asor-wimse-agent-delegation-chain/04/",
+      "sections": [
+        "6",
+        "8"
+      ],
+      "role": "Step 7 status distinctions used for comparison."
+    },
+    {
+      "document": "draft-ietf-oauth-status-list-21",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/21/",
+      "sections": [
+        "8.3",
+        "13.7"
+      ],
+      "role": "Cache resolution and freshness context."
+    },
+    {
+      "document": "RFC 6750",
+      "url": "https://www.rfc-editor.org/rfc/rfc6750.html#section-3.1",
+      "role": "Background on invalid_token."
+    },
+    {
+      "document": "RFC 9449",
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.html#section-7",
+      "role": "DPoP challenge context."
+    },
+    {
+      "document": "Jiahui Miao, WIMSE step 7 revocation cases",
+      "date_utc": "2026-12-11T18:01:03Z",
+      "archived_at": "https://mailarchive.ietf.org/arch/msg/wimse/mghe92IBiG0tySaH2ceFcSGWAag",
+      "locator_basis": "Archived-At header of the original list message",
+      "attachment": {
+        "filename": "cases.json",
+        "bytes": 112418,
+        "sha256": "82393e297335701254e6be319c9111fa17f5dcfe4eb24fa251ace46efc0ebbcd"
+      },
+      "local_analogues": {
+        "A1": "REV-008",
+        "A2": "REV-009",
+        "A3": "REV-011",
+        "A4": "REV-012"
+      },
+      "role": "Four scenario distinctions. New synthetic inputs. No external source files included."
+    }
+  ],
+  "archive_members_sha256": {
+    "README.md": "28aa7ba32b6f30a03e33b090cfc8915898a7d54594c2ea28b8f516211ac31d7c",
+    "SHA256SUMS": "17497376ed944279f915e6a3773525284d6f1adb28d67371f552abbcede70f31",
+    "audit/initial/score.py": "a9e4dbc3d05b5a3544c997b6921cf35d077155409959d9d8efc72a0800f090f5",
+    "audit/initial/second.mjs": "5ec135c59c0f7d77019edad04514b38525d7abc6d344cbc3952e5f424d04b4b7",
+    "audit/rounds.json": "4d13f9bba493337396ea301f337bab48d5d6cad0f0017c4ccb98069d87355bea",
+    "audit/rounds.py": "1b4a082cd67a34980d42d155cfcaf11a82190494378f1e4216703fc749300a8f",
+    "audit/second-first.json": "9bb8304749353bc14e4b04d1a4bfa01f3f2b60bb3b909a41fcb4bae2f911c3a7",
+    "findings/controls.json": "266c0cbfeae0807dfb20ffda3f212b2003d31440f5f25b61d2ba560f002d218c",
+    "findings/differential.json": "b64aa4d44f2e08a1767cf21bd6b5a3254ddcf8b810da7b41fba19f3ce3241296",
+    "findings/node.json": "9bb8304749353bc14e4b04d1a4bfa01f3f2b60bb3b909a41fcb4bae2f911c3a7",
+    "findings/python.json": "079b3573f6952e07ef70a3a3b0280a41dedd8300f7aa74bc80a8d438d0378bc6",
+    "findings/round1.json": "13dd126ca8c701ac79572bb4e403d374f1bfb807838554ef4ccf675fbf0c5c14",
+    "findings/round2.json": "ebfeedc1b9b34d1a28b2c98736ade5246385d0a807249302baf3b21ce9b67ee7",
+    "public/EZELL-001-results.en.txt": "2f300f2d2db3ff5cfec3dcee4c63ee2cee53dae777859c5ecbcd67fbb8517bf7",
+    "public/assess.py": "1a007fab61c4ad3430e5bc8a166fee005d34424d426a3abd5091659fcaaea91f",
+    "public/design.json": "ebebeaec9cb4ae773f42de8271539e1f0f993cbb47ddccf33f1b6dc640dfdd49",
+    "public/differential.py": "b295f5d1dd988adc10ffeeb1c41d5366a2843f0f975445a2f26dd2244ad1b434",
+    "public/edits.en.md": "6659ac641ea6d34b40859b1150ed21f04ce6ed62310ff598584e3793429854c3",
+    "public/expected.json": "079b3573f6952e07ef70a3a3b0280a41dedd8300f7aa74bc80a8d438d0378bc6",
+    "public/freeze.json": "7d85048dada7771f98bcbd172c27b16fac35f2f78b2e30869e709a1fafe895aa",
+    "public/http_lab.py": "3cd2ea674a061f0bf78ee1acd066c64b92459c89f8bc4bcd536d11000eb7518d",
+    "public/method.en.md": "616764ba914b6eb13d33d10301fc32a1bca49dc9c8850fb5d0000ae4196d089f",
+    "public/model_tests.py": "f7bcd8394cb7ccf56ffab72fff412ccc00dc01f07fbf67c6fe4106ce7479aa5b",
+    "public/score.py": "0f56da4f7dcb3ff1916c65c2a5cbffa4ac09f4e00edbd6d9f72fbaa3a4898554",
+    "public/second.mjs": "38cb62053859ec07871e1b80332b8488174c23f1d02ea12ae94851d71c99de5b",
+    "reader/PROFILE.md": "5518c4b9a2431b590df78238d08a335b0ebfc856aa2d955417fba48e5310ce40",
+    "reader/RULES.md": "9da45a15991d4af4054a7f9c3a8de9532a0bf83f99e6b09158546db5b0275964",
+    "reader/cases.json": "9b16914fb1044c3bf2b79f3718b9524cf0bd0d2490bf2d22aa5bca10a388d47e",
+    "reader/extension.json": "a97e4a23890ac335253f79c7e2ed6359869291a8d01afb4e6f077dc9a30bde80",
+    "reader/response.json": "450622648db27c3c6709b110f0002c25adaa9844147eba39e23cf278189c7251",
+    "runs/round1/C1.json": "827a58d6b61afb7c8efd474e5b8fd2ad9ed92085306e9c246ad66543f43cd06e",
+    "runs/round1/C2a.json": "0c661fff9a1a8a9105740a9ebd414b5ac7b3249aeff2f522611248dd4c111b31",
+    "runs/round1/C2b.json": "1109e180644a947761be3ba5e7ca0cbc817caabbea532f60d5cdecdb558a4f75",
+    "runs/round1/C3.json": "d96931b35286d4dc5314202ad7c13392363de7d9e37425b42b4954019b3fc177",
+    "runs/round2/C1.json": "29461c3998badd067860b01ef03e3a2cd03952646e8add20e784d27293a9c979",
+    "runs/round2/C2a.json": "af9a6703ef7cc75972ac497957f974140c286c5f45596b79d840c72d16d8347f",
+    "runs/round2/C2b.json": "1509b14a01504e545cf3a564240d2bb8c65a2e117f53bf3449ad6367832cf7f6",
+    "runs/round2/C3.json": "91d7d5b9610d915301e5f2238b66e9f95fdc22bacdf78ec77eac9f5b6e287af5",
+    "verify.py": "d7a0d510f1740a2515c59d4dffb4b62e12f4b041948ba7ed64801986c264aefc"
+  }
+}
