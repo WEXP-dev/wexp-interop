@@ -1,0 +1,29 @@
+{
+  "review-issuer": {
+    "kid": "review-issuer",
+    "alg": "Ed25519",
+    "x": "5988c8740afe0b01b9fd24e6c330f49397a715e3d41ec55df309a886113dfbee",
+    "roles": [
+      "issuer"
+    ],
+    "operator": "review-issuer-op"
+  },
+  "review-host": {
+    "kid": "review-host",
+    "alg": "Ed25519",
+    "x": "a02fc9e234ff30d37ffcdd21413796eeec1c5996645323ba88488a7dce590cbc",
+    "roles": [
+      "host"
+    ],
+    "operator": "review-actor-op"
+  },
+  "review-importer": {
+    "kid": "review-importer",
+    "alg": "Ed25519",
+    "x": "e791d21655d62df36292468cd36f94fc772c27be9e42fe8d6c7f1a23b863c590",
+    "roles": [
+      "observer"
+    ],
+    "operator": "review-observer-op"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "amep-pr172-followup-publication-scope/1",
+  "study_id": "amep-resource-attribution-pr172",
+  "supplement_id": "2026-12-12-pr172",
+  "primary_track": "cross-specification composition",
+  "secondary_track": "evidence appraisal",
+  "outside_experimental_catalog": true,
+  "suggested_append_only_path": "docs/reviews/amep-resource-attribution-pr172",
+  "scope": "Selected retained technical evidence from the December12 PR172 check in a separate sibling review directory; no historical carrier files or manifest are replaced",
+  "public_files_relative_to_this_directory": [
+    "LICENSE-SCOPE.md",
+    "PACKAGE-MANIFEST.sha256",
+    "PUBLICATION-SCOPE.json",
+    "README.md",
+    "SOURCE-PINS.json",
+    "input-integrity.json",
+    "observed-author-regression.txt",
+    "observed-malformed-template.json",
+    "probe-artifacts/public-keys.json",
+    "probe-artifacts/signed-cases.json",
+    "probe-expectations.json",
+    "probe-results.json",
+    "probe.mjs",
+    "repro-malformed-template.mjs"
+  ],
+  "publication_is_a_new_run": false,
+  "new_execution_during_export": false,
+  "author_regression_reproduced_cases": 3,
+  "supplemental_predicted_observations": 12,
+  "supplemental_count_is_not_conformance_pass_count": true,
+  "new_independently_authored_amep_implementation": false,
+  "wexp_core_mapping": false,
+  "wexp_coverage_mapping": false,
+  "real_execution_or_observation_established": false,
+  "public_preregistration_claimed": false,
+  "synthetic_key_provenance": {
+    "generation": "Three ephemeral Ed25519 keys generated in memory by the review harness",
+    "saved_material": "Public key entries and synthetic signed packets only",
+    "private_keys_saved": false,
+    "source_receipt_private_key_required_to_replay": false,
+    "operator_relationships": "Explicitly stipulated synthetic test entries; not derived from evidence"
+  },
+  "excluded_material": [
+    "Raw email and quoted correspondence",
+    "Gmail draft identifiers and content",
+    "Private gate, ledger and preparation records",
+    "Absolute local workspace paths and environment snapshots",
+    "Cache directories, source checkouts and downloaded build tools",
+    "Full private conformance diagnostics"
+  ],
+  "license_scope": "LICENSE-SCOPE.md",
+  "related_study_id": "amep-resource-attribution-001"
+}

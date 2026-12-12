@@ -1,0 +1,27 @@
+{
+  "source_pin": "bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23",
+  "source_url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/packages/conformance/src/import.mjs",
+  "issuer_target": "host:batch",
+  "fixed_control": {
+    "template": "host:commands",
+    "source_integrity": "pass",
+    "imported": false,
+    "resource": null,
+    "resource_from": null,
+    "not_imported": "the record names its own resource \"host:batch\", but the tool map fixes \"host:commands\": importing would attribute to the issuer a resource it did not name"
+  },
+  "observed_current_behavior": {
+    "template": "host:commands{",
+    "source_integrity": "pass",
+    "imported": true,
+    "resource": "host:commands{",
+    "resource_from": "record",
+    "not_imported": null
+  },
+  "proposed_desired_behavior": {
+    "imported": false,
+    "reason": "Reject malformed templates, or classify zero-substitution literals as map-derived and apply the fixed-map conflict check."
+  },
+  "desired_behavior_met": false,
+  "scope": "Importer origin classification only. No actual command, authorization decision, WEXP integration or external effect is exercised."
+}

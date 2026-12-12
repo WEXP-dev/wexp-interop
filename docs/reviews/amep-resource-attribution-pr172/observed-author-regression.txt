@@ -1,0 +1,4 @@
+ok   no-target      {"imported":true,"integrity":"pass","resource":"host:commands","resource_from":"map","source_sha256":"d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525"}
+ok   host-commands  {"imported":true,"integrity":"pass","resource":"host:commands","resource_from":"map","source_sha256":"426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb"}
+ok   host-batch     {"imported":false,"integrity":"pass","not_imported":"the record names its own resource \"host:batch\", but the tool map fixes \"host:commands\": importing would attribute to the issuer a resource it did not name"}
+3/3 as expected

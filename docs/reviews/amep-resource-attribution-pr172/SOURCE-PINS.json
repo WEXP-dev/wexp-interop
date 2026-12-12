@@ -1,0 +1,60 @@
+{
+  "schema": "amep-pr172-followup-source-pins/1",
+  "amep": {
+    "repository": "stafordtituss/amep",
+    "pr": 172,
+    "pr_url": "https://github.com/stafordtituss/amep/pull/172",
+    "reviewed_commit": "bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23",
+    "pr_base": "9920c472a715f429485a7f37dc856d8e22460cd3",
+    "expectations_commit": "689e4374c163c4e025f2db68e6929c17ee7d706d",
+    "state_at_preparation": "open",
+    "merged_at_preparation": false,
+    "source_files": [
+      {
+        "path": "packages/conformance/src/import.mjs",
+        "url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/packages/conformance/src/import.mjs"
+      },
+      {
+        "path": "packages/conformance/src/profiles/agent-receipts.mjs",
+        "url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/packages/conformance/src/profiles/agent-receipts.mjs"
+      },
+      {
+        "path": "interop/agent-receipts/resource-attribution/run.mjs",
+        "url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/interop/agent-receipts/resource-attribution/run.mjs"
+      },
+      {
+        "path": "interop/agent-receipts/resource-attribution/expected.json",
+        "url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/interop/agent-receipts/resource-attribution/expected.json"
+      },
+      {
+        "path": "packages/js/src/core.mjs",
+        "url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/packages/js/src/core.mjs"
+      },
+      {
+        "path": "packages/js/src/node.mjs",
+        "url": "https://github.com/stafordtituss/amep/blob/bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23/packages/js/src/node.mjs"
+      }
+    ]
+  },
+  "inputs": {
+    "repository": "WEXP-dev/wexp-interop",
+    "commit": "008fcb830f276595243e8b68009ec37a6905dfc4",
+    "path": "docs/reviews/amep-resource-attribution-001/inputs",
+    "url": "https://github.com/WEXP-dev/wexp-interop/tree/008fcb830f276595243e8b68009ec37a6905dfc4/docs/reviews/amep-resource-attribution-001/inputs",
+    "integrity_record": "input-integrity.json"
+  },
+  "collection_policy": {
+    "repository": "WEXP-dev/wexp-interop",
+    "reviewed_commit": "3d2c7b50aa2719a823888eeb8d0da7e8d89b2e92",
+    "path": "docs/RESEARCH-TRACKS.md",
+    "url": "https://github.com/WEXP-dev/wexp-interop/blob/3d2c7b50aa2719a823888eeb8d0da7e8d89b2e92/docs/RESEARCH-TRACKS.md"
+  },
+  "execution": {
+    "date": "2026-12-12",
+    "node": "24.24.0",
+    "npm": "11.21.3",
+    "method": "External execution of unchanged author implementations with a separate bounded review harness",
+    "independent_amep_implementation": false,
+    "public_preregistration": false
+  }
+}
