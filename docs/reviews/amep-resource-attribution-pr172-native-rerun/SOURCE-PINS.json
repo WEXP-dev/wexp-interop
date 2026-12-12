@@ -1,0 +1,25 @@
+{
+  "upstream_repository": "https://github.com/stafordtituss/amep",
+  "upstream_commit": "1c2be1da6f21fccd8d7c0949043a72c30bd0813a",
+  "upstream_tree": "4f1194f408a5f8bb9045e5a27764fe79182e2b5a",
+  "source_zip_sha256": "0a73779c127b097ea7d1ce460f5f06d819e2d955115ce013a842830155e06688",
+  "source_manifest_sha256": "ff5c4b0050415613df6e26e09ec6cc0903506052d860a17a1cae0b7cb0933582",
+  "tracked_files": 1545,
+  "restored_executable_modes": ["packages/conformance/bin/amep-conformance.mjs", "packages/js/bin/amep-protocol.mjs", "tools/verify_by_hand.sh"],
+  "original_expected_commit": "689e4374c163c4e025f2db68e6929c17ee7d706d",
+  "template_expected_commit": "d996f1536e651f3d81395289930250a17baf5c14",
+  "previous_review_commit": "bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23",
+  "unchanged_provared_blobs_at_both_heads": {
+    "packages/conformance/src/profiles/provared.mjs": "898c011ee28c0bba1e9f98f9d429d5e899506c1b",
+    "packages/conformance/test/conformance.test.mjs": "27df5a9e830fc54862866bc397f4ede758c3beed",
+    "packages/conformance/test/fixtures/provared/office-supplies.jsonl": "b1c10b490a7d6f4a1d34c4b967da30e5e50d6a4a"
+  },
+  "expected_blobs": {
+    "interop/agent-receipts/resource-attribution/expected.json": "2098c017dfdf26f4acade3efce85b4e6e447e9be",
+    "interop/agent-receipts/resource-attribution/expected-templates.json": "25b5a4ec63ffd13d288d5b0c9368b1dbe54f8f2e",
+    "interop/agent-receipts/resource-attribution/run.mjs": "331702ac60f845c877dbdbf45bdc6c88a8f1955c"
+  },
+  "root_vectors_sha256": "5a5a29d33bdd45770c37d7521ab03b0b64168fe4ed42dfea55d97f0667e2d2ba",
+  "observed_logs_sha256": "b81de781d3489e53d025262bbf0392b7878baf2f966a44bccbdbac0d36d984f0",
+  "retained_local_results_zip_sha256": "d03046c333081109c680a3af8603cef846c7059dad3af2c73b7bae9c49cff32f"
+}
