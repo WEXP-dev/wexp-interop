@@ -1,0 +1,52 @@
+{
+  "study_id": "ezell-001",
+  "version": "0.2.0",
+  "scope": "Unmodified v0.2.0 study in an adjacent review. New verification records belong outside the original archive.",
+  "source_archive_changed": false,
+  "editorial_copy_changed": false,
+  "archived_results_changed": false,
+  "new_expected_protocol_outcomes": [],
+  "existing_archive_changes": [],
+  "experimental_catalog_entry_added": false,
+  "new_wexp_engine_executions": 0,
+  "offline_expectations": {
+    "exit_status": 0,
+    "synthetic_cases": 24,
+    "compared_fields": 99,
+    "python_controls": 38,
+    "exploratory_variants": 8,
+    "initial_disagreements": 4,
+    "reviewed_disagreements": 0,
+    "stored_rounds": 2,
+    "trials_per_round": 4,
+    "trace_controls_per_round": 9
+  },
+  "http_expectations_if_run": {
+    "full_arrival_counts": {
+      "C1": 0,
+      "C2a": 0,
+      "C2b": 1,
+      "C3": 1
+    },
+    "limited_zero_results": {
+      "C1": "supported",
+      "C2a": "unknown",
+      "C2b": "unknown",
+      "C3": "refuted"
+    },
+    "c2_limited_bytes_equal": true,
+    "c2_visible_sha256": "bfd3347f5e0b46e1a32c4b986138d6ff9379c11a56184abad326e9f3fb606155",
+    "variable_fields": [
+      "timestamps",
+      "event offsets within design limits",
+      "raw trace digests"
+    ]
+  },
+  "additions": [
+    "Review description and navigation",
+    "Exact editorial excerpt",
+    "Source pins, disclosure, license scope and hashes",
+    "Offline replay entry point and optional fresh loopback mode",
+    "Separate replay record"
+  ]
+}
