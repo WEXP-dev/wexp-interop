@@ -1,0 +1,24 @@
+{
+  "status": "Declared locally before first supplemental probe execution; not upstream normative expectations",
+  "scope": "Only concrete remaining review questions at PR172 head bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23",
+  "expected_observations": {
+    "dynamic_target_no_target": {"imported": false},
+    "dynamic_target_host_commands": {"imported": true, "resource": "host:commands", "resource_from": "record"},
+    "dynamic_target_host_batch": {"imported": true, "resource": "host:batch", "resource_from": "record"},
+    "dynamic_unrelated_field": {"imported": true, "resource": "did:agent:test", "resource_from": "record"},
+    "malformed_brace_literal": {"imported": true, "resource": "host:commands{", "resource_from": "record"},
+    "full_digest_not_receipt_hash": true,
+    "proof_metadata_change": {"source_signature": "pass", "receipt_hash_unchanged": true, "full_digest_changed": true},
+    "signed_roundtrip": {"signature_valid": true, "native_outcome": "preserved", "source_digest_matches": true},
+    "unsigned_digest_tamper": {"signature_valid": false, "native_outcome": "unresolved"},
+    "resigned_false_digest": {"signature_valid": true, "native_outcome": "preserved", "source_digest_matches": false},
+    "same_id_source_substitution": {"signature_valid": true, "native_outcome": "preserved", "source_digest_matches": false},
+    "resigned_missing_extension_members": {"signature_valid": true, "native_outcome": "preserved", "source_digest_present": false}
+  },
+  "review_criteria": {
+    "malformed_brace_literal": "A resource string with no recognized substitution should not be labelled as obtained from the record merely because it contains an opening brace. Reject malformed templates or derive origin from actual substitutions; final policy belongs to the maintainer.",
+    "dynamic_unrelated_field": "resource_from=record must be described as record-derived template input, not proof that the issuer explicitly named the resulting resource in action.target.resource.",
+    "downstream_binding": "An importer signature authenticates the digest claim; checking the supplied receipt, issuer signature, mapping semantics and applicable policy remains necessary. Native x-extension acceptance is not a source-reference check."
+  },
+  "limits": ["Synthetic keys and explicitly stipulated operator control only", "No real command or external effect", "Not an independent AMEP implementation", "Not a WEXP integration"]
+}

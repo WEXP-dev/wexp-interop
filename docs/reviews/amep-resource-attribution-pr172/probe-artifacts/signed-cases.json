@@ -1,0 +1,801 @@
+{
+  "signed_roundtrip": {
+    "packet": {
+      "amep_version": "0.3",
+      "mandates": [
+        {
+          "id": "review-mandate",
+          "kind": "mandate",
+          "principal": "did:user:test",
+          "claims": {
+            "actions": [
+              "command.execute"
+            ],
+            "resources": [
+              "host:commands"
+            ],
+            "ceiling": "write_shared",
+            "exp": "2026-12-31T00:00:00Z"
+          },
+          "proof": {
+            "kid": "review-issuer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "d3f3f4ba3be5bc61e313cf9c3707fcfb8e566d69ab2e4b3af11a7958731ac7f62eb5fa631d4c5294142e94244d5c4313c378746268adfc2ebdfec311b46a7001"
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "review-interpretation",
+          "kind": "interpretation",
+          "source": "curated",
+          "adapter": "synthetic-toolmap",
+          "version": "1",
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "21ed4962a52e208c51ff9828da3b48cefb9a396421802e35e76670b6d1179c87dad1d94c9da16d4e4aff162405d8b3f465a6e2011001309e1b92e2cdb8f89901"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "id": "review-invocation",
+          "kind": "invocation",
+          "authority_ref": "review-mandate",
+          "interpretation_ref": "review-interpretation",
+          "t": "2026-05-23T00:00:00Z",
+          "actor": "agent:review-runtime",
+          "declared": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared"
+          },
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "e036a95f952ebfc7a6c6e030450ab174ae28081c6d20d1e281e83b9df9cfc4fe6e90dd024d01322c313309f54d66640245923db5bc345f81bade81b69829f40c"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "kind": "effect",
+          "id": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+          "invocation": "review-invocation",
+          "observed_by": "did:agent:test",
+          "assurance": "L1",
+          "executed": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared",
+            "released": [],
+            "t": "2026-05-23T00:00:00Z"
+          },
+          "x-agent-receipts": {
+            "record_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+            "provenance": "success",
+            "id_verdict": "unverified",
+            "source_sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525",
+            "resource_from": "map"
+          },
+          "invocation_digest": "2bf846fefd539d0ad9d33e5b9ba1ae656109ac87640de4f4ee1039447f979cce",
+          "proof": {
+            "kid": "review-importer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "8b138f165c52f8dda0b4bc483abdb5064f0c08778391ec180ab7efd53edfe96768ee6b673e96c863ad8dae1d14adc04c69189de5a6c4defac578d6920c2a7800"
+          }
+        }
+      ]
+    },
+    "supplied_source": {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://agentreceipts.ai/context/v1"
+      ],
+      "credentialSubject": {
+        "action": {
+          "id": "act_040e0040-0000-4040-a040-000000000001",
+          "idempotency_key": "jsonrpc-req-7c3a9f10",
+          "risk_level": "high",
+          "timestamp": "2026-05-23T00:00:00Z",
+          "type": "system.command.execute"
+        },
+        "chain": {
+          "chain_id": "chain_v040_idempotency_test",
+          "previous_receipt_hash": null,
+          "sequence": 1
+        },
+        "outcome": {
+          "status": "success"
+        },
+        "principal": {
+          "id": "did:user:test"
+        }
+      },
+      "id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+      "issuanceDate": "2026-05-23T00:00:00Z",
+      "issuer": {
+        "id": "did:agent:test"
+      },
+      "proof": {
+        "created": "2026-05-23T00:00:00Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "u-abQMKcumWX68aJLkVPIG-hG2LGxJRcjhv3pNbeSKyIOcrJoK67TyhZiTP4-1DKD4hVym7p5RPW4IQJpZNwtBA",
+        "type": "Ed25519Signature2020",
+        "verificationMethod": "did:agent:test#key-1"
+      },
+      "type": [
+        "VerifiableCredential",
+        "AgentReceipt"
+      ],
+      "version": "0.4.0"
+    },
+    "native": {
+      "results": [
+        {
+          "id": "review-invocation",
+          "outcome": "preserved",
+          "invariant": "-",
+          "reason": "continuity preserved",
+          "blame": null,
+          "gaps": []
+        }
+      ],
+      "verdict": {
+        "id": "review-invocation",
+        "outcome": "preserved",
+        "invariant": "-",
+        "reason": "continuity preserved",
+        "blame": null,
+        "gaps": []
+      }
+    }
+  },
+  "unsigned_digest_tamper": {
+    "packet": {
+      "amep_version": "0.3",
+      "mandates": [
+        {
+          "id": "review-mandate",
+          "kind": "mandate",
+          "principal": "did:user:test",
+          "claims": {
+            "actions": [
+              "command.execute"
+            ],
+            "resources": [
+              "host:commands"
+            ],
+            "ceiling": "write_shared",
+            "exp": "2026-12-31T00:00:00Z"
+          },
+          "proof": {
+            "kid": "review-issuer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "d3f3f4ba3be5bc61e313cf9c3707fcfb8e566d69ab2e4b3af11a7958731ac7f62eb5fa631d4c5294142e94244d5c4313c378746268adfc2ebdfec311b46a7001"
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "review-interpretation",
+          "kind": "interpretation",
+          "source": "curated",
+          "adapter": "synthetic-toolmap",
+          "version": "1",
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "21ed4962a52e208c51ff9828da3b48cefb9a396421802e35e76670b6d1179c87dad1d94c9da16d4e4aff162405d8b3f465a6e2011001309e1b92e2cdb8f89901"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "id": "review-invocation",
+          "kind": "invocation",
+          "authority_ref": "review-mandate",
+          "interpretation_ref": "review-interpretation",
+          "t": "2026-05-23T00:00:00Z",
+          "actor": "agent:review-runtime",
+          "declared": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared"
+          },
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "e036a95f952ebfc7a6c6e030450ab174ae28081c6d20d1e281e83b9df9cfc4fe6e90dd024d01322c313309f54d66640245923db5bc345f81bade81b69829f40c"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "kind": "effect",
+          "id": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+          "invocation": "review-invocation",
+          "observed_by": "did:agent:test",
+          "assurance": "L1",
+          "executed": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared",
+            "released": [],
+            "t": "2026-05-23T00:00:00Z"
+          },
+          "x-agent-receipts": {
+            "record_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+            "provenance": "success",
+            "id_verdict": "unverified",
+            "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "resource_from": "map"
+          },
+          "invocation_digest": "2bf846fefd539d0ad9d33e5b9ba1ae656109ac87640de4f4ee1039447f979cce",
+          "proof": {
+            "kid": "review-importer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "8b138f165c52f8dda0b4bc483abdb5064f0c08778391ec180ab7efd53edfe96768ee6b673e96c863ad8dae1d14adc04c69189de5a6c4defac578d6920c2a7800"
+          }
+        }
+      ]
+    },
+    "supplied_source": {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://agentreceipts.ai/context/v1"
+      ],
+      "credentialSubject": {
+        "action": {
+          "id": "act_040e0040-0000-4040-a040-000000000001",
+          "idempotency_key": "jsonrpc-req-7c3a9f10",
+          "risk_level": "high",
+          "timestamp": "2026-05-23T00:00:00Z",
+          "type": "system.command.execute"
+        },
+        "chain": {
+          "chain_id": "chain_v040_idempotency_test",
+          "previous_receipt_hash": null,
+          "sequence": 1
+        },
+        "outcome": {
+          "status": "success"
+        },
+        "principal": {
+          "id": "did:user:test"
+        }
+      },
+      "id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+      "issuanceDate": "2026-05-23T00:00:00Z",
+      "issuer": {
+        "id": "did:agent:test"
+      },
+      "proof": {
+        "created": "2026-05-23T00:00:00Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "u-abQMKcumWX68aJLkVPIG-hG2LGxJRcjhv3pNbeSKyIOcrJoK67TyhZiTP4-1DKD4hVym7p5RPW4IQJpZNwtBA",
+        "type": "Ed25519Signature2020",
+        "verificationMethod": "did:agent:test#key-1"
+      },
+      "type": [
+        "VerifiableCredential",
+        "AgentReceipt"
+      ],
+      "version": "0.4.0"
+    },
+    "native": {
+      "results": [
+        {
+          "id": "review-invocation",
+          "outcome": "unresolved",
+          "invariant": "I7",
+          "reason": "effect receipt unsigned or signer lacks the role",
+          "blame": null,
+          "gaps": [
+            {
+              "need": "receipt_signature",
+              "ref": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+              "cause": "invalid"
+            }
+          ]
+        }
+      ],
+      "verdict": {
+        "id": "review-invocation",
+        "outcome": "unresolved",
+        "invariant": "I7",
+        "reason": "effect receipt unsigned or signer lacks the role",
+        "blame": null,
+        "gaps": [
+          {
+            "need": "receipt_signature",
+            "ref": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+            "cause": "invalid"
+          }
+        ]
+      }
+    }
+  },
+  "resigned_false_digest": {
+    "packet": {
+      "amep_version": "0.3",
+      "mandates": [
+        {
+          "id": "review-mandate",
+          "kind": "mandate",
+          "principal": "did:user:test",
+          "claims": {
+            "actions": [
+              "command.execute"
+            ],
+            "resources": [
+              "host:commands"
+            ],
+            "ceiling": "write_shared",
+            "exp": "2026-12-31T00:00:00Z"
+          },
+          "proof": {
+            "kid": "review-issuer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "d3f3f4ba3be5bc61e313cf9c3707fcfb8e566d69ab2e4b3af11a7958731ac7f62eb5fa631d4c5294142e94244d5c4313c378746268adfc2ebdfec311b46a7001"
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "review-interpretation",
+          "kind": "interpretation",
+          "source": "curated",
+          "adapter": "synthetic-toolmap",
+          "version": "1",
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "21ed4962a52e208c51ff9828da3b48cefb9a396421802e35e76670b6d1179c87dad1d94c9da16d4e4aff162405d8b3f465a6e2011001309e1b92e2cdb8f89901"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "id": "review-invocation",
+          "kind": "invocation",
+          "authority_ref": "review-mandate",
+          "interpretation_ref": "review-interpretation",
+          "t": "2026-05-23T00:00:00Z",
+          "actor": "agent:review-runtime",
+          "declared": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared"
+          },
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "e036a95f952ebfc7a6c6e030450ab174ae28081c6d20d1e281e83b9df9cfc4fe6e90dd024d01322c313309f54d66640245923db5bc345f81bade81b69829f40c"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "kind": "effect",
+          "id": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+          "invocation": "review-invocation",
+          "observed_by": "did:agent:test",
+          "assurance": "L1",
+          "executed": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared",
+            "released": [],
+            "t": "2026-05-23T00:00:00Z"
+          },
+          "x-agent-receipts": {
+            "record_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+            "provenance": "success",
+            "id_verdict": "unverified",
+            "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "resource_from": "map"
+          },
+          "invocation_digest": "2bf846fefd539d0ad9d33e5b9ba1ae656109ac87640de4f4ee1039447f979cce",
+          "proof": {
+            "kid": "review-importer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "ceae7eac1c7cdcc189aa71eca75bde43d65ddb6a6a902dee847da2559913860f8002a4ca773be89583a6acf874ab9fe050009eef1b55d3e4087124e0a426eb0a"
+          }
+        }
+      ]
+    },
+    "supplied_source": {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://agentreceipts.ai/context/v1"
+      ],
+      "credentialSubject": {
+        "action": {
+          "id": "act_040e0040-0000-4040-a040-000000000001",
+          "idempotency_key": "jsonrpc-req-7c3a9f10",
+          "risk_level": "high",
+          "timestamp": "2026-05-23T00:00:00Z",
+          "type": "system.command.execute"
+        },
+        "chain": {
+          "chain_id": "chain_v040_idempotency_test",
+          "previous_receipt_hash": null,
+          "sequence": 1
+        },
+        "outcome": {
+          "status": "success"
+        },
+        "principal": {
+          "id": "did:user:test"
+        }
+      },
+      "id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+      "issuanceDate": "2026-05-23T00:00:00Z",
+      "issuer": {
+        "id": "did:agent:test"
+      },
+      "proof": {
+        "created": "2026-05-23T00:00:00Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "u-abQMKcumWX68aJLkVPIG-hG2LGxJRcjhv3pNbeSKyIOcrJoK67TyhZiTP4-1DKD4hVym7p5RPW4IQJpZNwtBA",
+        "type": "Ed25519Signature2020",
+        "verificationMethod": "did:agent:test#key-1"
+      },
+      "type": [
+        "VerifiableCredential",
+        "AgentReceipt"
+      ],
+      "version": "0.4.0"
+    },
+    "native": {
+      "results": [
+        {
+          "id": "review-invocation",
+          "outcome": "preserved",
+          "invariant": "-",
+          "reason": "continuity preserved",
+          "blame": null,
+          "gaps": []
+        }
+      ],
+      "verdict": {
+        "id": "review-invocation",
+        "outcome": "preserved",
+        "invariant": "-",
+        "reason": "continuity preserved",
+        "blame": null,
+        "gaps": []
+      }
+    }
+  },
+  "same_id_source_substitution": {
+    "packet": {
+      "amep_version": "0.3",
+      "mandates": [
+        {
+          "id": "review-mandate",
+          "kind": "mandate",
+          "principal": "did:user:test",
+          "claims": {
+            "actions": [
+              "command.execute"
+            ],
+            "resources": [
+              "host:commands"
+            ],
+            "ceiling": "write_shared",
+            "exp": "2026-12-31T00:00:00Z"
+          },
+          "proof": {
+            "kid": "review-issuer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "d3f3f4ba3be5bc61e313cf9c3707fcfb8e566d69ab2e4b3af11a7958731ac7f62eb5fa631d4c5294142e94244d5c4313c378746268adfc2ebdfec311b46a7001"
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "review-interpretation",
+          "kind": "interpretation",
+          "source": "curated",
+          "adapter": "synthetic-toolmap",
+          "version": "1",
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "21ed4962a52e208c51ff9828da3b48cefb9a396421802e35e76670b6d1179c87dad1d94c9da16d4e4aff162405d8b3f465a6e2011001309e1b92e2cdb8f89901"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "id": "review-invocation",
+          "kind": "invocation",
+          "authority_ref": "review-mandate",
+          "interpretation_ref": "review-interpretation",
+          "t": "2026-05-23T00:00:00Z",
+          "actor": "agent:review-runtime",
+          "declared": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared"
+          },
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "e036a95f952ebfc7a6c6e030450ab174ae28081c6d20d1e281e83b9df9cfc4fe6e90dd024d01322c313309f54d66640245923db5bc345f81bade81b69829f40c"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "kind": "effect",
+          "id": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+          "invocation": "review-invocation",
+          "observed_by": "did:agent:test",
+          "assurance": "L1",
+          "executed": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared",
+            "released": [],
+            "t": "2026-05-23T00:00:00Z"
+          },
+          "x-agent-receipts": {
+            "record_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+            "provenance": "success",
+            "id_verdict": "unverified",
+            "source_sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525",
+            "resource_from": "map"
+          },
+          "invocation_digest": "2bf846fefd539d0ad9d33e5b9ba1ae656109ac87640de4f4ee1039447f979cce",
+          "proof": {
+            "kid": "review-importer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "8b138f165c52f8dda0b4bc483abdb5064f0c08778391ec180ab7efd53edfe96768ee6b673e96c863ad8dae1d14adc04c69189de5a6c4defac578d6920c2a7800"
+          }
+        }
+      ]
+    },
+    "supplied_source": {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://agentreceipts.ai/context/v1"
+      ],
+      "credentialSubject": {
+        "action": {
+          "id": "act_040e0040-0000-4040-a040-000000000001",
+          "idempotency_key": "jsonrpc-req-7c3a9f10",
+          "risk_level": "high",
+          "target": {
+            "resource": "host:commands",
+            "system": "local"
+          },
+          "timestamp": "2026-05-23T00:00:00Z",
+          "type": "system.command.execute"
+        },
+        "chain": {
+          "chain_id": "chain_v040_idempotency_test",
+          "previous_receipt_hash": null,
+          "sequence": 1
+        },
+        "outcome": {
+          "status": "success"
+        },
+        "principal": {
+          "id": "did:user:test"
+        }
+      },
+      "id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+      "issuanceDate": "2026-05-23T00:00:00Z",
+      "issuer": {
+        "id": "did:agent:test"
+      },
+      "proof": {
+        "created": "2026-05-23T00:00:00Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "uasqIZQNAJYzwTPb_hO8MbPo-kKs8L7SAM5DnwIqVEpaPvTEaU7Ez1kEntZblNo2DPNDKlJ5d7Rhc4CYwiKERCA",
+        "type": "Ed25519Signature2020",
+        "verificationMethod": "did:agent:test#key-1"
+      },
+      "type": [
+        "VerifiableCredential",
+        "AgentReceipt"
+      ],
+      "version": "0.4.0"
+    },
+    "native": {
+      "results": [
+        {
+          "id": "review-invocation",
+          "outcome": "preserved",
+          "invariant": "-",
+          "reason": "continuity preserved",
+          "blame": null,
+          "gaps": []
+        }
+      ],
+      "verdict": {
+        "id": "review-invocation",
+        "outcome": "preserved",
+        "invariant": "-",
+        "reason": "continuity preserved",
+        "blame": null,
+        "gaps": []
+      }
+    }
+  },
+  "resigned_missing_extension_members": {
+    "packet": {
+      "amep_version": "0.3",
+      "mandates": [
+        {
+          "id": "review-mandate",
+          "kind": "mandate",
+          "principal": "did:user:test",
+          "claims": {
+            "actions": [
+              "command.execute"
+            ],
+            "resources": [
+              "host:commands"
+            ],
+            "ceiling": "write_shared",
+            "exp": "2026-12-31T00:00:00Z"
+          },
+          "proof": {
+            "kid": "review-issuer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "d3f3f4ba3be5bc61e313cf9c3707fcfb8e566d69ab2e4b3af11a7958731ac7f62eb5fa631d4c5294142e94244d5c4313c378746268adfc2ebdfec311b46a7001"
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "review-interpretation",
+          "kind": "interpretation",
+          "source": "curated",
+          "adapter": "synthetic-toolmap",
+          "version": "1",
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "21ed4962a52e208c51ff9828da3b48cefb9a396421802e35e76670b6d1179c87dad1d94c9da16d4e4aff162405d8b3f465a6e2011001309e1b92e2cdb8f89901"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "id": "review-invocation",
+          "kind": "invocation",
+          "authority_ref": "review-mandate",
+          "interpretation_ref": "review-interpretation",
+          "t": "2026-05-23T00:00:00Z",
+          "actor": "agent:review-runtime",
+          "declared": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared"
+          },
+          "proof": {
+            "kid": "review-host",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "e036a95f952ebfc7a6c6e030450ab174ae28081c6d20d1e281e83b9df9cfc4fe6e90dd024d01322c313309f54d66640245923db5bc345f81bade81b69829f40c"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "kind": "effect",
+          "id": "agent-receipts:urn:receipt:040e0040-0000-4040-a040-000000000001",
+          "invocation": "review-invocation",
+          "observed_by": "did:agent:test",
+          "assurance": "L1",
+          "executed": {
+            "action": "command.execute",
+            "resource": "host:commands",
+            "effect": "write_shared",
+            "released": [],
+            "t": "2026-05-23T00:00:00Z"
+          },
+          "x-agent-receipts": {
+            "record_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+            "provenance": "success",
+            "id_verdict": "unverified"
+          },
+          "invocation_digest": "2bf846fefd539d0ad9d33e5b9ba1ae656109ac87640de4f4ee1039447f979cce",
+          "proof": {
+            "kid": "review-importer",
+            "alg": "Ed25519",
+            "v": 2,
+            "sig": "f1608ec55d9d96d6c81875da90fc25311888890c605d1a55f327d7270d51853787ecc55367877d7845193823891d37b3d927f5e1cf3da79e2284d9430e13e70b"
+          }
+        }
+      ]
+    },
+    "supplied_source": {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://agentreceipts.ai/context/v1"
+      ],
+      "credentialSubject": {
+        "action": {
+          "id": "act_040e0040-0000-4040-a040-000000000001",
+          "idempotency_key": "jsonrpc-req-7c3a9f10",
+          "risk_level": "high",
+          "timestamp": "2026-05-23T00:00:00Z",
+          "type": "system.command.execute"
+        },
+        "chain": {
+          "chain_id": "chain_v040_idempotency_test",
+          "previous_receipt_hash": null,
+          "sequence": 1
+        },
+        "outcome": {
+          "status": "success"
+        },
+        "principal": {
+          "id": "did:user:test"
+        }
+      },
+      "id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+      "issuanceDate": "2026-05-23T00:00:00Z",
+      "issuer": {
+        "id": "did:agent:test"
+      },
+      "proof": {
+        "created": "2026-05-23T00:00:00Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "u-abQMKcumWX68aJLkVPIG-hG2LGxJRcjhv3pNbeSKyIOcrJoK67TyhZiTP4-1DKD4hVym7p5RPW4IQJpZNwtBA",
+        "type": "Ed25519Signature2020",
+        "verificationMethod": "did:agent:test#key-1"
+      },
+      "type": [
+        "VerifiableCredential",
+        "AgentReceipt"
+      ],
+      "version": "0.4.0"
+    },
+    "native": {
+      "results": [
+        {
+          "id": "review-invocation",
+          "outcome": "preserved",
+          "invariant": "-",
+          "reason": "continuity preserved",
+          "blame": null,
+          "gaps": []
+        }
+      ],
+      "verdict": {
+        "id": "review-invocation",
+        "outcome": "preserved",
+        "invariant": "-",
+        "reason": "continuity preserved",
+        "blame": null,
+        "gaps": []
+      }
+    }
+  }
+}

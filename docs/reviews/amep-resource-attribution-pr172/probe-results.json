@@ -1,0 +1,260 @@
+{
+  "schema": "amep-pr172-bounded-review-probes/1",
+  "upstream_commit": "bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23",
+  "expectations_sha256": "052c8d9a29a201b4dae011bfe8a96230f5b4fb307ff82f2315c1ba3385aafc2c",
+  "implementation": "Unmodified AMEP JavaScript importer and verifier; separate review harness, not an independent AMEP implementation",
+  "results": [
+    {
+      "id": "dynamic_target_no_target",
+      "expected_observation": {
+        "imported": false
+      },
+      "observed": {
+        "imported": false,
+        "integrity": "pass",
+        "not_imported": "resource template needs target.resource, which the record does not carry"
+      },
+      "matched_prediction": true,
+      "assessment": "Direct target template controls."
+    },
+    {
+      "id": "dynamic_target_host_commands",
+      "expected_observation": {
+        "imported": true,
+        "resource": "host:commands",
+        "resource_from": "record"
+      },
+      "observed": {
+        "imported": true,
+        "integrity": "pass",
+        "resource": "host:commands",
+        "resource_from": "record",
+        "source_sha256": "426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb"
+      },
+      "matched_prediction": true,
+      "assessment": "Direct target template controls."
+    },
+    {
+      "id": "dynamic_target_host_batch",
+      "expected_observation": {
+        "imported": true,
+        "resource": "host:batch",
+        "resource_from": "record"
+      },
+      "observed": {
+        "imported": true,
+        "integrity": "pass",
+        "resource": "host:batch",
+        "resource_from": "record",
+        "source_sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc"
+      },
+      "matched_prediction": true,
+      "assessment": "Direct target template controls."
+    },
+    {
+      "id": "dynamic_unrelated_field",
+      "expected_observation": {
+        "imported": true,
+        "resource": "did:agent:test",
+        "resource_from": "record"
+      },
+      "observed": {
+        "imported": true,
+        "integrity": "pass",
+        "resource": "did:agent:test",
+        "resource_from": "record",
+        "source_sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc"
+      },
+      "matched_prediction": true,
+      "assessment": "A genuine substitution from another record field gives resource_from=record, while action.target.resource remains host:batch. This describes a mapping operation, not equality with the issuer target."
+    },
+    {
+      "id": "malformed_brace_literal",
+      "expected_observation": {
+        "imported": true,
+        "resource": "host:commands{",
+        "resource_from": "record"
+      },
+      "observed": {
+        "imported": true,
+        "integrity": "pass",
+        "resource": "host:commands{",
+        "resource_from": "record",
+        "source_sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc"
+      },
+      "matched_prediction": true,
+      "assessment": "Concrete origin-classification gap: no recognized placeholder is substituted, yet the result is labelled record and the fixed-map conflict guard is bypassed. No native authorization verdict is claimed for this malformed resource."
+    },
+    {
+      "id": "full_digest_not_receipt_hash",
+      "expected_observation": true,
+      "observed": true,
+      "matched_prediction": true,
+      "assessment": "The two hash domains are distinct for all three supplied inputs."
+    },
+    {
+      "id": "proof_metadata_change",
+      "expected_observation": {
+        "source_signature": "pass",
+        "receipt_hash_unchanged": true,
+        "full_digest_changed": true
+      },
+      "observed": {
+        "source_signature": "pass",
+        "receipt_hash_unchanged": true,
+        "full_digest_changed": true
+      },
+      "matched_prediction": true,
+      "assessment": "Full-object digest covers proof metadata even where that metadata is outside the receipt signature input. Canonical object identity and authentication of every proof member are different claims."
+    },
+    {
+      "id": "signed_roundtrip",
+      "expected_observation": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "source_digest_matches": true
+      },
+      "observed": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "native_invariant": "-",
+        "source_digest_present": true,
+        "source_digest_matches": true,
+        "supplied_source_integrity": "pass",
+        "supplied_source_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+        "issuer_named_target": null,
+        "effect_resource": "host:commands"
+      },
+      "matched_prediction": true,
+      "assessment": "The importer signature remains valid after JSON serialization and parsing; it authenticates the source digest claim. Native preservation relies on stipulated synthetic authority and independent operator entries."
+    },
+    {
+      "id": "unsigned_digest_tamper",
+      "expected_observation": {
+        "signature_valid": false,
+        "native_outcome": "unresolved"
+      },
+      "observed": {
+        "signature_valid": false,
+        "native_outcome": "unresolved",
+        "native_invariant": "I7",
+        "source_digest_present": true,
+        "source_digest_matches": false,
+        "supplied_source_integrity": "pass",
+        "supplied_source_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+        "issuer_named_target": null,
+        "effect_resource": "host:commands"
+      },
+      "matched_prediction": true,
+      "assessment": "Mutating a signed digest without re-signing invalidates the importer signature."
+    },
+    {
+      "id": "resigned_false_digest",
+      "expected_observation": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "source_digest_matches": false
+      },
+      "observed": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "native_invariant": "-",
+        "source_digest_present": true,
+        "source_digest_matches": false,
+        "supplied_source_integrity": "pass",
+        "supplied_source_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+        "issuer_named_target": null,
+        "effect_resource": "host:commands"
+      },
+      "matched_prediction": true,
+      "assessment": "A newly valid importer signature over a false digest is accepted by native AMEP; the local source comparison rejects the binding. This is the unappraised extension boundary, not a claimed violation of existing native policy."
+    },
+    {
+      "id": "same_id_source_substitution",
+      "expected_observation": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "source_digest_matches": false
+      },
+      "observed": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "native_invariant": "-",
+        "source_digest_present": true,
+        "source_digest_matches": false,
+        "supplied_source_integrity": "pass",
+        "supplied_source_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+        "issuer_named_target": "host:commands",
+        "effect_resource": "host:commands"
+      },
+      "matched_prediction": true,
+      "assessment": "The alternative receipt has the same ID and a valid source signature, but fails the full-source digest comparison. Native AMEP does not receive or check the separately supplied source."
+    },
+    {
+      "id": "resigned_missing_extension_members",
+      "expected_observation": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "source_digest_present": false
+      },
+      "observed": {
+        "signature_valid": true,
+        "native_outcome": "preserved",
+        "native_invariant": "-",
+        "source_digest_present": false,
+        "source_digest_matches": false,
+        "supplied_source_integrity": "pass",
+        "supplied_source_id": "urn:receipt:040e0040-0000-4040-a040-000000000001",
+        "issuer_named_target": null,
+        "effect_resource": "host:commands"
+      },
+      "matched_prediction": true,
+      "assessment": "Native AMEP does not require these extension members; a source-reference-aware consumer must enforce its own declared acceptance contract."
+    }
+  ],
+  "hash_domains": [
+    {
+      "input": "no-target",
+      "full_canonical_sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525",
+      "receipt_hash_without_proof": "sha256:c396d4c4080359f17cdfaf5e42ae44da460a59b7573a9071e7c09b51e283f2c3",
+      "different": true
+    },
+    {
+      "input": "host-commands",
+      "full_canonical_sha256": "426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb",
+      "receipt_hash_without_proof": "sha256:e4dc0386521ae86ad7bea06519480f329e353815123609bd1896de398dc93f6c",
+      "different": true
+    },
+    {
+      "input": "host-batch",
+      "full_canonical_sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc",
+      "receipt_hash_without_proof": "sha256:0b6a4617943e99b25ddad7fb887177a1d97c66072c7367f591a744259a51d374",
+      "different": true
+    }
+  ],
+  "predicted_observations_matched": 12,
+  "review_findings": [
+    {
+      "id": "literal-brace-origin",
+      "status": "observed",
+      "severity": "bounded importer attribution correctness",
+      "detail": "A resource string with no recognized substitution should not be labelled as obtained from the record merely because it contains an opening brace. Reject malformed templates or derive origin from actual substitutions; final policy belongs to the maintainer."
+    },
+    {
+      "id": "template-origin-semantics",
+      "status": "observed boundary",
+      "detail": "resource_from=record must be described as record-derived template input, not proof that the issuer explicitly named the resulting resource in action.target.resource."
+    },
+    {
+      "id": "consumer-source-check",
+      "status": "observed boundary",
+      "detail": "An importer signature authenticates the digest claim; checking the supplied receipt, issuer signature, mapping semantics and applicable policy remains necessary. Native x-extension acceptance is not a source-reference check."
+    }
+  ],
+  "limits": [
+    "Synthetic keys and explicitly stipulated operator control only",
+    "No real command or external effect",
+    "Not an independent AMEP implementation",
+    "Not a WEXP integration"
+  ]
+}

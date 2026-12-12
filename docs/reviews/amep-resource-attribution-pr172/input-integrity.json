@@ -1,0 +1,36 @@
+{
+  "wexp_commit": "008fcb830f276595243e8b68009ec37a6905dfc4",
+  "amep_commit": "bc6ff6c06f7bb4caa7d14bceaa2e9e4aea8c4b23",
+  "inputs": [
+    {
+      "filename": "no-target.json",
+      "bytes": 904,
+      "sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525",
+      "git_blob_sha1": "f380aacf8adf5cb84c8820781a4473542b5fa529",
+      "source_url": "https://github.com/WEXP-dev/wexp-interop/blob/008fcb830f276595243e8b68009ec37a6905dfc4/docs/reviews/amep-resource-attribution-001/inputs/no-target.json",
+      "matches_pr_input_bytes": true,
+      "full_canonical_object_bytes_equal_file": true,
+      "canonicalizer_scope": "ASCII strings, safe integers, JSON containers, booleans, null only"
+    },
+    {
+      "filename": "host-commands.json",
+      "bytes": 959,
+      "sha256": "426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb",
+      "git_blob_sha1": "5ed2e6cd11bf80d01366a9d9666e6e963d586d9f",
+      "source_url": "https://github.com/WEXP-dev/wexp-interop/blob/008fcb830f276595243e8b68009ec37a6905dfc4/docs/reviews/amep-resource-attribution-001/inputs/host-commands.json",
+      "matches_pr_input_bytes": true,
+      "full_canonical_object_bytes_equal_file": true,
+      "canonicalizer_scope": "ASCII strings, safe integers, JSON containers, booleans, null only"
+    },
+    {
+      "filename": "host-batch.json",
+      "bytes": 956,
+      "sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc",
+      "git_blob_sha1": "51167c666fb5ee1cbd7a9f7109832e402817edee",
+      "source_url": "https://github.com/WEXP-dev/wexp-interop/blob/008fcb830f276595243e8b68009ec37a6905dfc4/docs/reviews/amep-resource-attribution-001/inputs/host-batch.json",
+      "matches_pr_input_bytes": true,
+      "full_canonical_object_bytes_equal_file": true,
+      "canonicalizer_scope": "ASCII strings, safe integers, JSON containers, booleans, null only"
+    }
+  ]
+}
