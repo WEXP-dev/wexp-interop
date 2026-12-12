@@ -1,0 +1,79 @@
+{
+  "study": "EZELL-001",
+  "version": "0.2.0",
+  "preparation_commit": "a6748c60b8cc9b94d0f394cbd91f079268f90c8f",
+  "commit_scope": "local Git preparation, no remote ref implied",
+  "input_subtree": "31ca3a7e2f70e3c39d3788fb5a1e1fa8971c2a0d",
+  "base": "515c6300485057d35bd27facc0eac31ba7cc27e1",
+  "started_utc": "2026-12-12T16:54:51.727390+00:00",
+  "environment": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "cryptography": "50.0.0"
+  },
+  "runs": [
+    {
+      "iteration": 1,
+      "start_utc": "2026-12-12T16:54:51.757177+00:00",
+      "end_utc": "2026-12-12T16:54:54.482185+00:00",
+      "argv": [
+        "python3",
+        "-B",
+        "replay.py"
+      ],
+      "exit": 0,
+      "stdout": "Initial and reviewed programs match 24 cases and 99 fields.\n38 model controls. Initial exploratory disagreements 4/8, remaining 0/8.\nTwo stored HTTP rounds, eight trials, nine checks per round and a second trace audit passed.\n",
+      "stderr": "",
+      "stdout_sha256": "de13817717a14e93efb9e6ed8812046d8d1ef3a1b307ec2dfa8bd4281121f750"
+    },
+    {
+      "iteration": 1,
+      "start_utc": "2026-12-12T16:54:54.482754+00:00",
+      "end_utc": "2026-12-12T16:55:18.797238+00:00",
+      "argv": [
+        "python3",
+        "-B",
+        "replay.py",
+        "--http"
+      ],
+      "exit": 0,
+      "stdout": "Initial and reviewed programs match 24 cases and 99 fields.\n38 model controls. Initial exploratory disagreements 4/8, remaining 0/8.\nTwo stored HTTP rounds, eight trials, nine checks per round and a second trace audit passed.\nfresh-1/C2a.json 47f7d38053047cbc3cb30383effe41334506753de1b1e43075c45bfea1f9ab2a\nfresh-1/C1.json 351b0d224e7bdcac1aaed2db324df386fe33d511f30112fd92a19998e3d480b2\nfresh-1/C3.json b23e6af3190c5cbbf803bfa8d75875c6ab80f795315136a4187e2ab201292104\nfresh-1/C2b.json a17fda7928d220ca9e96d548bcfe5ce0622b4387fe83717cdaacf9dec031a0ee\nfresh-2/C2b.json 7fb674412ef529ed76239bef9f5591abed44f7092b8a9a9cec46335fb109987a\nfresh-2/C1.json 24a8e03c7289e3b4ef107a7b4a842ab93295297ba9c4f743b4bc54a1ffcc1181\nfresh-2/C3.json 64a090767e2a28a9a504c8a079948c5261a0ff97363333a147ea73812747ea52\nfresh-2/C2a.json d07b842eaee2920f72071f9bc6e438612bb056d1855684238538fe5e4abb21a2\nfresh-1 bfd3347f5e0b46e1a32c4b986138d6ff9379c11a56184abad326e9f3fb606155 C2 matched\nfresh-2 bfd3347f5e0b46e1a32c4b986138d6ff9379c11a56184abad326e9f3fb606155 C2 matched\n",
+      "stderr": "",
+      "stdout_sha256": "830fbc52f7e26d7273dee4faebeae6d393f9d745ec718f6439d080ebe3558dbf"
+    },
+    {
+      "iteration": 2,
+      "start_utc": "2026-12-12T16:55:18.824251+00:00",
+      "end_utc": "2026-12-12T16:55:21.565162+00:00",
+      "argv": [
+        "python3",
+        "-B",
+        "replay.py"
+      ],
+      "exit": 0,
+      "stdout": "Initial and reviewed programs match 24 cases and 99 fields.\n38 model controls. Initial exploratory disagreements 4/8, remaining 0/8.\nTwo stored HTTP rounds, eight trials, nine checks per round and a second trace audit passed.\n",
+      "stderr": "",
+      "stdout_sha256": "de13817717a14e93efb9e6ed8812046d8d1ef3a1b307ec2dfa8bd4281121f750"
+    },
+    {
+      "iteration": 2,
+      "start_utc": "2026-12-12T16:55:21.565580+00:00",
+      "end_utc": "2026-12-12T16:55:45.829532+00:00",
+      "argv": [
+        "python3",
+        "-B",
+        "replay.py",
+        "--http"
+      ],
+      "exit": 0,
+      "stdout": "Initial and reviewed programs match 24 cases and 99 fields.\n38 model controls. Initial exploratory disagreements 4/8, remaining 0/8.\nTwo stored HTTP rounds, eight trials, nine checks per round and a second trace audit passed.\nfresh-1/C1.json 85a08da3bf5b1b7485ce7beaa0b2391e18964ee71ed3e02af7402fe17f6cfc4b\nfresh-1/C2b.json d066832c6ea348c6b8d731d07f304bfaf8c7451ee8900d3b756600c7ea60311f\nfresh-1/C3.json e320dd3ff14e4fcc89684cab6f4852efb2dda6acb49bd47cf2db4b4e3f1d1074\nfresh-1/C2a.json da1601499dfbb8b743e478f530955801f6241eb1f24ad6a6160b3c07a80ba840\nfresh-2/C3.json 3df2db723d814935774e36a0df437d82328fcf33115fc23d024d0fcc65ce97de\nfresh-2/C2b.json 424d1998a713625f27936bdae31b1997dd25ed0a2e0656540d0cd6da49621057\nfresh-2/C2a.json 4d14d562a3e16f38cc5aed5f6d94b90c48e873eee592ac61ad088c3aad140474\nfresh-2/C1.json 1632e0de887e96ffb1fd497746d686b7abea321fb4ce521e2e009fe167037cf5\nfresh-1 bfd3347f5e0b46e1a32c4b986138d6ff9379c11a56184abad326e9f3fb606155 C2 matched\nfresh-2 bfd3347f5e0b46e1a32c4b986138d6ff9379c11a56184abad326e9f3fb606155 C2 matched\n",
+      "stderr": "",
+      "stdout_sha256": "1d591c95e42a2899ca0717a025282f2082cf3cae24a776d9a1d7470681cc78d0"
+    }
+  ],
+  "limitations": "Controlled loopback replays by one organization. Raw times and trace digests can differ. No external implementation or full WG conformance test. No remote CI.",
+  "finished_utc": "2026-12-12T16:55:45.830182+00:00",
+  "outcome": "Observed results match EXPECTED-DELTA.json within the declared scope."
+}
