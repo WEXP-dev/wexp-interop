@@ -1,0 +1,3 @@
+# License scope
+
+New explanatory prose is CC BY 4.0 under the [collection's license scope](https://github.com/WEXP-dev/wexp-interop/blob/515c6300485057d35bd27facc0eac31ba7cc27e1/LICENSES/README.md). The first-party verification script is supplied under MIT. Retained output and projected log representations preserve their technical provenance and source terms; no blanket relicensing of upstream material is asserted. AMEP source, fixtures and tests are obtained separately at the pinned upstream revision and retain their upstream notices. No private correspondence, credentials, private signing material or upstream source checkout is included. No endorsement or certification is implied.
