@@ -1,0 +1,1839 @@
+{
+  "metadata": {
+    "node": "v24.11.1",
+    "bundledOpenSSL": "3.5.4",
+    "commit": "87ac1139cedfdd79adbca9501a8a3e7205cdaaf0"
+  },
+  "vectors": {
+    "total": 785,
+    "positive": 202,
+    "mustReject": 583,
+    "sha256": "5a5a29d33bdd45770c37d7521ab03b0b64168fe4ed42dfea55d97f0667e2d2ba"
+  },
+  "capabilities": [
+    {
+      "method": "ml-dsa-87",
+      "generate": {
+        "result": "ml-dsa-87"
+      },
+      "exportJwk": {
+        "result": "ML-DSA-87"
+      },
+      "importJwk": {
+        "result": "ml-dsa-87"
+      }
+    },
+    {
+      "method": "slh-dsa-sha2-256s",
+      "generate": {
+        "result": "slh-dsa-sha2-256s"
+      },
+      "exportJwk": {
+        "error": "ERR_CRYPTO_JWK_UNSUPPORTED_KEY_TYPE",
+        "message": "Unsupported JWK Key Type."
+      },
+      "importJwk": null
+    }
+  ],
+  "direct": {
+    "base": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "ed-flip": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": false
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "ed-short": [
+      {
+        "alg": "Ed25519",
+        "bytes": 63,
+        "result": false
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "ml-flip": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": false
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "ml-short": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4626,
+        "result": false
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "slh-flip": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "slh-short": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29791,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ],
+    "slh-long": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29793,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "base",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "base-checkpoint",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ],
+        "expectedSize": 10,
+        "expectedRoot": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA"
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "no-seal-pin",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "seal: the sealing key set DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc was not compared with a known one"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "trusted_seal_key",
+          "detail": "the sealing key set was not compared with one the caller expects"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "no-issuer-pin",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          0,
+          "slip: the issuer key ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM was not compared with a known key (section 4.4), so no stub can be preserved"
+        ],
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "trusted_issuer_key",
+          "detail": "the slip's issuer key was not compared with a key the caller expects (section 4.4): a book anyone made up imports the same way"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "no-pins",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {},
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          0,
+          "slip: the issuer key ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM was not compared with a known key (section 4.4), so no stub can be preserved"
+        ],
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "seal: the sealing key set DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc was not compared with a known one"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "trusted_issuer_key",
+          "detail": "the slip's issuer key was not compared with a key the caller expects (section 4.4): a book anyone made up imports the same way"
+        },
+        {
+          "need": "trusted_seal_key",
+          "detail": "the sealing key set was not compared with one the caller expects"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "different-seal-pin",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          9,
+          "seal: the sealing key set DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc is not one of the expected ones"
+        ]
+      ],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "different-issuer-pin",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [],
+      "problems": [
+        [
+          0,
+          "slip: the issuer key ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM is not one of the expected issuer keys (section 4.4)"
+        ],
+        [
+          1,
+          "no verified slip before this record"
+        ],
+        [
+          2,
+          "no verified slip before this record"
+        ],
+        [
+          3,
+          "no verified slip before this record"
+        ],
+        [
+          4,
+          "no verified slip before this record"
+        ],
+        [
+          5,
+          "no verified slip before this record"
+        ],
+        [
+          6,
+          "no verified slip before this record"
+        ],
+        [
+          7,
+          "no verified slip before this record"
+        ],
+        [
+          8,
+          "no verified slip before this record"
+        ],
+        [
+          9,
+          "no verified slip before this record"
+        ]
+      ],
+      "notChecked": [],
+      "sealGap": null,
+      "otherGaps": [],
+      "bookCaps": [],
+      "packet": false,
+      "actions": []
+    },
+    {
+      "id": "ed-flip",
+      "bytesSha256": "4565b6cf846634f1e371cf4e04c0d443266ce4ecc16fe4356ed29889eb26b043",
+      "length": 10,
+      "root": "Bcb_SlnRXESzJnXB4_acz2hvxIq09ofl4axaNxWzmdQ",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          9,
+          "seal: Ed25519 signature does not check"
+        ]
+      ],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "ed-short",
+      "bytesSha256": "cad80ad67f5f3d641c6423b61074114c410c1d1792537f7cb7745138dcc803e5",
+      "length": 10,
+      "root": "QP6JmUvbhl1AKn2D5t9JYPVB-WFtPElYeBgzLdfpxxM",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          9,
+          "seal: Ed25519 key or signature fails the strict acceptance rule"
+        ]
+      ],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "ml-flip",
+      "bytesSha256": "f270b06d686c6525da8a6e7b2ceaddeca713dc89285d70814b68ec1fbab32aaf",
+      "length": 10,
+      "root": "v-a7uNHjwthkWOOBikl7Ixnh__yqxsWaTZBgzFhZEIc",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          9,
+          "seal: ML-DSA-87 signature does not check"
+        ]
+      ],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "ml-short",
+      "bytesSha256": "ae8e37dd93a25098055436940d35bb7c35ac449b5acae2933b95d57f536d55fc",
+      "length": 10,
+      "root": "fALbqyVfHNGEgbU5aLEw33AEG925jeIHpDrK_GbxaJw",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          9,
+          "seal: ML-DSA-87 signature has the wrong length"
+        ]
+      ],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "slh-flip",
+      "bytesSha256": "403ba5cdfa429a9d8d0f442e9ec8af5d96d29507ba65a27b2add2eb9f8dd203d",
+      "length": 10,
+      "root": "8nMoiPnptIoyxtGJ0cDSS5KCF_AoxR8_pC36aT8riEY",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "slh-short",
+      "bytesSha256": "7ae7cf441200e80b5d5c25ee8a0909c3172704c599e771d81aa957900fed58e8",
+      "length": 10,
+      "root": "Aabxkgs_OEUHcaxepDxdyXPJ4RjVplDwB5RCxekOR0Y",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "slh-long",
+      "bytesSha256": "0b07166177584648bc4a1553a970050b097a49a7ca0412f1d98e8dbf028fa6a8",
+      "length": 10,
+      "root": "5cf3s2b7tJSoHZhluINRCB3FIOFwAdQk3RN40yeeo94",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "remove-last-stub-keep-seal",
+      "bytesSha256": "7cf491a8009e06342cfbbc040d58e24a1494da63d61b80d22dd6def71a0e90c6",
+      "length": 9,
+      "root": "r-58qjhAG-gnblk-mXL3fYCUClI6_pZM1Am3ClzGUsA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 8,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          8,
+          "seal: covers 9 entries, but 8 come before it (seal-mismatch, section 21.1)"
+        ]
+      ],
+      "notChecked": [
+        [
+          8,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          8,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-9",
+      "bytesSha256": "68288a5e0146e393c035ac22721d3d3b581544c003dd6551a7aa3b8c2760a7b2",
+      "length": 9,
+      "root": "QoTYucQCjWYvQMowvdiO4JF4Bc2ZTb2a19Vy2R8CF2o",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-9-checkpoint",
+      "bytesSha256": "68288a5e0146e393c035ac22721d3d3b581544c003dd6551a7aa3b8c2760a7b2",
+      "length": 9,
+      "root": "QoTYucQCjWYvQMowvdiO4JF4Bc2ZTb2a19Vy2R8CF2o",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ],
+        "expectedSize": 10,
+        "expectedRoot": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA"
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "the book has 9 lines, not the 10 expected"
+        },
+        {
+          "need": "intact_book",
+          "detail": "the book's tree root is not the one expected"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-8",
+      "bytesSha256": "cedc39c634e28605176363559fc03ca498421ede6fe8341fa5d8f0ee210b2bd9",
+      "length": 8,
+      "root": "AB9uHj7s6h7bhUhIpW-9SmpGWHmy7m8vR6RD69VIhig",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-8-checkpoint",
+      "bytesSha256": "cedc39c634e28605176363559fc03ca498421ede6fe8341fa5d8f0ee210b2bd9",
+      "length": 8,
+      "root": "AB9uHj7s6h7bhUhIpW-9SmpGWHmy7m8vR6RD69VIhig",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ],
+        "expectedSize": 10,
+        "expectedRoot": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA"
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "the book has 8 lines, not the 10 expected"
+        },
+        {
+          "need": "intact_book",
+          "detail": "the book's tree root is not the one expected"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-3",
+      "bytesSha256": "b51440e6cac234055eaee9ad94491acac2952b007271332f8d8b1720ee0c4f8e",
+      "length": 3,
+      "root": "BdsbQn8dboqXCGEwIjGYAIQPwbDf5WvDWoev0ur7-Os",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-3-checkpoint",
+      "bytesSha256": "b51440e6cac234055eaee9ad94491acac2952b007271332f8d8b1720ee0c4f8e",
+      "length": 3,
+      "root": "BdsbQn8dboqXCGEwIjGYAIQPwbDf5WvDWoev0ur7-Os",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ],
+        "expectedSize": 10,
+        "expectedRoot": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA"
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "the book has 3 lines, not the 10 expected"
+        },
+        {
+          "need": "intact_book",
+          "detail": "the book's tree root is not the one expected"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-8-size",
+      "bytesSha256": "cedc39c634e28605176363559fc03ca498421ede6fe8341fa5d8f0ee210b2bd9",
+      "length": 8,
+      "root": "AB9uHj7s6h7bhUhIpW-9SmpGWHmy7m8vR6RD69VIhig",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ],
+        "expectedSize": 10
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "the book has 8 lines, not the 10 expected"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-8-root",
+      "bytesSha256": "cedc39c634e28605176363559fc03ca498421ede6fe8341fa5d8f0ee210b2bd9",
+      "length": 8,
+      "root": "AB9uHj7s6h7bhUhIpW-9SmpGWHmy7m8vR6RD69VIhig",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ],
+        "expectedRoot": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA"
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "the book's tree root is not the one expected"
+        }
+      ],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "unresolved",
+          "I7"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "unresolved",
+          "I7"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ]
+      ]
+    },
+    {
+      "id": "prefix-8-no-seal-pin",
+      "bytesSha256": "cedc39c634e28605176363559fc03ca498421ede6fe8341fa5d8f0ee210b2bd9",
+      "length": 8,
+      "root": "AB9uHj7s6h7bhUhIpW-9SmpGWHmy7m8vR6RD69VIhig",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ]
+      },
+      "seals": [],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": "the book carries no seal: a stub removed from its end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ]
+      ]
+    }
+  ]
+}

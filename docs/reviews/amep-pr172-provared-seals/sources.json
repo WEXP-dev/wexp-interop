@@ -1,0 +1,40 @@
+{
+  "repo": "https://github.com/stafordtituss/amep",
+  "pr": 172,
+  "request": "https://github.com/stafordtituss/amep/pull/172#issuecomment-7676710386",
+  "diff_numstat": [
+    "3\t1\tpackages/conformance/src/profiles/provared.mjs",
+    "8\t2\tpackages/conformance/test/conformance.test.mjs"
+  ],
+  "history": "https://github.com/WEXP-dev/wexp-interop/tree/2a6ebe01c94b0985d895a33cda461dc6f615e545/docs/reviews/amep-resource-attribution-pr172-native-rerun",
+  "format": "https://github.com/provared/provared/blob/18510e5a168a2a24013427e6199abf5cfe6fbb41/spec/provared-format.md",
+  "format_blob": "5b148dfae16eb4cd6385389d766743d35f197ad2",
+  "target": {
+    "commit": "87ac1139cedfdd79adbca9501a8a3e7205cdaaf0",
+    "tree": "fa44e6a6dcf1ebe2a0acca108541594abb8347d9",
+    "blobs": {
+      "packages/conformance/src/profiles/provared.mjs": "a7a0c8a2cf4bf4c11ec35576701eb54019967623",
+      "packages/conformance/test/conformance.test.mjs": "de4dbc07372b7ef065b8416b05a2dfa31a8660b8",
+      "packages/conformance/test/fixtures/provared/office-supplies.jsonl": "b1c10b490a7d6f4a1d34c4b967da30e5e50d6a4a",
+      "packages/conformance/test/fixtures/provared/office-supplies.expected.json": "4b646103039e07414b5750508b0f031116f94de7",
+      "packages/conformance/package-lock.json": "7895bdfa0aceb8ea96dad988b3c3836e4f1bacd7",
+      "interop/agent-receipts/resource-attribution/run.mjs": "331702ac60f845c877dbdbf45bdc6c88a8f1955c",
+      "interop/agent-receipts/resource-attribution/expected.json": "2098c017dfdf26f4acade3efce85b4e6e447e9be",
+      "interop/agent-receipts/resource-attribution/expected-templates.json": "25b5a4ec63ffd13d288d5b0c9368b1dbe54f8f2e"
+    }
+  },
+  "parent": {
+    "commit": "1c2be1da6f21fccd8d7c0949043a72c30bd0813a",
+    "tree": "4f1194f408a5f8bb9045e5a27764fe79182e2b5a",
+    "blobs": {
+      "packages/conformance/src/profiles/provared.mjs": "898c011ee28c0bba1e9f98f9d429d5e899506c1b",
+      "packages/conformance/test/conformance.test.mjs": "27df5a9e830fc54862866bc397f4ede758c3beed",
+      "packages/conformance/test/fixtures/provared/office-supplies.jsonl": "b1c10b490a7d6f4a1d34c4b967da30e5e50d6a4a",
+      "packages/conformance/test/fixtures/provared/office-supplies.expected.json": "4b646103039e07414b5750508b0f031116f94de7",
+      "packages/conformance/package-lock.json": "7895bdfa0aceb8ea96dad988b3c3836e4f1bacd7",
+      "interop/agent-receipts/resource-attribution/run.mjs": "331702ac60f845c877dbdbf45bdc6c88a8f1955c",
+      "interop/agent-receipts/resource-attribution/expected.json": "2098c017dfdf26f4acade3efce85b4e6e447e9be",
+      "interop/agent-receipts/resource-attribution/expected-templates.json": "25b5a4ec63ffd13d288d5b0c9368b1dbe54f8f2e"
+    }
+  }
+}

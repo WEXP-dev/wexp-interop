@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "no-target": {
+      "signature": "verified",
+      "signed_object_sha256": "d3456cd5474fe4def70b1c350ba18d435dd358cf1c83c0119f464798bfb4b525",
+      "wexp_blob": "f380aacf8adf5cb84c8820781a4473542b5fa529"
+    },
+    "host-commands": {
+      "signature": "verified",
+      "signed_object_sha256": "426d36d5cb268aa081f507e7fbbb8311510cc594207a11b77afe30b3e49cf3eb",
+      "wexp_blob": "5ed2e6cd11bf80d01366a9d9666e6e963d586d9f"
+    },
+    "host-batch": {
+      "signature": "verified",
+      "signed_object_sha256": "f240f589f94fd470c7da0d3ad41dbe6eac077fd4399c82c01764e7be4a97dadc",
+      "wexp_blob": "51167c666fb5ee1cbd7a9f7109832e402817edee"
+    }
+  },
+  "logs": 6,
+  "expected_rows_per_log": 10
+}

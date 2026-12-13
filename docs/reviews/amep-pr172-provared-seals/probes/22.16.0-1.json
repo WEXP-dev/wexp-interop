@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "node": "v22.16.0",
+    "bundledOpenSSL": "3.0.16",
+    "commit": "87ac1139cedfdd79adbca9501a8a3e7205cdaaf0"
+  },
+  "vectors": {
+    "total": 785,
+    "positive": 202,
+    "mustReject": 583,
+    "sha256": "5a5a29d33bdd45770c37d7521ab03b0b64168fe4ed42dfea55d97f0667e2d2ba"
+  },
+  "capabilities": [
+    {
+      "method": "ml-dsa-87",
+      "generate": {
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The argument 'type' must be a supported key type. Received 'ml-dsa-87'"
+      },
+      "exportJwk": null,
+      "importJwk": null
+    },
+    {
+      "method": "slh-dsa-sha2-256s",
+      "generate": {
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The argument 'type' must be a supported key type. Received 'slh-dsa-sha2-256s'"
+      },
+      "exportJwk": null,
+      "importJwk": null
+    }
+  ],
+  "direct": {
+    "base": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.kty' must be one of: 'RSA', 'EC', 'OKP'. Received 'AKP'"
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.kty' must be one of: 'RSA', 'EC', 'OKP'. Received 'AKP'"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "base",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": false
+        }
+      ],
+      "problems": [
+        [
+          2,
+          "stub: its signatures could not all be checked, so it is not used (section 3.9)"
+        ],
+        [
+          3,
+          "stub: its signatures could not all be checked, so it is not used (section 3.9)"
+        ],
+        [
+          3,
+          "stub: comes after a break in the chain, so it is not used"
+        ],
+        [
+          3,
+          "stub: seq 1 where 0 was expected"
+        ],
+        [
+          3,
+          "stub: previous does not name the stub before"
+        ],
+        [
+          4,
+          "stub: its signatures could not all be checked, so it is not used (section 3.9)"
+        ],
+        [
+          4,
+          "stub: comes after a break in the chain, so it is not used"
+        ],
+        [
+          4,
+          "stub: seq 2 where 0 was expected"
+        ],
+        [
+          4,
+          "stub: previous does not name the stub before"
+        ],
+        [
+          5,
+          "stub: its signatures could not all be checked, so it is not used (section 3.9)"
+        ],
+        [
+          5,
+          "stub: comes after a break in the chain, so it is not used"
+        ],
+        [
+          5,
+          "stub: seq 3 where 0 was expected"
+        ],
+        [
+          5,
+          "stub: previous does not name the stub before"
+        ],
+        [
+          6,
+          "stub: its signatures could not all be checked, so it is not used (section 3.9)"
+        ],
+        [
+          6,
+          "stub: comes after a break in the chain, so it is not used"
+        ],
+        [
+          6,
+          "stub: seq 4 where 0 was expected"
+        ],
+        [
+          6,
+          "stub: previous does not name the stub before"
+        ],
+        [
+          8,
+          "stub: its signatures could not all be checked, so it is not used (section 3.9)"
+        ],
+        [
+          8,
+          "stub: comes after a break in the chain, so it is not used"
+        ],
+        [
+          8,
+          "stub: seq 5 where 0 was expected"
+        ],
+        [
+          8,
+          "stub: previous does not name the stub before"
+        ]
+      ],
+      "notChecked": [
+        [
+          1,
+          "terms: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          2,
+          "stub: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          2,
+          "countersignature: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          3,
+          "stub: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          4,
+          "stub: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          4,
+          "countersignature: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          5,
+          "stub: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          6,
+          "stub: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          6,
+          "countersignature: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          7,
+          "refusal: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          8,
+          "stub: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "seal: ML-DSA-87 (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [
+        {
+          "need": "intact_book",
+          "detail": "a line of the book fails its own checks (see the lines), so what was left out or changed cannot be ruled out"
+        }
+      ],
+      "packet": true,
+      "actions": []
+    }
+  ]
+}

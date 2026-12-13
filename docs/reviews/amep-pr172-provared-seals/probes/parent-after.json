@@ -1,0 +1,1 @@
+{"commit": "1c2be1da6f21fccd8d7c0949043a72c30bd0813a", "tree": "4f1194f408a5f8bb9045e5a27764fe79182e2b5a", "files": 1545, "executables": ["packages/conformance/bin/amep-conformance.mjs", "packages/js/bin/amep-protocol.mjs", "tools/verify_by_hand.sh"], "ls_tree_z_sha256": "eecf44ed3eb4199c37dd37b4369306f7a1f2b4bbb11913e8c72038174f9506a7"}

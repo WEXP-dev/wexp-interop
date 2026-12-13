@@ -1,0 +1,4 @@
+base="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PATH="$base/util:$base/node-v$1-linux-x64/bin:$base/usr-debs/usr/bin:/usr/bin:/bin"
+export LD_LIBRARY_PATH="$base/usr-debs/usr/lib/x86_64-linux-gnu"
+unset NODE_OPTIONS NODE_PATH OPENSSL_CONF OPENSSL_MODULES

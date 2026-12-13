@@ -1,0 +1,53 @@
+diff --git a/packages/conformance/src/profiles/provared.mjs b/packages/conformance/src/profiles/provared.mjs
+index a7a0c8a..81c1467 100644
+--- a/packages/conformance/src/profiles/provared.mjs
++++ b/packages/conformance/src/profiles/provared.mjs
+@@ -125,6 +125,7 @@ function multiSig(rec, kind, keys, algs) {
+     const sig = b64(s.signature), input = Buffer.from(`${s.protected}.${rec.payload}`, "ascii");
+     if (alg === "Ed25519" && (sig.length !== 64 || !ed25519StrictOk(b64(keys[0].x).toString("hex"), sig.toString("hex")))) { problems.push("Ed25519 key or signature fails the strict acceptance rule"); return; }
+     if (alg === "ML-DSA-87" && sig.length !== 4627) { problems.push("ML-DSA-87 signature has the wrong length"); return; }
++    if (alg === "SLH-DSA-SHA2-256s" && sig.length !== 29792) { problems.push("SLH-DSA-SHA2-256s signature has the wrong length"); return; }
+     let pub;
+     try { pub = createPublicKey({ key: keys[i], format: "jwk" }); } catch { notChecked.push(`${alg} (this runtime cannot load the key)`); return; }
+     if (!cryptoVerify(null, input, pub, sig)) problems.push(`${alg} signature does not check`);
+diff --git a/packages/conformance/test/conformance.test.mjs b/packages/conformance/test/conformance.test.mjs
+index de4dbc0..1b17f84 100644
+--- a/packages/conformance/test/conformance.test.mjs
++++ b/packages/conformance/test/conformance.test.mjs
+@@ -291,7 +291,9 @@ describe("import-book: Provared", () => {
+     } else if (mldsa) {
+       // the seal's SLH-DSA key cannot be loaded here: the profile must say so and must not count the seal as checked
+       assert.ok(unchecked.some(u => u.includes("SLH-DSA-SHA2-256s (this runtime cannot load the key)")), JSON.stringify(unchecked));
+-      assert.notEqual(out.lines.find(l => l.role === "seal")?.seal?.ok, true);
++      assert.deepEqual(out.lines.find(l => l.role === "seal")?.seal, { size: 9, ok: false });
++      assert.ok(out.gaps.some(g => g.need === "seal"));
++      assert.deepEqual(out.lines.flatMap(l => l.problems), []);
+     } else {
+       assert.ok(unchecked.some(u => u.includes("ML-DSA-87")));
+       assert.ok(out.lines.flatMap(l => l.problems).some(p => p.includes("could not all be checked")));
+@@ -304,6 +306,25 @@ describe("import-book: Provared", () => {
+     assert.equal(stubs.filter(l => !l.stub.countersigned).length, expected.summary.counts.oneSided);
+   });
+
++  test("a wrong-length SLH-DSA signature is invalid even without JWK support (Provared 3.9)", () => {
++    for (const n of [29791, 29793]) {
++      const lines = book.trimEnd().split("\n");
++      const entry = JSON.parse(lines.at(-1));
++      const slh = entry.seal.signatures[2];
++      const sig = Buffer.from(slh.signature, "base64url");
++      assert.equal(sig.length, 29792);
++      slh.signature = Buffer.concat([sig, Buffer.alloc(1)]).subarray(0, n).toString("base64url");
++      lines[lines.length - 1] = JSON.stringify(entry);
++      const out = run(lines.join("\n"));
++      const last = out.lines.at(-1);
++      assert.equal(last.seal.ok, false);
++      assert.ok(last.problems.includes("seal: SLH-DSA-SHA2-256s signature has the wrong length"));
++      assert.ok(!last.notChecked.some(p => p.includes("SLH-DSA-SHA2-256s")));
++      assert.ok(out.bookCaps.some(c => c.need === "intact_book"));
++      if (mldsa) assert.ok(judge(out).every(r => r.outcome !== "preserved"));
++    }
++  });
++
+   test("AMEP's verdicts on the sample book, line by line, beside the Provared checker's findings", (t) => {
+     if (!mldsa) return t.skip("needs ML-DSA-87 (Node 24.7 or later) to verify the stubs");
+     const out = run(book);
