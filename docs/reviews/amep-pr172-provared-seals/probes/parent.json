@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "node": "v24.11.1",
+    "bundledOpenSSL": "3.5.4",
+    "commit": "1c2be1da6f21fccd8d7c0949043a72c30bd0813a"
+  },
+  "vectors": {
+    "total": 785,
+    "positive": 202,
+    "mustReject": 583,
+    "sha256": "5a5a29d33bdd45770c37d7521ab03b0b64168fe4ed42dfea55d97f0667e2d2ba"
+  },
+  "capabilities": [
+    {
+      "method": "ml-dsa-87",
+      "generate": {
+        "result": "ml-dsa-87"
+      },
+      "exportJwk": {
+        "result": "ML-DSA-87"
+      },
+      "importJwk": {
+        "result": "ml-dsa-87"
+      }
+    },
+    {
+      "method": "slh-dsa-sha2-256s",
+      "generate": {
+        "result": "slh-dsa-sha2-256s"
+      },
+      "exportJwk": {
+        "error": "ERR_CRYPTO_JWK_UNSUPPORTED_KEY_TYPE",
+        "message": "Unsupported JWK Key Type."
+      },
+      "importJwk": null
+    }
+  ],
+  "direct": {
+    "base": [
+      {
+        "alg": "Ed25519",
+        "bytes": 64,
+        "result": true
+      },
+      {
+        "alg": "ML-DSA-87",
+        "bytes": 4627,
+        "result": true
+      },
+      {
+        "alg": "SLH-DSA-SHA2-256s",
+        "bytes": 29792,
+        "error": "ERR_INVALID_ARG_VALUE",
+        "message": "The property 'key.alg' must be one of: 'ML-DSA-44', 'ML-DSA-65', 'ML-DSA-87'. Received 'SLH-DSA-SHA2-256s'"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "base",
+      "bytesSha256": "4fb730ca528e0c3459311ec9187711bb061fcf7d8ad38c709783f4179c8f511a",
+      "length": 10,
+      "root": "2ZydTcdlWXrOX56lNwbsRNC4KeirZ7tXtN4s0RK85pA",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "DOg-0-l1OXO-AJ2z1vI-l5yXjuqNh5yOasQr8vyhdfc"
+        ]
+      },
+      "seals": [
+        {
+          "index": 9,
+          "size": 9,
+          "ok": true
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          9,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          9,
+          "stamps: the RFC 3161 time-stamps are not checked by this profile"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          3,
+          "unresolved",
+          "I10"
+        ],
+        [
+          4,
+          "preserved",
+          "-"
+        ],
+        [
+          5,
+          "unresolved",
+          "I10"
+        ],
+        [
+          6,
+          "violated",
+          "I2"
+        ],
+        [
+          8,
+          "violated",
+          "I2"
+        ]
+      ]
+    }
+  ]
+}

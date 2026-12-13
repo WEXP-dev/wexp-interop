@@ -1,0 +1,22 @@
+{
+  "optional/24.11.1-before.log": {
+    "original_sha256": "c026c486850baace80245ec67c02f6b6df9908d6556af8547c7daca01e16a136",
+    "delivered_sha256": "22618bb73497ddb1a24bf08a0622538f11f7cb7c93612cb2754f42bc2b77c391",
+    "substitutions": 3
+  },
+  "optional/22.16.0.log": {
+    "original_sha256": "26c5c355c36358251d541c9612daaaf8da860234b25d9751f8bd0d51450523e4",
+    "delivered_sha256": "10190ebc669d3c3280acd053fded219a24a323fe8eead061d4ca12d59d4e4f0d",
+    "substitutions": 3
+  },
+  "results/22.16.0-1/conformance.log": {
+    "original_sha256": "ef7a08760bb53474def5f9c5d5bcb6d30ced2f5c983147cb05979019ca9e6b28",
+    "delivered_sha256": "1b6a88befffac60011d80a3325bd26eb2cbcc9ada46840bbbeef85bf24954308",
+    "substitutions": 3
+  },
+  "results/22.16.0-2/conformance.log": {
+    "original_sha256": "8265a0fdf81fccfefbdda941ca0137a002f6dcf60960b68bfa7044888883034e",
+    "delivered_sha256": "233c06d5bc16fc605a850b246929953834d8759efb74f4cc08a92c2c42b8d59b",
+    "substitutions": 3
+  }
+}

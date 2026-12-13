@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "node": "v26.13.1",
+    "bundledOpenSSL": "3.5.9",
+    "commit": "87ac1139cedfdd79adbca9501a8a3e7205cdaaf0"
+  },
+  "selectiveSimulation": true,
+  "cp": {
+    "expectedSize": 7,
+    "expectedRoot": "xSbCNnT2eslBQS3UyLhZ09F_FgxMKEIgAXZpg3Bt5Uw"
+  },
+  "rows": [
+    {
+      "id": "A-only",
+      "bytesSha256": "53544031ecf7ac4b56ea71d871ac599ac55918a85617f672e57b1aa3e2048b8c",
+      "length": 7,
+      "root": "xSbCNnT2eslBQS3UyLhZ09F_FgxMKEIgAXZpg3Bt5Uw",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "pKTZbEBJ_SrXNWvlKdx1oROjlV4BiWWb1TwFRMa1StM",
+          "nAqAgC89rcs46C_qasLn_YcviYbKCNpJc-71WhVLlR8"
+        ]
+      },
+      "seals": [
+        {
+          "index": 3,
+          "size": 3,
+          "ok": true
+        },
+        {
+          "index": 6,
+          "size": 6,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          6,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          4,
+          "unresolved",
+          "I10"
+        ],
+        [
+          5,
+          "preserved",
+          "-"
+        ]
+      ],
+      "injectedFailures": 1
+    },
+    {
+      "id": "B-only",
+      "bytesSha256": "53544031ecf7ac4b56ea71d871ac599ac55918a85617f672e57b1aa3e2048b8c",
+      "length": 7,
+      "root": "xSbCNnT2eslBQS3UyLhZ09F_FgxMKEIgAXZpg3Bt5Uw",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "pKTZbEBJ_SrXNWvlKdx1oROjlV4BiWWb1TwFRMa1StM",
+          "nAqAgC89rcs46C_qasLn_YcviYbKCNpJc-71WhVLlR8"
+        ]
+      },
+      "seals": [
+        {
+          "index": 3,
+          "size": 3,
+          "ok": false
+        },
+        {
+          "index": 6,
+          "size": 6,
+          "ok": true
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          3,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ]
+      ],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          4,
+          "unresolved",
+          "I10"
+        ],
+        [
+          5,
+          "preserved",
+          "-"
+        ]
+      ],
+      "injectedFailures": 1
+    },
+    {
+      "id": "neither",
+      "bytesSha256": "53544031ecf7ac4b56ea71d871ac599ac55918a85617f672e57b1aa3e2048b8c",
+      "length": 7,
+      "root": "xSbCNnT2eslBQS3UyLhZ09F_FgxMKEIgAXZpg3Bt5Uw",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "pKTZbEBJ_SrXNWvlKdx1oROjlV4BiWWb1TwFRMa1StM",
+          "nAqAgC89rcs46C_qasLn_YcviYbKCNpJc-71WhVLlR8"
+        ]
+      },
+      "seals": [
+        {
+          "index": 3,
+          "size": 3,
+          "ok": false
+        },
+        {
+          "index": 6,
+          "size": 6,
+          "ok": false
+        }
+      ],
+      "problems": [],
+      "notChecked": [
+        [
+          3,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ],
+        [
+          6,
+          "seal: SLH-DSA-SHA2-256s (this runtime cannot load the key)"
+        ]
+      ],
+      "sealGap": "the seal's signatures could not all be checked in this runtime, so it is not used: a stub removed from the end cannot be detected (section 21)",
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          4,
+          "unresolved",
+          "I10"
+        ],
+        [
+          5,
+          "preserved",
+          "-"
+        ]
+      ],
+      "injectedFailures": 2
+    },
+    {
+      "id": "native-restored",
+      "bytesSha256": "53544031ecf7ac4b56ea71d871ac599ac55918a85617f672e57b1aa3e2048b8c",
+      "length": 7,
+      "root": "xSbCNnT2eslBQS3UyLhZ09F_FgxMKEIgAXZpg3Bt5Uw",
+      "pins": {
+        "issuerKeys": [
+          "ihy9Ars_PYFEEa48Nz8VOp4d2DHjC03vpEffGvOkPOM"
+        ],
+        "sealKeys": [
+          "pKTZbEBJ_SrXNWvlKdx1oROjlV4BiWWb1TwFRMa1StM",
+          "nAqAgC89rcs46C_qasLn_YcviYbKCNpJc-71WhVLlR8"
+        ]
+      },
+      "seals": [
+        {
+          "index": 3,
+          "size": 3,
+          "ok": true
+        },
+        {
+          "index": 6,
+          "size": 6,
+          "ok": true
+        }
+      ],
+      "problems": [],
+      "notChecked": [],
+      "sealGap": null,
+      "otherGaps": [
+        "hard per-stub cap (provared.order.place each 100 GBP)",
+        "count limit (provared.message.send count 2 per 3600 s)",
+        "rules of conduct",
+        "origin of the AMEP objects"
+      ],
+      "bookCaps": [],
+      "packet": true,
+      "actions": [
+        [
+          2,
+          "preserved",
+          "-"
+        ],
+        [
+          4,
+          "unresolved",
+          "I10"
+        ],
+        [
+          5,
+          "preserved",
+          "-"
+        ]
+      ]
+    }
+  ]
+}
