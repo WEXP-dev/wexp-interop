@@ -1,0 +1,1 @@
+{"name":"singleton-replay","private":true,"dependencies":{"@cbortech/cbor":"0.27.3","@sdxc/scitt":"2026.12.14"}}
