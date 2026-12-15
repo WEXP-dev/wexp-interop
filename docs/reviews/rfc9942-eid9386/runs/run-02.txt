@@ -1,0 +1,12 @@
+case    Fig1     Fig3     Receipt
+        pub EID  pub EID  verified
+TS1     no  yes  no  yes  yes
+TS2     yes yes  yes yes  yes
+TS3     yes yes  yes yes  yes
+TS4     yes yes  yes yes  yes
+TS5     yes yes  yes yes  yes
+TS6     yes yes  yes yes  yes
+TS7     yes yes  yes yes  yes
+TS8     yes yes  yes yes  yes
+SIZE    no  yes  no  yes  no
+EMPTY   no  no    -   -   no
