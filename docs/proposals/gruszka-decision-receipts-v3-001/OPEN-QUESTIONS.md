@@ -61,6 +61,18 @@ C0 accepts only the decision gate and retains an `intent` ceiling. C1 adds
 the controlled-write premise and accepts attributed grounding. The premise
 is external to the receipts. The review does not attest to a deployment.
 
+## C2 clarification for review — December 16, 2026
+
+Why are observation and intent absent from the supported set in C2
+even though Case 3 passes? [Revision 4](MAPPING.md#why-c2-has-no-supported-claims)
+distinguishes the three positive base findings from the single boundary
+finding required for all of them. C2 requires attestation of observer
+placement and control. The available attribution is insufficient for that
+finding. C0 assesses the same pair at the decision gate separately.
+
+This clarification preserves the six inputs and expectations, the source
+pins and the `mapping-1` profile. It remains open for review before freeze.
+
 ## Still required before freeze
 
 1. Give both reviewers the combined wording for a final read. Record any

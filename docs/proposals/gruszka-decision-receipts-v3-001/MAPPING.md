@@ -10,6 +10,10 @@ This revision makes the [C4 input condition](#c4-ingress-and-short-circuit) expl
 
 This revision separates the Case 3 checks from the deployment premise in C0/C1. It retains Revision 2's C4 input condition and C5's separate decision-only appraisal. The `mapping-1` profile, source pins and all six input and expectation pairs are unchanged.
 
+## Revision 4 for review — December 16, 2026
+
+This revision explains [why C2 has no supported claims](#why-c2-has-no-supported-claims) despite a successful Case 3 check. The `mapping-1` profile, source pins and all six input and expectation pairs are unchanged.
+
 ## Source premises and exact target
 
 The source replay used the bundled verifier, externally selected A.1 keys, expected maker `gate-1`, expected executor `forge:agent-42-bot`, audience `observer-1`, nonce `dec-0003`, verification time `2026-10-15T09:11:00Z` and the supplied effect bytes e3. Appendix A.3 supplies no action bytes.
@@ -37,7 +41,7 @@ The resulting digest is `4d1cc68ad8664f1254ba13cf27c768aa654bd56c8f8e3f2036983f6
 | `report-only` (C0) | Both receipts are in scope and pass the −12 checks. Without the controlled-write premise, the decision gate is the only accepted boundary, so the expected ceiling remains `intent`. | Attributed, intent |
 | `decision-only` (C5) | Same gate reading and §3.2 checks, with only the decision receipt supplied. | Attributed, intent |
 | `attributed` (C1, C3, C4) | A.1 permits the outcome signer's key to attest the expected executor id. **Deployment premise.** The context assumes that the signer acts as a trusted observer on the controlled Git write path and reports status and effect bytes after the write. A.1 alone does not establish this premise. | Attributed, execution only if the boundary also binds to the target |
-| `attested` (C2) | Same good pair and deployment premise as C1. This context additionally requires evidence attesting the observer's placement and control. The corpus supplies none. | Assessed grounding attributed, boundary status unsupported, no usable ceiling |
+| `attested` (C2) | Same good pair and deployment premise as C1. C2 requires attestation of the observer's placement and control for the single boundary finding shared by all bases. The corpus supplies no such attestation. | Assessed grounding attributed, boundary status unsupported, no usable ceiling |
 
 `mapping:observer-at-controlled-write-boundary` is a basis reference to the explicit hypothetical premise above. It is not a third artifact, a hardware attestation, or a claim by the source author. Even in C1/C3 a signed report that fails the separate execution predicate or exact-target comparison cannot support execution. C0 makes the effect of removing the premise visible. Each context id identifies one row; C1, C3 and C4 deliberately share the same context and policy.
 
@@ -55,9 +59,19 @@ The domain comprises the selected −12 receipt(s), the named test policy and re
 | IV | Discovery runs in all cases. A candidate must report separate verification of this exact base and target. To support IV it would also need separate administrative control over verifier appointments, operational independence of the evidence source, and technical independence from the subject's signing/control path. The two receipts describe a decision and an outcome, and contain no report of such re-verification. The IV aggregate is absent. Distinct ids and public keys remain descriptive. |
 | Counter-evidence and composition | No separately submitted counter-evidence. The single `not-supplied` entry has empty affected claims, bases, reasons and limitations. The bad link is a positive-evidence binding defect. The profile checks that this is one target, with no chain composition requested, so there is no current composition gap. No inference about other records follows. |
 
-In C0 the execution finding binds to the target, but the missing deployment premise leaves its semantic validation `unsupported` (`L-no-execution-bridge`). C2 separately requires attestation of the boundary. C4 stops at the failed link. C5 uses the §3.2 decision checks to appraise `intent` at the gate, with no outcome or execution aggregate. Appendix A.3 gives the decision no result of its own. None of these cases establishes the truth, correctness or persistence of a reported effect.
+In C0 the execution finding binds to the target, but the missing deployment premise leaves its semantic validation `unsupported` (`L-no-execution-bridge`). C4 stops at the failed link. C5 uses the §3.2 decision checks to appraise `intent` at the gate, with no outcome or execution aggregate. Appendix A.3 gives the decision no result of its own. None of these cases establishes the truth, correctness or persistence of a reported effect.
 
 For C3, the absence of an IV report after discovery yields `E_MISSING_REQUIRED_EVIDENCE`. A supplied IV candidate whose assessment was skipped would instead require its own scoped aggregate, a corresponding unperformed capability and `E_IV_NOT_EVALUATED`. A performed, failed independence assessment yields `E_INDEPENDENCE_NOT_ESTABLISHED`. Neither alternative describes the two-receipt input here.
+
+### Why C2 has no supported claims
+
+The same pair passes Decision Receipts −12 Case 3 in C1 and C2. The outcome signer reports `executed`. The check leaves the signer's position open (§3.6). Both contexts assume that the observer reports from the controlled Git write path after the write.
+
+Core −02 §6 gives each input one aggregated boundary finding. Under §§7 and 8.1, **every base** needs that finding to be supported and bound to the same target in the same context, with a ceiling that admits the base. C1 accepts attribution under the deployment premise. Even its [support entry for intent](expectations/C1-attributed.json) includes the observer premise through the shared boundary finding.
+
+In the [C2 input](inputs/C2-attested.json), `observation`, `intent` and `execution` each pass their own target-binding and semantic checks. The boundary also binds to the target. C2 additionally requires evidence attesting the observer's placement and control. The available grounding remains `attributed`, so the mapping records `boundary_finding.status=unsupported`. This leaves no usable ceiling and no supported base. The [C2 expectation](expectations/C2-attested.json) therefore records `downgrade`, an empty supported set, `boundary_ceiling=null` and `E_BOUNDARY_NOT_SUPPORTED` with no evaluation gap (§§8.2, 8.5 and 8.6).
+
+C0 accepts the decision gate as its boundary and therefore retains `observation` and `intent` on the same pair. Switching to the gate for those two bases would change the context of C2.
 
 ### C4 ingress and short-circuit
 
@@ -85,6 +99,8 @@ All listed bases are bare claims. Braces indicate the entire supported set. The 
 | C3 IV | execution + IV | downgrade | {observation, intent, execution} / execution (below) | execution | `E_MISSING_REQUIRED_EVIDENCE` / none |
 | C4 wrong decision | execution | downgrade (complete input only, otherwise no appraisal) | ∅ / none | unavailable | `E_EVIDENCE_NOT_BOUND` / `E_BASE_NOT_EVALUATED` |
 | C5 decision alone | intent | accept | {observation, intent} / intent (equal) | intent | none |
+
+**C2.** Case 3 passes, but the pair lacks the attestation required for the [boundary finding shared by all bases](#why-c2-has-no-supported-claims). Even the positive observation and intent findings therefore yield no supported claim in C2. C0 assesses the same pair at the decision gate separately.
 
 All C4 result columns apply only to the [complete input](#c4-ingress-and-short-circuit). Without it there is no §8.5 object, so even the empty supported set, null ceiling and diagnostics do not apply.
 
