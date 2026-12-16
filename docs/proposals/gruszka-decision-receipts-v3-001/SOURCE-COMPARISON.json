@@ -1,0 +1,852 @@
+{
+ "decoded_statement_leaf_changes": {
+  "V1-good": {
+   "/predicate/policyBoundary/policyEngine": {
+    "11": "proofbundle-pilot/github-write",
+    "12": "outbound-gate/git-write"
+   },
+   "/subject/0/digest/sha256": {
+    "11": "4acae5909a6ceb7af89acf33fc0d0089e98c4e566a3979809d86496d992c65e8",
+    "12": "e2df7f20f2c6e2028333da963e000e765aae8a40c443d61bc80f4c6c5f079c07"
+   }
+  },
+  "V3-bad": {
+   "/predicate/decisionRef/sha256": {
+    "11": "5fee565673553b8dfbc71a3ea21df340bd9af1b7db78d7ea427bc74cc3fcb4d0",
+    "12": "2e08be4d82c086f229975c73dc8970c53cf844ebbf06782783698949bdb2f972"
+   },
+   "/subject/0/digest/sha256": {
+    "11": "13b90d465754bb94b1900a1e16b4152c726c7c7b252ca77fae98d3bae239df82",
+    "12": "cf2f897f747ea62ff076c9ccc8f1aa815a2c6d3f17208a638dd46caba575eacf"
+   }
+  },
+  "V3-decision": {
+   "/predicate/policyBoundary/policyEngine": {
+    "11": "proofbundle-pilot/github-write",
+    "12": "outbound-gate/git-write"
+   },
+   "/subject/0/digest/sha256": {
+    "11": "bf7102c2500e19471952adde58666c7bd034b64ec9615b9be9f69380838a37f8",
+    "12": "1c7fed40714acca88f6df656061c4b0a7a78a2aeda641839cd2ceb1daffddadc"
+   }
+  },
+  "V3-good": {
+   "/predicate/decisionRef/sha256": {
+    "11": "1c861eae90653eff1010991f8fb8b3fe441deb176d322f367553f07bc891f8cc",
+    "12": "6dbf32aa17c9f4bae17fe423e063ea472aa14f556a320383267e6cd2c43057f4"
+   },
+   "/subject/0/digest/sha256": {
+    "11": "c0876300c526976dd27a73559a2f1a526b5f7ce5c0b35c437306f4ac17374fff",
+    "12": "446b88c5c8490765f9dff2159db2996b9e7bf25acc4880f87613964122913cfd"
+   }
+  }
+ },
+ "revisions": {
+  "11": {
+   "manifest": {
+    "bytes": 133648,
+    "entries_verified": 1430,
+    "sha256": "e48aecc81836e43b33a487140f49ddac5c6bdd6386e3d974e12646d07a95f6e0"
+   },
+   "other_files": {
+    "inputs.json": {
+     "bytes": 174581,
+     "sha256": "432070a9b1413a74a263714010c667c90d311f1dcb1e131716d122d79166792d"
+    },
+    "vectors/trust-policy.json": {
+     "bytes": 161,
+     "sha256": "0540fcfad6a3048ffa552ad1d524d73d9e411c5c28687abe2edffda32a9a77e8"
+    },
+    "vectors/v3-action.json": {
+     "bytes": 81,
+     "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+    },
+    "vectors/v3-effect.json": {
+     "bytes": 93,
+     "sha256": "d3d824cf55168298c0f651244853ec9d9620ea09087abe899243ceb8f9df3a6d"
+    }
+   },
+   "package_verifier_argv": {
+    "V3-bad": [
+     "outcome",
+     "-policy",
+     "vectors/trust-policy.json",
+     "-pub",
+     "4hDsi5TCL+A+9SB7k2l4EkY7XePUheE+zE9mBazt2Fs=",
+     "-executor-id",
+     "forge:agent-42-bot",
+     "-decision",
+     "vectors/v3-decision.dsse.json",
+     "-decision-pub",
+     "TWfs75IN1In3CNI8TnyIOUHgtwilOPGcRFQLJ670CJc=",
+     "-decision-signer",
+     "gate-1",
+     "-t",
+     "2026-10-15T09:11:00Z",
+     "-decision-aud",
+     "observer-1",
+     "-decision-nonce",
+     "dec-0003",
+     "-effect",
+     "vectors/v3-effect.json",
+     "vectors/v3-outcome-bad.dsse.json"
+    ],
+    "V3-decision": [
+     "outcome",
+     "-policy",
+     "vectors/trust-policy.json",
+     "-pub",
+     "4hDsi5TCL+A+9SB7k2l4EkY7XePUheE+zE9mBazt2Fs=",
+     "-executor-id",
+     "forge:agent-42-bot",
+     "-decision",
+     "vectors/v3-decision.dsse.json",
+     "-decision-pub",
+     "TWfs75IN1In3CNI8TnyIOUHgtwilOPGcRFQLJ670CJc=",
+     "-decision-signer",
+     "gate-1",
+     "-t",
+     "2026-10-15T09:11:00Z",
+     "-decision-aud",
+     "observer-1",
+     "-decision-nonce",
+     "dec-0003",
+     "-effect",
+     "vectors/v3-effect.json",
+     "vectors/v3-outcome-good.dsse.json"
+    ],
+    "V3-good": [
+     "outcome",
+     "-policy",
+     "vectors/trust-policy.json",
+     "-pub",
+     "4hDsi5TCL+A+9SB7k2l4EkY7XePUheE+zE9mBazt2Fs=",
+     "-executor-id",
+     "forge:agent-42-bot",
+     "-decision",
+     "vectors/v3-decision.dsse.json",
+     "-decision-pub",
+     "TWfs75IN1In3CNI8TnyIOUHgtwilOPGcRFQLJ670CJc=",
+     "-decision-signer",
+     "gate-1",
+     "-t",
+     "2026-10-15T09:11:00Z",
+     "-decision-aud",
+     "observer-1",
+     "-decision-nonce",
+     "dec-0003",
+     "-effect",
+     "vectors/v3-effect.json",
+     "vectors/v3-outcome-good.dsse.json"
+    ]
+   },
+   "receipts": {
+    "V1-good": {
+     "envelope": {
+      "bytes": 2701,
+      "sha256": "08ac206094cb97a94640d62d1338c82caff1aa6c6943a9fb5c726567efb74158"
+     },
+     "keyid": "SHA256:NjZMAelLq9XON3pxV5tR5hZjX99NkQyw4gGJSRc2gP8",
+     "member": "vectors/v1-approval-good.dsse.json",
+     "payload": {
+      "bytes": 1816,
+      "sha256": "5fee565673553b8dfbc71a3ea21df340bd9af1b7db78d7ea427bc74cc3fcb4d0"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "agent": {
+       "id": "agent-42"
+      },
+      "decidedAt": "2026-10-15T09:00:05Z",
+      "decision": {
+       "reasonCodes": [
+        "user_approval"
+       ],
+       "verdict": "ALLOW"
+      },
+      "decisionChangeConditions": [
+       {
+        "conditionType": "ruleChange",
+        "description": "a changed gate, mode or rule of the gate"
+       }
+      ],
+      "decisionId": "dec-0001",
+      "decisionMaker": {
+       "id": "gate-1"
+      },
+      "decisionType": "preActionAuthorization",
+      "evidenceRefs": [],
+      "inputSnapshot": [
+       {
+        "digest": {
+         "sha256": "dec54f771352454097310ae4bd6608c0070ebebb3955c6be013c1b3a8e310bd0"
+        },
+        "mediaType": "text/plain",
+        "name": "approved bytes"
+       },
+       {
+        "digest": {
+         "sha256": "88e5b6d69b3e4bc250a42aeffea0414d406e5f04ba4f991ee432a78231da1170"
+        },
+        "mediaType": "application/json",
+        "name": "approval record"
+       }
+      ],
+      "notChecked": [
+       {
+        "field": "content",
+        "impact": "an approved text can be wrong",
+        "reason": "the gate does not judge whether the text is true"
+       }
+      ],
+      "policyBoundary": {
+       "bundleRevision": "1",
+       "decisionPath": "outbound-gate/allow-write",
+       "policyDigest": {
+        "sha256": "43789b41915ae0febcd13263d293101af5ab041eb7c234e1cbe625d6312815f6"
+       },
+       "policyEngine": "proofbundle-pilot/github-write",
+       "policyId": "outbound-gate-rules"
+      },
+      "principal": {
+       "id": "user-123"
+      },
+      "privacy": {
+       "rawInputsIncluded": false
+      },
+      "proposedAction": {
+       "actionType": "git.push",
+       "method": "write",
+       "parametersDigest": {
+        "sha256": "dec54f771352454097310ae4bd6608c0070ebebb3955c6be013c1b3a8e310bd0"
+       },
+       "target": {
+        "name": "https://git.example/acme/widgets refs/heads/topic",
+        "uri": "https://git.example/acme/widgets"
+       }
+      },
+      "schemaVersion": "0.1.0",
+      "traceContext": {
+       "parentId": "int-002",
+       "traceId": "trace-abc"
+      },
+      "validity": {
+       "audience": [
+        "observer-1"
+       ],
+       "expiresAt": "2026-10-15T09:05:05Z",
+       "nonce": "dec-0001"
+      }
+     },
+     "predicateType": "https://signed-evidence.org/receipts/decision/v0.1",
+     "signature_base64": "9CL6WsgwL3fMH/7CoFx3Qpqgq/GAn3RU/6/oJ/qBt1FD2qD/JZXBBr+A+qmezhZFwxKej9kr+psShEmFHvhVCA==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "4acae5909a6ceb7af89acf33fc0d0089e98c4e566a3979809d86496d992c65e8"
+       },
+       "name": "decision:dec-0001"
+      }
+     ]
+    },
+    "V3-bad": {
+     "envelope": {
+      "bytes": 1189,
+      "sha256": "edf6f77159427e934604828b997ee7d1d3e6ecba75db45e830d33daa8cd39d4c"
+     },
+     "keyid": "SHA256:q/d0VZCREBObUFi8PWKWXEF4lVNeYPuGn0GuOqd1ij0",
+     "member": "vectors/v3-outcome-bad.dsse.json",
+     "payload": {
+      "bytes": 682,
+      "sha256": "d9d04d021c3145c2750dd6450f416263c7654d69b3d475dc88dd9f77d3c4e8e1"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "decisionRef": {
+       "sha256": "5fee565673553b8dfbc71a3ea21df340bd9af1b7db78d7ea427bc74cc3fcb4d0"
+      },
+      "effectDigest": {
+       "sha256": "d3d824cf55168298c0f651244853ec9d9620ea09087abe899243ceb8f9df3a6d"
+      },
+      "executor": {
+       "id": "forge:agent-42-bot"
+      },
+      "outcomeId": "out-0002",
+      "performedAt": "2026-10-15T09:10:02Z",
+      "requestedActionDigest": {
+       "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+      },
+      "schemaVersion": "0.1.0",
+      "status": "executed"
+     },
+     "predicateType": "https://signed-evidence.org/receipts/outcome/v0.1",
+     "signature_base64": "zMJ1b02QxCiAa9a0EB8DWgTw6B6KqptBZh0S1f10kHKKKjY8j3UhxTupaUCvxgABdi92y0jmMIydRAtbWnZgCQ==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "13b90d465754bb94b1900a1e16b4152c726c7c7b252ca77fae98d3bae239df82"
+       },
+       "name": "outcome:out-0002"
+      }
+     ]
+    },
+    "V3-decision": {
+     "envelope": {
+      "bytes": 2697,
+      "sha256": "ea0ff4c53c10972eca4c852ed06a0d2bcb046d278ab745fe75063eb2c576c5c4"
+     },
+     "keyid": "SHA256:NjZMAelLq9XON3pxV5tR5hZjX99NkQyw4gGJSRc2gP8",
+     "member": "vectors/v3-decision.dsse.json",
+     "payload": {
+      "bytes": 1814,
+      "sha256": "1c861eae90653eff1010991f8fb8b3fe441deb176d322f367553f07bc891f8cc"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "agent": {
+       "id": "agent-42"
+      },
+      "decidedAt": "2026-10-15T09:10:00Z",
+      "decision": {
+       "reasonCodes": [
+        "evidence_verified"
+       ],
+       "verdict": "ALLOW"
+      },
+      "decisionChangeConditions": [
+       {
+        "conditionType": "ruleChange",
+        "description": "a changed gate, mode or rule of the gate"
+       }
+      ],
+      "decisionId": "dec-0003",
+      "decisionMaker": {
+       "id": "gate-1"
+      },
+      "decisionType": "preActionAuthorization",
+      "evidenceRefs": [
+       {
+        "digest": {
+         "sha256": "8cd849a6dcce08aee334511d7b2f31c54e478885dda1795d3c8f972dd0d4811c"
+        },
+        "relation": "evaluationResult"
+       }
+      ],
+      "inputSnapshot": [
+       {
+        "digest": {
+         "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+        },
+        "mediaType": "application/json",
+        "name": "approved bytes"
+       }
+      ],
+      "notChecked": [
+       {
+        "field": "content",
+        "impact": "an approved text can be wrong",
+        "reason": "the gate does not judge whether the text is true"
+       }
+      ],
+      "policyBoundary": {
+       "bundleRevision": "1",
+       "decisionPath": "outbound-gate/allow-write",
+       "policyDigest": {
+        "sha256": "43789b41915ae0febcd13263d293101af5ab041eb7c234e1cbe625d6312815f6"
+       },
+       "policyEngine": "proofbundle-pilot/github-write",
+       "policyId": "outbound-gate-rules"
+      },
+      "principal": {
+       "id": "user-123"
+      },
+      "privacy": {
+       "rawInputsIncluded": false
+      },
+      "proposedAction": {
+       "actionType": "github.conversationComment",
+       "method": "write",
+       "parametersDigest": {
+        "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+       },
+       "target": {
+        "name": "https://git.example/acme/widgets/pull/7",
+        "uri": "https://git.example/acme/widgets/pull/7"
+       }
+      },
+      "schemaVersion": "0.1.0",
+      "traceContext": {
+       "parentId": "int-004",
+       "traceId": "trace-abc"
+      },
+      "validity": {
+       "audience": [
+        "observer-1"
+       ],
+       "expiresAt": "2026-10-15T09:15:00Z",
+       "nonce": "dec-0003"
+      }
+     },
+     "predicateType": "https://signed-evidence.org/receipts/decision/v0.1",
+     "signature_base64": "gIFCilY3vB8HBf7kB510bWWVoDNl6Vt+p74tU3B/wdg1UtGlqg6QcvDUyRmgvP89OAAATxgTebtdUxmbsqs1Dw==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "bf7102c2500e19471952adde58666c7bd034b64ec9615b9be9f69380838a37f8"
+       },
+       "name": "decision:dec-0003"
+      }
+     ]
+    },
+    "V3-good": {
+     "envelope": {
+      "bytes": 1189,
+      "sha256": "1378bf97cecbdc38aac010b2d3d8d7fe9bf161aaee46d6d5737fe2f3b551b853"
+     },
+     "keyid": "SHA256:q/d0VZCREBObUFi8PWKWXEF4lVNeYPuGn0GuOqd1ij0",
+     "member": "vectors/v3-outcome-good.dsse.json",
+     "payload": {
+      "bytes": 682,
+      "sha256": "249a158d49d20574aa158400835ea4831805d223dd7ebe4d9b153dd575d51362"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "decisionRef": {
+       "sha256": "1c861eae90653eff1010991f8fb8b3fe441deb176d322f367553f07bc891f8cc"
+      },
+      "effectDigest": {
+       "sha256": "d3d824cf55168298c0f651244853ec9d9620ea09087abe899243ceb8f9df3a6d"
+      },
+      "executor": {
+       "id": "forge:agent-42-bot"
+      },
+      "outcomeId": "out-0001",
+      "performedAt": "2026-10-15T09:10:02Z",
+      "requestedActionDigest": {
+       "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+      },
+      "schemaVersion": "0.1.0",
+      "status": "executed"
+     },
+     "predicateType": "https://signed-evidence.org/receipts/outcome/v0.1",
+     "signature_base64": "AGFjHvw0MrZ0+TH2wTcGz8e6QyqJXLxbmv5jGQmcI1oseaDOVBuPawy35LxGdTvApR3SquiQKOLo93Qglnu9CQ==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "c0876300c526976dd27a73559a2f1a526b5f7ce5c0b35c437306f4ac17374fff"
+       },
+       "name": "outcome:out-0001"
+      }
+     ]
+    }
+   }
+  },
+  "12": {
+   "manifest": {
+    "bytes": 134046,
+    "entries_verified": 1434,
+    "sha256": "c1f458eb27bbb0b735d2d9289112e4730c4f51e5dc7f7ce3fa35700b6967178c"
+   },
+   "other_files": {
+    "inputs.json": {
+     "bytes": 174343,
+     "sha256": "1ed845ba5e89a545bc135ee6a138ba8b317c99ac1518f17253032aac1394387a"
+    },
+    "vectors/trust-policy.json": {
+     "bytes": 161,
+     "sha256": "0540fcfad6a3048ffa552ad1d524d73d9e411c5c28687abe2edffda32a9a77e8"
+    },
+    "vectors/v3-action.json": {
+     "bytes": 81,
+     "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+    },
+    "vectors/v3-effect.json": {
+     "bytes": 93,
+     "sha256": "d3d824cf55168298c0f651244853ec9d9620ea09087abe899243ceb8f9df3a6d"
+    }
+   },
+   "package_verifier_argv": {
+    "V3-bad": [
+     "outcome",
+     "-policy",
+     "vectors/trust-policy.json",
+     "-pub",
+     "4hDsi5TCL+A+9SB7k2l4EkY7XePUheE+zE9mBazt2Fs=",
+     "-executor-id",
+     "forge:agent-42-bot",
+     "-decision",
+     "vectors/v3-decision.dsse.json",
+     "-decision-pub",
+     "TWfs75IN1In3CNI8TnyIOUHgtwilOPGcRFQLJ670CJc=",
+     "-decision-signer",
+     "gate-1",
+     "-t",
+     "2026-10-15T09:11:00Z",
+     "-decision-aud",
+     "observer-1",
+     "-decision-nonce",
+     "dec-0003",
+     "-effect",
+     "vectors/v3-effect.json",
+     "vectors/v3-outcome-bad.dsse.json"
+    ],
+    "V3-decision": [
+     "outcome",
+     "-policy",
+     "vectors/trust-policy.json",
+     "-pub",
+     "4hDsi5TCL+A+9SB7k2l4EkY7XePUheE+zE9mBazt2Fs=",
+     "-executor-id",
+     "forge:agent-42-bot",
+     "-decision",
+     "vectors/v3-decision.dsse.json",
+     "-decision-pub",
+     "TWfs75IN1In3CNI8TnyIOUHgtwilOPGcRFQLJ670CJc=",
+     "-decision-signer",
+     "gate-1",
+     "-t",
+     "2026-10-15T09:11:00Z",
+     "-decision-aud",
+     "observer-1",
+     "-decision-nonce",
+     "dec-0003",
+     "-effect",
+     "vectors/v3-effect.json",
+     "vectors/v3-outcome-good.dsse.json"
+    ],
+    "V3-good": [
+     "outcome",
+     "-policy",
+     "vectors/trust-policy.json",
+     "-pub",
+     "4hDsi5TCL+A+9SB7k2l4EkY7XePUheE+zE9mBazt2Fs=",
+     "-executor-id",
+     "forge:agent-42-bot",
+     "-decision",
+     "vectors/v3-decision.dsse.json",
+     "-decision-pub",
+     "TWfs75IN1In3CNI8TnyIOUHgtwilOPGcRFQLJ670CJc=",
+     "-decision-signer",
+     "gate-1",
+     "-t",
+     "2026-10-15T09:11:00Z",
+     "-decision-aud",
+     "observer-1",
+     "-decision-nonce",
+     "dec-0003",
+     "-effect",
+     "vectors/v3-effect.json",
+     "vectors/v3-outcome-good.dsse.json"
+    ]
+   },
+   "receipts": {
+    "V1-good": {
+     "envelope": {
+      "bytes": 2689,
+      "sha256": "75f62c99971c97ab764a874fd4f9bbd4de1d06aa8592d37a3716499ee395336d"
+     },
+     "keyid": "SHA256:NjZMAelLq9XON3pxV5tR5hZjX99NkQyw4gGJSRc2gP8",
+     "member": "vectors/v1-approval-good.dsse.json",
+     "payload": {
+      "bytes": 1809,
+      "sha256": "2e08be4d82c086f229975c73dc8970c53cf844ebbf06782783698949bdb2f972"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "agent": {
+       "id": "agent-42"
+      },
+      "decidedAt": "2026-10-15T09:00:05Z",
+      "decision": {
+       "reasonCodes": [
+        "user_approval"
+       ],
+       "verdict": "ALLOW"
+      },
+      "decisionChangeConditions": [
+       {
+        "conditionType": "ruleChange",
+        "description": "a changed gate, mode or rule of the gate"
+       }
+      ],
+      "decisionId": "dec-0001",
+      "decisionMaker": {
+       "id": "gate-1"
+      },
+      "decisionType": "preActionAuthorization",
+      "evidenceRefs": [],
+      "inputSnapshot": [
+       {
+        "digest": {
+         "sha256": "dec54f771352454097310ae4bd6608c0070ebebb3955c6be013c1b3a8e310bd0"
+        },
+        "mediaType": "text/plain",
+        "name": "approved bytes"
+       },
+       {
+        "digest": {
+         "sha256": "88e5b6d69b3e4bc250a42aeffea0414d406e5f04ba4f991ee432a78231da1170"
+        },
+        "mediaType": "application/json",
+        "name": "approval record"
+       }
+      ],
+      "notChecked": [
+       {
+        "field": "content",
+        "impact": "an approved text can be wrong",
+        "reason": "the gate does not judge whether the text is true"
+       }
+      ],
+      "policyBoundary": {
+       "bundleRevision": "1",
+       "decisionPath": "outbound-gate/allow-write",
+       "policyDigest": {
+        "sha256": "43789b41915ae0febcd13263d293101af5ab041eb7c234e1cbe625d6312815f6"
+       },
+       "policyEngine": "outbound-gate/git-write",
+       "policyId": "outbound-gate-rules"
+      },
+      "principal": {
+       "id": "user-123"
+      },
+      "privacy": {
+       "rawInputsIncluded": false
+      },
+      "proposedAction": {
+       "actionType": "git.push",
+       "method": "write",
+       "parametersDigest": {
+        "sha256": "dec54f771352454097310ae4bd6608c0070ebebb3955c6be013c1b3a8e310bd0"
+       },
+       "target": {
+        "name": "https://git.example/acme/widgets refs/heads/topic",
+        "uri": "https://git.example/acme/widgets"
+       }
+      },
+      "schemaVersion": "0.1.0",
+      "traceContext": {
+       "parentId": "int-002",
+       "traceId": "trace-abc"
+      },
+      "validity": {
+       "audience": [
+        "observer-1"
+       ],
+       "expiresAt": "2026-10-15T09:05:05Z",
+       "nonce": "dec-0001"
+      }
+     },
+     "predicateType": "https://signed-evidence.org/receipts/decision/v0.1",
+     "signature_base64": "fPR4xhwzC1BDjvR4DIGmaC6WGuVsfPn7+jIDUv+oQBe2Yw0IDFgvOo+c8rzI4rrGb6dg905gPGtZE8MHV05ACw==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "e2df7f20f2c6e2028333da963e000e765aae8a40c443d61bc80f4c6c5f079c07"
+       },
+       "name": "decision:dec-0001"
+      }
+     ]
+    },
+    "V3-bad": {
+     "envelope": {
+      "bytes": 1189,
+      "sha256": "001a3bc2f239b7adda93f884a9e36e4ee3324da81c62fa1e819a11c87adb36af"
+     },
+     "keyid": "SHA256:q/d0VZCREBObUFi8PWKWXEF4lVNeYPuGn0GuOqd1ij0",
+     "member": "vectors/v3-outcome-bad.dsse.json",
+     "payload": {
+      "bytes": 682,
+      "sha256": "94df27667f3e98cced1f8430d2b674f9e24e0ea15cc84fdfb1b4395457cae7e7"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "decisionRef": {
+       "sha256": "2e08be4d82c086f229975c73dc8970c53cf844ebbf06782783698949bdb2f972"
+      },
+      "effectDigest": {
+       "sha256": "d3d824cf55168298c0f651244853ec9d9620ea09087abe899243ceb8f9df3a6d"
+      },
+      "executor": {
+       "id": "forge:agent-42-bot"
+      },
+      "outcomeId": "out-0002",
+      "performedAt": "2026-10-15T09:10:02Z",
+      "requestedActionDigest": {
+       "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+      },
+      "schemaVersion": "0.1.0",
+      "status": "executed"
+     },
+     "predicateType": "https://signed-evidence.org/receipts/outcome/v0.1",
+     "signature_base64": "pyDxhvK/YRuEaeScyvYuEgNsP2Y2JsgZ2FFXCj4JuSH5ETAF+1nZOEpEIwdbpEq1EJ8mb2YcvNH+3u4l49gRCg==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "cf2f897f747ea62ff076c9ccc8f1aa815a2c6d3f17208a638dd46caba575eacf"
+       },
+       "name": "outcome:out-0002"
+      }
+     ]
+    },
+    "V3-decision": {
+     "envelope": {
+      "bytes": 2689,
+      "sha256": "4db9a5e6ec15fc407c0ec55ff1ff9c0e01ab33e52ce8c6f20a3c4a411d984332"
+     },
+     "keyid": "SHA256:NjZMAelLq9XON3pxV5tR5hZjX99NkQyw4gGJSRc2gP8",
+     "member": "vectors/v3-decision.dsse.json",
+     "payload": {
+      "bytes": 1807,
+      "sha256": "6dbf32aa17c9f4bae17fe423e063ea472aa14f556a320383267e6cd2c43057f4"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "agent": {
+       "id": "agent-42"
+      },
+      "decidedAt": "2026-10-15T09:10:00Z",
+      "decision": {
+       "reasonCodes": [
+        "evidence_verified"
+       ],
+       "verdict": "ALLOW"
+      },
+      "decisionChangeConditions": [
+       {
+        "conditionType": "ruleChange",
+        "description": "a changed gate, mode or rule of the gate"
+       }
+      ],
+      "decisionId": "dec-0003",
+      "decisionMaker": {
+       "id": "gate-1"
+      },
+      "decisionType": "preActionAuthorization",
+      "evidenceRefs": [
+       {
+        "digest": {
+         "sha256": "8cd849a6dcce08aee334511d7b2f31c54e478885dda1795d3c8f972dd0d4811c"
+        },
+        "relation": "evaluationResult"
+       }
+      ],
+      "inputSnapshot": [
+       {
+        "digest": {
+         "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+        },
+        "mediaType": "application/json",
+        "name": "approved bytes"
+       }
+      ],
+      "notChecked": [
+       {
+        "field": "content",
+        "impact": "an approved text can be wrong",
+        "reason": "the gate does not judge whether the text is true"
+       }
+      ],
+      "policyBoundary": {
+       "bundleRevision": "1",
+       "decisionPath": "outbound-gate/allow-write",
+       "policyDigest": {
+        "sha256": "43789b41915ae0febcd13263d293101af5ab041eb7c234e1cbe625d6312815f6"
+       },
+       "policyEngine": "outbound-gate/git-write",
+       "policyId": "outbound-gate-rules"
+      },
+      "principal": {
+       "id": "user-123"
+      },
+      "privacy": {
+       "rawInputsIncluded": false
+      },
+      "proposedAction": {
+       "actionType": "github.conversationComment",
+       "method": "write",
+       "parametersDigest": {
+        "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+       },
+       "target": {
+        "name": "https://git.example/acme/widgets/pull/7",
+        "uri": "https://git.example/acme/widgets/pull/7"
+       }
+      },
+      "schemaVersion": "0.1.0",
+      "traceContext": {
+       "parentId": "int-004",
+       "traceId": "trace-abc"
+      },
+      "validity": {
+       "audience": [
+        "observer-1"
+       ],
+       "expiresAt": "2026-10-15T09:15:00Z",
+       "nonce": "dec-0003"
+      }
+     },
+     "predicateType": "https://signed-evidence.org/receipts/decision/v0.1",
+     "signature_base64": "6V1NbUNpKSmnWl+/cLLhxw/B4vXx4i7C7oOUmRIze8tG6hIR7BFUawdw1lDgJnh7iO/wgetPR9C+fwtVpld1Dg==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "1c7fed40714acca88f6df656061c4b0a7a78a2aeda641839cd2ceb1daffddadc"
+       },
+       "name": "decision:dec-0003"
+      }
+     ]
+    },
+    "V3-good": {
+     "envelope": {
+      "bytes": 1189,
+      "sha256": "235e287380389d6ab9cd24ca03a779044f1a287e47068e11ae69c3be62bb2865"
+     },
+     "keyid": "SHA256:q/d0VZCREBObUFi8PWKWXEF4lVNeYPuGn0GuOqd1ij0",
+     "member": "vectors/v3-outcome-good.dsse.json",
+     "payload": {
+      "bytes": 682,
+      "sha256": "28b9ec04fe1f512314dc021b540da6da8af7839dea3d92945ceeb4580261ff1a"
+     },
+     "payloadType": "application/vnd.in-toto+json",
+     "predicate": {
+      "decisionRef": {
+       "sha256": "6dbf32aa17c9f4bae17fe423e063ea472aa14f556a320383267e6cd2c43057f4"
+      },
+      "effectDigest": {
+       "sha256": "d3d824cf55168298c0f651244853ec9d9620ea09087abe899243ceb8f9df3a6d"
+      },
+      "executor": {
+       "id": "forge:agent-42-bot"
+      },
+      "outcomeId": "out-0001",
+      "performedAt": "2026-10-15T09:10:02Z",
+      "requestedActionDigest": {
+       "sha256": "9165c850b7e03cd59578efa1769be74c5386cff5ce96df6b59e25d38ad6f88b4"
+      },
+      "schemaVersion": "0.1.0",
+      "status": "executed"
+     },
+     "predicateType": "https://signed-evidence.org/receipts/outcome/v0.1",
+     "signature_base64": "OxyprSOx6TLWslrkDWEF5XQg397zv7DLXLYUO6b8Z9MTfngqVBtBAW2pm0QzSp4k+1SPMraBg8+uh825M0RBAw==",
+     "statement_type": "https://in-toto.io/Statement/v1",
+     "subject": [
+      {
+       "digest": {
+        "sha256": "446b88c5c8490765f9dff2159db2996b9e7bf25acc4880f87613964122913cfd"
+       },
+       "name": "outcome:out-0001"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

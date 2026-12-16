@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-11-24T22:29:20.492754+00:00",
+  "archive_bytes": 368979,
+  "archive_sha256": "1e413b5b5885627a4c072752d3c753846f052e2038434d720bf09de8b48e225d",
+  "manifest_entries_checked": 1430,
+  "manifest_matches": true,
+  "regular_files_including_manifest": 1431,
+  "unlisted_files_other_than_manifest": 0,
+  "duplicate_paths": 0,
+  "links": 0,
+  "unsafe_paths": 0,
+  "figure3_files": [
+    {
+      "path": "vectors/v3-decision.dsse.json",
+      "bytes": 2697,
+      "sha256": "ea0ff4c53c10972eca4c852ed06a0d2bcb046d278ab745fe75063eb2c576c5c4",
+      "matches_figure3": true
+    },
+    {
+      "path": "vectors/v3-outcome-good.dsse.json",
+      "bytes": 1189,
+      "sha256": "1378bf97cecbdc38aac010b2d3d8d7fe9bf161aaee46d6d5737fe2f3b551b853",
+      "matches_figure3": true
+    },
+    {
+      "path": "vectors/v3-outcome-bad.dsse.json",
+      "bytes": 1189,
+      "sha256": "edf6f77159427e934604828b997ee7d1d3e6ecba75db45e830d33daa8cd39d4c",
+      "matches_figure3": true
+    }
+  ],
+  "package_code_executed": false,
+  "receipt_signature_verification_executed": false,
+  "core_appraisers_executed": false
+}
