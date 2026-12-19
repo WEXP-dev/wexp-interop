@@ -1,0 +1,5 @@
+# Attribution and scope
+
+WEXP Interop Lab, 2026. This is a maintainer-initiated study of public materials. The [collection license notice](../../../LICENSES/README.md) applies within its stated scope. This directory adds no license grant for third-party material. In particular, the collection license for tools under scripts/ should not be inferred for code in a review directory.
+
+The diagram sources and illustrations are specific to this study. They use [Witnessability Notation v0.10](https://witnessability.io/notation/0.10/), witnessability.io. The notation generator is not redistributed. The source documents, attestation implementation and WEXP appraiser modules are identified by [links](replay/SOURCES.md) and [pins](replay/proposal/SOURCE-PINS.json). They remain under their respective terms. The example events, normalized inputs, expected outputs, replay scripts and analysis in this study were produced for this review. No external authorship, approval, license for third-party text, or IETF endorsement is asserted.

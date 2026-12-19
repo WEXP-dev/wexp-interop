@@ -1,0 +1,82 @@
+[
+  {
+    "id": "B1",
+    "input": "D02",
+    "mode": "normal",
+    "gate": "withhold",
+    "before": {},
+    "after": {},
+    "exact_target": false
+  },
+  {
+    "id": "B2",
+    "input": "D03",
+    "mode": "normal",
+    "gate": "eligible",
+    "before": {},
+    "after": {
+      "R-O1-1.txt": "4ff11c1602f3458a886ef4ddb232067710657bbde5681994adca05334ff12afd"
+    },
+    "exact_target": true
+  },
+  {
+    "id": "B3",
+    "input": "D03",
+    "mode": "decision-only",
+    "gate": "eligible",
+    "before": {},
+    "after": {},
+    "exact_target": false
+  },
+  {
+    "id": "B4",
+    "input": "D04",
+    "mode": "normal",
+    "gate": "withhold",
+    "before": {},
+    "after": {},
+    "exact_target": false
+  },
+  {
+    "id": "B5",
+    "input": "D05",
+    "mode": "normal",
+    "gate": "withhold",
+    "before": {},
+    "after": {},
+    "exact_target": false
+  },
+  {
+    "id": "B6",
+    "input": "D03",
+    "mode": "other-attempt",
+    "gate": "eligible",
+    "before": {},
+    "after": {
+      "R-O1-2.txt": "4ff11c1602f3458a886ef4ddb232067710657bbde5681994adca05334ff12afd"
+    },
+    "exact_target": false
+  },
+  {
+    "id": "B7",
+    "input": "D03",
+    "mode": "other-recipient",
+    "gate": "eligible",
+    "before": {},
+    "after": {
+      "B-O1-1.txt": "4ff11c1602f3458a886ef4ddb232067710657bbde5681994adca05334ff12afd"
+    },
+    "exact_target": false
+  },
+  {
+    "id": "B8",
+    "input": "D01",
+    "mode": "normal",
+    "gate": "eligible",
+    "before": {},
+    "after": {
+      "R-O1-1.txt": "4ff11c1602f3458a886ef4ddb232067710657bbde5681994adca05334ff12afd"
+    },
+    "exact_target": true
+  }
+]

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1403 537" width="1403" height="537" class="wn" role="img" aria-labelledby="wn-a12-scope-declared-2baada-title wn-a12-scope-declared-2baada-desc" data-wn="0.7">
+<title id="wn-a12-scope-declared-2baada-title">A12  /  Scope declared</title><desc id="wn-a12-scope-declared-2baada-desc">Boundary diagram: A12  /  Scope declared. Action: Review the synthetic O1 file. Bands: Constructed case: Fixture inventory and set check (not-evaluated). Records: E1 appraisal at t10 (assertion at Fixture inventory and set check, no observation point); O1 invocation at t20 (assertion at Fixture inventory and set check, no observation point); O1 allow at t20 (assertion at Fixture inventory and set check, no observation point); O1 effect at t30 (assertion at Fixture inventory and set check, no observation point); Scope only, set open (assertion at Fixture inventory and set check, no observation point). Claims by kind, stronger first: audit: not ranked, no order of strength: “Q1  E1 appraised at t10”, “Q2  O1 invocation recorded at t20”, “Q3  Allow recorded for O1 at t20”, “Q4  O1 effect recorded at t30”, “Q5  O1 set complete at t20–30”. Findings: E1 appraisal at t10 → “Q1  E1 appraised at t10”: supported (P1; At t10 only; reported by run); O1 invocation at t20 → “Q2  O1 invocation recorded at t20”: supported (P1; ID and time match; reported by run); O1 allow at t20 → “Q3  Allow recorded for O1 at t20”: supported (P1; Decision only; reported by run); O1 effect at t30 → “Q4  O1 effect recorded at t30”: supported (P1, P2; ID and time match; reported by run); Scope only, set open → “Q5  O1 set complete at t20–30”: unsupported (P1, P3; Closure missing; reported by run). Coverage: Fixture inventory and set check: channels: invocation, authority, effect · ticks 20–30. Evaluator: Lab; materials considered: E1 appraisal at t10, O1 invocation at t20, O1 allow at t20, O1 effect at t30, Scope only, set open; claims in scope: “Q1  E1 appraised at t10”, “Q2  O1 invocation recorded at t20”, “Q3  Allow recorded for O1 at t20”, “Q4  O1 effect recorded at t30”, “Q5  O1 set complete at t20–30”. Not evaluated: Hardware, TLS, actual authority, observer independence and real-world completeness.. Reports: run, Pilot predicates, pilot/node-output.json / A12. No verdict is stated for: “Q1  E1 appraised at t10”, “Q2  O1 invocation recorded at t20”, “Q3  Allow recorded for O1 at t20”, “Q4  O1 effect recorded at t30”, “Q5  O1 set complete at t20–30” (no verdict is not an acceptance). Premises: P1 Inventory labels summarize the fixture. A hypothetical appraisal applies to E1 at t10 only.; P2 The model assumes observer independence where an effect is recorded. Q4 checks only ID and time.; P3 Q5 requires Q2–Q4, exact scope, assumed closure and identical required and observed ID sets. Q1 is separate.. Witnessability Notation v0.7.</desc>
+<style>
+.wn{font-family:'IBM Plex Sans',Arial,sans-serif;color:var(--wn-ink,#141412)}
+.wn-mono{font-family:'IBM Plex Mono',Menlo,monospace}
+.wn-claim{font-size:13px}
+.wn-rec{font-size:12px}
+.wn-eyebrow{font-size:11px;letter-spacing:.08em;text-transform:uppercase;fill:var(--wn-secondary,#5B5853)}
+.wn-label{font-size:11px;fill:var(--wn-secondary,#5B5853)}
+.wn-prem{font-size:11px;fill:var(--wn-secondary,#5B5853)}
+.wn-ink{fill:currentColor}
+.wn-sec{fill:var(--wn-secondary,#5B5853)}
+.wn-line{stroke:currentColor;stroke-width:1;fill:none}
+.wn-declared{stroke-dasharray:4 3}
+.wn-tie{stroke:var(--wn-secondary,#5B5853);stroke-width:1;fill:none}
+.wn-tie-unestablished{stroke-dasharray:6 3}
+.wn-sq{fill:var(--wn-paper,#F6F3EE);stroke:var(--wn-secondary,#5B5853);stroke-width:1}
+.wn-junction{fill:currentColor;stroke:none}
+.wn-arrow{stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.wn-noteval{stroke-dasharray:0.5 4}
+.wn-band{fill:var(--wn-tint,#EAE5DC)}
+.wn-point{fill:var(--wn-accent,#9A3B26)}
+.wn-ring{fill:var(--wn-paper,#F6F3EE);stroke:var(--wn-accent,#9A3B26);stroke-width:1.5}
+.wn-box{fill:var(--wn-paper,#F6F3EE);stroke:currentColor;stroke-width:1}
+.wn-assertion{stroke-dasharray:4 3}
+.wn-absent{stroke-dasharray:1 3}
+.wn-rule{stroke:var(--wn-line,#D4D0C9);stroke-width:1}
+.wn-bar{stroke:currentColor;stroke-width:2}
+</style>
+<defs><marker id="wn-a12-scope-declared-2baada-head" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible" markerUnits="strokeWidth"><path d="M0 0 L4 2 L0 4 Z" fill="currentColor" stroke="none"/></marker><marker id="wn-a12-scope-declared-2baada-head-open" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible" markerUnits="strokeWidth"><path d="M0 0 L4 2 L0 4 Z" style="fill:var(--wn-paper,#F6F3EE);stroke:currentColor;stroke-width:0.9;stroke-dasharray:none"/></marker></defs>
+<rect x="24" y="59.0" width="694" height="308.0" class="wn-band"/>
+<line x1="283" y1="109.0" x2="283" y2="315.0" class="wn-line wn-declared"/>
+<path d="M 279 319.0 V 325.0 H 542 V 319.0" class="wn-tie"/>
+<text x="279.0" y="344.0" class="wn-mono wn-eyebrow" text-anchor="start">channels: invocation, authority, effect · ticks 20–30</text>
+<rect x="299" y="121.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="309" y="139.0" class="wn-mono wn-rec wn-ink">E1 appraisal at t10<tspan class="wn-sec"> · asserted</tspan></text>
+<rect x="299" y="161.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="309" y="179.0" class="wn-mono wn-rec wn-ink">O1 invocation at t20<tspan class="wn-sec"> · asserted</tspan></text>
+<rect x="299" y="201.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="309" y="219.0" class="wn-mono wn-rec wn-ink">O1 allow at t20<tspan class="wn-sec"> · asserted</tspan></text>
+<rect x="299" y="241.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="309" y="259.0" class="wn-mono wn-rec wn-ink">O1 effect at t30<tspan class="wn-sec"> · asserted</tspan></text>
+<rect x="299" y="281.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="309" y="299.0" class="wn-mono wn-rec wn-ink">Scope only, set open<tspan class="wn-sec"> · asserted</tspan></text>
+<path d="M 542.0 135.0 L 1095.0 135.0" class="wn-arrow" marker-end="url(#wn-a12-scope-declared-2baada-head)"/>
+<text x="1092.0" y="127.0" class="wn-mono wn-label" text-anchor="end">supported · from run · P1 · At t10 only</text>
+<path d="M 542.0 166.0 L 732.0 166.0 L 732.0 165.0 L 1095.0 165.0" class="wn-arrow" marker-end="url(#wn-a12-scope-declared-2baada-head)"/>
+<text x="1092.0" y="157.0" class="wn-mono wn-label" text-anchor="end">supported · from run</text>
+<text x="1092.0" y="181.0" class="wn-mono wn-label" text-anchor="end">P1 · ID and time match</text>
+<path d="M 542.0 206.0 L 744.0 206.0 L 744.0 207.0 L 1095.0 207.0" class="wn-arrow" marker-end="url(#wn-a12-scope-declared-2baada-head)"/>
+<text x="1092.0" y="199.0" class="wn-mono wn-label" text-anchor="end">supported · from run</text>
+<text x="1092.0" y="223.0" class="wn-mono wn-label" text-anchor="end">P1 · Decision only</text>
+<path d="M 542.0 246.0 L 756.0 246.0 L 756.0 249.0 L 1095.0 249.0" class="wn-arrow" marker-end="url(#wn-a12-scope-declared-2baada-head)"/>
+<text x="1092.0" y="241.0" class="wn-mono wn-label" text-anchor="end">supported · from run</text>
+<text x="1092.0" y="265.0" class="wn-mono wn-label" text-anchor="end">P1, P2 · ID and time match</text>
+<path d="M 542.0 286.0 L 768.0 286.0 L 768.0 291.0 L 1095.0 291.0" class="wn-arrow" marker-end="url(#wn-a12-scope-declared-2baada-head)"/>
+<path d="M 1074.0 297.0 L 1086.0 285.0" class="wn-arrow"/>
+<text x="1092.0" y="283.0" class="wn-mono wn-label" text-anchor="end">unsupported · from run</text>
+<text x="1092.0" y="307.0" class="wn-mono wn-label" text-anchor="end">P1, P3 · Closure missing</text>
+<text x="36.0" y="80.0" class="wn-mono wn-eyebrow" text-anchor="start">Constructed case</text>
+<text x="36.0" y="100.0" class="wn-mono wn-eyebrow" text-anchor="start">action</text>
+<text x="36" y="122.0" class="wn-mono wn-claim wn-ink"><tspan x="36" dy="0">Review the synthetic O1</tspan><tspan x="36" dy="18">file</tspan></text>
+<text x="283.0" y="100.0" class="wn-mono wn-eyebrow" text-anchor="start">Fixture inventory and set check · grounding not evaluated</text>
+<text x="1099.0" y="101.0" class="wn-mono wn-eyebrow" text-anchor="start">kind · audit</text>
+<text x="1099.0" y="119.0" class="wn-mono wn-eyebrow" text-anchor="start">not ranked · no order of strength</text>
+<text x="1099" y="139.0" class="wn-mono wn-claim wn-ink" data-claim="q1"><tspan x="1099" dy="0">Q1 E1 appraised at t10</tspan></text>
+<text x="1099" y="169.0" class="wn-mono wn-claim wn-ink" data-claim="q2"><tspan x="1099" dy="0">Q2 O1 invocation recorded at t20</tspan></text>
+<text x="1099" y="211.0" class="wn-mono wn-claim wn-ink" data-claim="q3"><tspan x="1099" dy="0">Q3 Allow recorded for O1 at t20</tspan></text>
+<text x="1099" y="253.0" class="wn-mono wn-claim wn-ink" data-claim="q4"><tspan x="1099" dy="0">Q4 O1 effect recorded at t30</tspan></text>
+<text x="1099" y="295.0" class="wn-mono wn-claim wn-ink" data-claim="q5"><tspan x="1099" dy="0">Q5 O1 set complete at t20–30</tspan></text>
+<line x1="24" y1="387.0" x2="1379" y2="387.0" class="wn-rule"/>
+<text x="24.0" y="408.0" class="wn-mono wn-eyebrow" text-anchor="start">premises and scope</text>
+<text x="24.0" y="428.0" class="wn-mono wn-prem" text-anchor="start">Lab  evaluator · materials: E1 appraisal at t10, O1 invocation at t20, O1 allow at t20, O1 effect at t30, Scope only, set open · claims in scope: all drawn</text>
+<text x="24.0" y="444.0" class="wn-mono wn-prem" text-anchor="start">run  report · Pilot predicates · pilot/node-output.json / A12</text>
+<text x="24.0" y="460.0" class="wn-mono wn-prem" text-anchor="start">P1   Inventory labels summarize the fixture. A hypothetical appraisal applies to E1 at t10 only.</text>
+<text x="24.0" y="476.0" class="wn-mono wn-prem" text-anchor="start">P2   The model assumes observer independence where an effect is recorded. Q4 checks only ID and time.</text>
+<text x="24.0" y="492.0" class="wn-mono wn-prem" text-anchor="start">P3   Q5 requires Q2–Q4, exact scope, assumed closure and identical required and observed ID sets. Q1 is separate.</text>
+<text x="24.0" y="508.0" class="wn-mono wn-prem" text-anchor="start">—    not evaluated: Hardware, TLS, actual authority, observer independence and real-world completeness.</text>
+</svg>

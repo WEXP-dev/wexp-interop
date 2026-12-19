@@ -1,0 +1,94 @@
+{
+  "intra": {
+    "projection": [
+      "within",
+      "Evidence"
+    ],
+    "transfer_line": 310
+  },
+  "source_count": 7,
+  "passport": {
+    "projection": [
+      "after",
+      "Attestation Result",
+      "client",
+      "before authenticator"
+    ],
+    "lines": {
+      "handshake": 231,
+      "request": 237,
+      "to_verifier": 241,
+      "result": 243,
+      "authenticator": 245
+    },
+    "verifier_sender_column": 3
+  },
+  "background": {
+    "projection": [
+      "after",
+      "Evidence",
+      "server",
+      "after authenticator"
+    ],
+    "lines": {
+      "handshake": 268,
+      "request": 273,
+      "to_verifier": 286,
+      "result": 289,
+      "authenticator": 281
+    },
+    "verifier_sender_column": 48
+  },
+  "release_clauses": {
+    "review": 1288,
+    "delivery": 1289,
+    "entitlement": 1290,
+    "currency": 1292,
+    "enforcement": 1296
+  },
+  "mock_test_feature": true,
+  "main": {
+    "projection": [
+      "connection",
+      [
+        "DcapTdx",
+        "None"
+      ],
+      [
+        "DcapTdx",
+        "DcapTdx"
+      ]
+    ],
+    "tests": [
+      "demonstrate_with_quic_and_tdx",
+      "mutual_attestation_with_quic_and_tdx"
+    ],
+    "mock_validator_calls": [
+      2,
+      2
+    ],
+    "connect_line": 66
+  },
+  "measurements": {
+    "projection": [
+      "connection and measurements",
+      [
+        "DcapTdx",
+        "None"
+      ],
+      [
+        "DcapTdx",
+        "DcapTdx"
+      ]
+    ],
+    "tests": [
+      "demonstrate_with_quic_and_tdx",
+      "mutual_attestation_with_quic_and_tdx"
+    ],
+    "mock_validator_calls": [
+      2,
+      2
+    ],
+    "connect_line": 66
+  }
+}

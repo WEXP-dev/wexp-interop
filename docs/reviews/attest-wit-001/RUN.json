@@ -1,0 +1,84 @@
+{
+  "study": "ATTEST-WIT-001",
+  "preparation_commit": "c66d764741bc20128315f57fb3158bd8d865387b",
+  "preparation_tree": "255712a5232ec287fb2ae9815affe7aef9e17ff5",
+  "started_utc": "2026-12-19T22:37:22.167952Z",
+  "environment": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "dependencies": "Python standard library, Node.js built-ins and the two WEXP implementations listed in replay/proposal/SOURCE-PINS.json. The host denied socket creation and connection during these runs."
+  },
+  "runs": [
+    {
+      "command": "python3 -B verify_distribution.py --node",
+      "exit": 0,
+      "stdout_sha256": "58de0b494c6642996951b8462f398b7b72d46ee795e85a21bb780c59d4179eaa",
+      "stderr": "",
+      "stdout": [
+        "OK | all distribution hashes and archive entries match",
+        "OK | file digests, 12 x 3 supplied views, 8 file trials, 7 saved Core pairs, 71 pilot checks, 6 diagram projections",
+        "For new source extraction use study.py --sources DIR. For live appraisals use core.py --ref DIR --check DIR.",
+        "OK | Node stdout equals saved pilot output"
+      ]
+    },
+    {
+      "command": "node pilot-node/reproduce-pilot.mjs",
+      "exit": 0,
+      "stdout_sha256": "a706472f0c6b839564852046e15eeb3b7297db0c072720cc355dd8a898fad475",
+      "stderr": "",
+      "stdout_path": "replay/pilot/node-output.json"
+    },
+    {
+      "command": "python3 -B replay/study.py --sources CACHE/sources",
+      "exit": 0,
+      "stdout_sha256": "6e69f7fe8cff497e9b719961ae357c4751ba09b563f3159dbb84cb6b82b4434e",
+      "stderr": "",
+      "stdout": [
+        "Verified fresh source extraction | 12 rows x 3 transport descriptions"
+      ]
+    },
+    {
+      "command": "python3 -B replay/bench.py",
+      "exit": 0,
+      "stdout_sha256": "e06efa4dacc9303f3a6fd00a2fcd7e554c449aea807c4a54cd175c7905114092",
+      "stderr": "",
+      "stdout": [
+        "B1 withhold normal [] False",
+        "B2 eligible normal ['R-O1-1.txt'] True",
+        "B3 eligible decision-only [] False",
+        "B4 withhold normal [] False",
+        "B5 withhold normal [] False",
+        "B6 eligible other-attempt ['R-O1-2.txt'] False",
+        "B7 eligible other-recipient ['B-O1-1.txt'] False",
+        "B8 eligible normal ['R-O1-1.txt'] True"
+      ]
+    },
+    {
+      "command": "python3 -B replay/core.py --ref CACHE/wexp_ref --check CACHE/wexp_check --output new-results.json",
+      "exit": 0,
+      "stdout_sha256": "933ab774ad5894983967d69e405c6319b0467356c4ff3b5901acd49cb21b24aa",
+      "stderr": "",
+      "stdout": [
+        "C0-background downgrade ['E_BOUNDARY_NOT_SUPPORTED', 'E_MISSING_REQUIRED_EVIDENCE'] True True []",
+        "C1-passport downgrade ['E_BOUNDARY_NOT_SUPPORTED', 'E_MISSING_REQUIRED_EVIDENCE'] True True []",
+        "C2-decision downgrade ['E_BOUNDARY_NOT_SUPPORTED', 'E_MISSING_REQUIRED_EVIDENCE'] True True []",
+        "C3-release accept [] True True []",
+        "C4-strict downgrade ['E_BOUNDARY_NOT_SUPPORTED'] True True []",
+        "C5-other-recipient downgrade ['E_EVIDENCE_NOT_BOUND'] True True []",
+        "C6-passport-release accept [] True True []"
+      ]
+    }
+  ],
+  "scope": "Repetition by the same project. No external reproduction. No attestation code executed. The saved observations are reproduced under the stated model.",
+  "reference_comparison": {
+    "core_comparison_sha256": "e6df403fe969ce969e2d77bd8a9447b62c40a63b722786c7dc7fde490e30577f",
+    "core_match": "byte-for-byte",
+    "source_extraction": "equal",
+    "file_inventories": "equal",
+    "node_stdout": "byte-for-byte",
+    "unexpected_differences": []
+  },
+  "completed_utc": "2026-12-19T22:37:24.279467Z"
+}

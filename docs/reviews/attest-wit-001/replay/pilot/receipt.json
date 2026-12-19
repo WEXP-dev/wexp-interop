@@ -1,0 +1,32 @@
+{
+  "command": "node reproduce-pilot.mjs",
+  "inputs": {
+    "reproduce-pilot.mjs": {
+      "bytes": 1854,
+      "sha256": "99f223a9b951fa58334ca8da71b983ce6f9b0f26c2d17dd738274b17bfae6ba2",
+      "blob": "8cde2168cb3dc3c07431592d46f9832c7965409b"
+    },
+    "SYNTHETIC-MUTATION-BASELINE.json": {
+      "bytes": 9237,
+      "sha256": "8f2997f6b4fb8cb22ce0c6d6b19c501124f5d1bb39d0774e41f8ec07616c42d0",
+      "blob": "09bbd18e346f10a54ba6e21f9ac35211711f3b5e"
+    },
+    "SYNTHETIC-PILOT-BASELINE.json": {
+      "bytes": 10019,
+      "sha256": "ac8335f2d0b154270d5430d1f80630cd3ab5c393361c676574e99ebab04b50f4",
+      "blob": "03e273eda88ab28801b5ae322a2e7f5c855ffd0d"
+    }
+  },
+  "stdout": {
+    "bytes": 9839,
+    "sha256": "a706472f0c6b839564852046e15eeb3b7297db0c072720cc355dd8a898fad475",
+    "blob": "35a69eb0b049df361b4050ccfd8e1be33fa0155d"
+  },
+  "node": "v24.24.0",
+  "platform": "Linux x86_64",
+  "stderr": "",
+  "exit": 0,
+  "matched_prior_results": 71,
+  "positive_baseline": 34,
+  "network": "socket creation and connect denied by seccomp"
+}

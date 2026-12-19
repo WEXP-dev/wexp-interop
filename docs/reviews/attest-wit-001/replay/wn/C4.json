@@ -1,0 +1,142 @@
+{
+  "wn": "0.7",
+  "title": "C4  /  Attestation required",
+  "action": "Appraise release O1 at service S",
+  "evaluator": "Lab",
+  "kinds": [
+    "audit"
+  ],
+  "bands": [
+    {
+      "id": "lab",
+      "label": "Constructed case",
+      "boundaries": [
+        {
+          "id": "area",
+          "label": "Service S / release to R",
+          "grounding": "attributed",
+          "assertions": [
+            {
+              "id": "r1",
+              "label": "Decision at t20"
+            },
+            {
+              "id": "r2",
+              "label": "Egress report at t30"
+            },
+            {
+              "id": "r3",
+              "label": "Report and perimeter"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "q1",
+      "text": "Allow was recorded for O1.",
+      "kind": "audit",
+      "rank": null
+    },
+    {
+      "id": "q2",
+      "text": "Report names R and attempt 1.",
+      "kind": "audit",
+      "rank": null
+    },
+    {
+      "id": "q3",
+      "text": "S released X to R on attempt 1.",
+      "kind": "audit",
+      "rank": null
+    }
+  ],
+  "premises": [
+    {
+      "id": "P1",
+      "text": "The same constructed decision and report appear in C3 and C4. The report matches the target and describes release."
+    },
+    {
+      "id": "P2",
+      "text": "This context requires attested placement and control of the egress recorder. Only attribution is available."
+    }
+  ],
+  "arrows": [
+    {
+      "from": "r1",
+      "to": "q1",
+      "state": "supported",
+      "premises": [
+        "P1"
+      ],
+      "note": "Record content",
+      "reported_by": "run"
+    },
+    {
+      "from": "r2",
+      "to": "q2",
+      "state": "supported",
+      "premises": [
+        "P1"
+      ],
+      "note": "Binding passes",
+      "reported_by": "run"
+    },
+    {
+      "from": "r3",
+      "to": "q3",
+      "state": "unsupported",
+      "premises": [
+        "P1",
+        "P2"
+      ],
+      "note": "Placement unproven",
+      "reported_by": "core"
+    }
+  ],
+  "reports": [
+    {
+      "id": "run",
+      "kind": "Record inspection",
+      "ref": "proposal/records.json"
+    }
+  ],
+  "scope": {
+    "materials": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "claims": [
+      "q1",
+      "q2",
+      "q3"
+    ],
+    "not_evaluated": {
+      "items": [
+        "Actual deployment, recipient entitlement, inbox receipt and observer independence."
+      ]
+    }
+  },
+  "appraisals": [
+    {
+      "id": "core",
+      "semantics": "wexp-core-2",
+      "profile": "wexp/interop/attest-wit-001/review-1",
+      "target": "service:S/document:X/recipient:R/release:O1/attempt:1",
+      "context": "attest-wit-001/attested-required",
+      "ref": "proposal/evidence/comparison.json / C4-strict"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim": "q3",
+      "verdict": "downgrade",
+      "asserted": "(execution, {})",
+      "appraisal": "core",
+      "reason": "E_BOUNDARY_NOT_SUPPORTED"
+    }
+  ]
+}

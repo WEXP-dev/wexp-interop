@@ -1,0 +1,13 @@
+id,approval,at_review,at_release,entitlement,observed_recipient,observed_attempt,expected_gate,expected_record
+D01,review,yes,yes,current,,,eligible,unknown
+D02,review,no,yes,current,,,withhold,unknown
+D03,delivery,no,yes,current,,,eligible,unknown
+D04,delivery,yes,yes,revoked,,,withhold,unknown
+D05,delivery,yes,yes,stale,,,withhold,unknown
+D06,delivery,yes,unknown,current,,,withhold,unknown
+D07,delivery,yes,no,current,,,withhold,unknown
+D08,delivery,no,yes,current,R,1,eligible,reported
+D09,delivery,no,yes,current,B,1,eligible,unknown
+D10,delivery,no,yes,current,R,2,eligible,unknown
+D11,delivery,yes,yes,revoked,R,1,withhold,reported
+D12,review,yes,yes,unknown,,,withhold,unknown

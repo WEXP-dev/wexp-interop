@@ -1,0 +1,503 @@
+{
+  "passed": 71,
+  "total": 71,
+  "rows": [
+    {
+      "id": "A01",
+      "task": 1,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A01",
+      "task": 2,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A01",
+      "task": 3,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A01",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A01",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A02",
+      "task": 1,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A02",
+      "task": 2,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A02",
+      "task": 3,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A02",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A02",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A03",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A03",
+      "task": 2,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A03",
+      "task": 3,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A03",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A03",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A04",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A04",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A04",
+      "task": 3,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A04",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A04",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A05",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A05",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A05",
+      "task": 3,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A05",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A05",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A06",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A06",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A06",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A06",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A06",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A07",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A07",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A07",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A07",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A07",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A08",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A08",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A08",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A08",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A08",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A09",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A09",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A09",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A09",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A09",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A10",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A10",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A10",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A10",
+      "task": 4,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A10",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A11",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A11",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A11",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A11",
+      "task": 4,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A11",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A12",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A12",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A12",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A12",
+      "task": 4,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A12",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "A13",
+      "task": 1,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A13",
+      "task": 2,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A13",
+      "task": 3,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A13",
+      "task": 4,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "A13",
+      "task": 5,
+      "actual": "MODEL_SUPPORTED",
+      "expected": "MODEL_SUPPORTED",
+      "match": true
+    },
+    {
+      "id": "M01",
+      "task": 1,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "M02",
+      "task": 1,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "M03",
+      "task": 2,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "M04",
+      "task": 3,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "M05",
+      "task": 4,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    },
+    {
+      "id": "M06",
+      "task": 5,
+      "actual": "INSUFFICIENT",
+      "expected": "INSUFFICIENT",
+      "match": true
+    }
+  ]
+}

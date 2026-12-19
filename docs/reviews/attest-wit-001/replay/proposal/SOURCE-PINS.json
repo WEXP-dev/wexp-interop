@@ -1,0 +1,131 @@
+{
+  "core02_xml_sha256": "de983051a1c6ea51ea9b7f965fe9eabf2d97af92ab2f074781bd44e3f99c8782",
+  "external_files": [
+    {
+      "key": "taxonomy",
+      "repository": "muhammad-usama-sardar/seat-intra-vs-post",
+      "commit": "82487c5cca415aa674d485b5fcddb36a31e64f7c",
+      "path": "draft-usama-seat-intra-vs-post.md",
+      "sha256": "cc11a804d05abef7b97a64305645940caac5bc1a4077d7fafba28cbe52e72b8b",
+      "blob": "aa7ade843fe8bd79a4b92a9923cccf924a456366",
+      "bytes": 34953,
+      "local": "5/draft-usama-seat-intra-vs-post.md"
+    },
+    {
+      "key": "expat",
+      "repository": "tls-attestation/exported-attestation",
+      "commit": "a926c3d105a0652535d6adae726ccce6c2e384d5",
+      "path": "draft-fossati-seat-expat.md",
+      "sha256": "adb402e1c135102b36a2eb7f08be7a77ceb452e2695f5fa88c0233a036a4302b",
+      "blob": "771937fe502b02f27b96b5db39c76536646454cd",
+      "bytes": 36991,
+      "local": "8/draft-fossati-seat-expat.md"
+    },
+    {
+      "key": "agent",
+      "repository": "muhammad-usama-sardar/intra-handshake-fail",
+      "commit": "530ef5665608a093b71b8b1eab5b37d6975c8fec",
+      "path": "draft-intra-handshake-fail.md",
+      "sha256": "5c37961a690bd989ce7eea0871ca2b7d0e1fe0020e412ba8fbb23550ab95707f",
+      "blob": "517403dc69692581af5c38c920942c7543109836",
+      "bytes": 158188,
+      "local": "15/draft-intra-handshake-fail.md"
+    },
+    {
+      "key": "implementation",
+      "repository": "tls-attestation/attestation-exported-authenticators",
+      "commit": "e30acd7e7fcc52fbdadc444601a0b70c6525d739",
+      "path": "README.md",
+      "sha256": "d20758b82bbef6a3f835d0a6847b0e636be2d06763d640b356d52909045e5e01",
+      "blob": "c251abf0bcce4f93bd6d265da5d3caa9cbfeace4",
+      "bytes": 2018,
+      "local": "1/README.md"
+    },
+    {
+      "key": "main",
+      "repository": "tls-attestation/attestation-exported-authenticators",
+      "commit": "e30acd7e7fcc52fbdadc444601a0b70c6525d739",
+      "path": "src/quic/mod.rs",
+      "sha256": "74efa02e84a3eed399a795c6869a42cbd3abced1c1c9acc851268131879c35dc",
+      "blob": "26d15224ef3c5bd5bb831c3d93693b132b943315",
+      "bytes": 14367,
+      "local": "1/src/quic/mod.rs"
+    },
+    {
+      "key": "measurements",
+      "repository": "tls-attestation/attestation-exported-authenticators",
+      "commit": "7d1f57da47dab0949868550085cd269f876bce54",
+      "path": "src/quic/mod.rs",
+      "sha256": "9cbd05c0c501389d25f516550ee02fd36b433df0702dbbd14df54fc660de07c1",
+      "blob": "e1a13375645689cdb08d7d450d5b60d56fecf867",
+      "bytes": 14702,
+      "local": "2/src/quic/mod.rs"
+    },
+    {
+      "key": "cargo",
+      "repository": "tls-attestation/attestation-exported-authenticators",
+      "commit": "e30acd7e7fcc52fbdadc444601a0b70c6525d739",
+      "path": "Cargo.toml",
+      "sha256": "98955c3a9f500d40465198ec6ee503edfde6d54301c6e2882b7fffc39536f504",
+      "blob": "76be73e6cc152cd05666186a27f10aef309728bf",
+      "bytes": 1560,
+      "local": "1/Cargo.toml"
+    }
+  ],
+  "internet_drafts": [],
+  "interop_check_issue": null,
+  "local_files": [],
+  "track": "open",
+  "wexp_check": {
+    "commit": "63bde685c54fd6329f1217708d1c211b80c3712e",
+    "repository": "WEXP-dev/wexp-check",
+    "modules": [
+      {
+        "path": "wexp_check/__init__.py",
+        "sha256": "ae4a9671e6bc22d8c3d591e36db00d1d0a069307fa1e0cf7afe030e0ddfe5a4a",
+        "blob": "ffdccc86e9f17c65abaed13ab5dc3d4fa82876bf"
+      },
+      {
+        "path": "wexp_check/__main__.py",
+        "sha256": "6554ab7c151809297825d9af16e0463dac6c6cc176c4912bd4e011ba8f048120",
+        "blob": "962ddd0e4f86d3423438bef7b5f3e645c29f9462"
+      },
+      {
+        "path": "wexp_check/core.py",
+        "sha256": "030ac7c61e9b86875a1e1b14b23a1dd192dd1cab5c26215ecf892d9260c11b8b",
+        "blob": "9b92aac136618e5fa79f1ecfa6f54cdb6279bba2"
+      },
+      {
+        "path": "wexp_check/ingress.py",
+        "sha256": "c6f8443d37f5ce778a660ae1ffb05bf6f79eb05ab5edf8aca613d54e79eeadc8",
+        "blob": "a3c1fdb7c8a60ddba052e9799254462c56a174b1"
+      },
+      {
+        "path": "wexp_check/tokens.py",
+        "sha256": "6e0c45e0ffddac18b7b7e6e4d0d28f39f08b98230243318b80794256b0db35ba",
+        "blob": "ab61bde7b42120a5b17e934ed06c8623527b38b0"
+      }
+    ]
+  },
+  "wexp_ref": {
+    "commit": "56289024c9ee748111f1f1d4f42728ffe04d8d69",
+    "repository": "WEXP-dev/wexp-ref",
+    "modules": [
+      {
+        "path": "src/wexp_ref/__init__.py",
+        "sha256": "5a284333340fb593efd404c98d71d0e142ca78e035649d1107b2e0ccf7196607",
+        "blob": "04d15e3eb936c6fd1f3b395c349093e2f0792adf"
+      },
+      {
+        "path": "src/wexp_ref/core02/__init__.py",
+        "sha256": "c36eb1a6a322eeb4100e09a12fee5251d3822af54146c7033304c83bad4463c9",
+        "blob": "23ec40f9c814394bdb39a2d1fc943e1e096a1b99"
+      },
+      {
+        "path": "src/wexp_ref/core02/appraiser.py",
+        "sha256": "e0ea740ce09a65cc6a48495a39730483da1f00583e1e864e6269a2eab4187ddd",
+        "blob": "3d1e13d0252ff2728470c00b0766ace108707b5e"
+      }
+    ]
+  }
+}

@@ -11,6 +11,10 @@ preserves the 3 December 2026 packet and three signed synthetic inputs as a
 cross-specification composition review. Its saved 39/45 check reports are
 historical; carrier verification adds no suite run or WEXP mapping.
 
+[Attestation and the evidence of a document release](docs/reviews/attest-wit-001/README.md)
+compares a permission check with an observed file handoff. It includes the report,
+six Witnessability Notation diagrams, a replay archive and seven Core-02 cases.
+
 ## Experimental records
 
 | Experiment | Package | Recorded result | Scope |

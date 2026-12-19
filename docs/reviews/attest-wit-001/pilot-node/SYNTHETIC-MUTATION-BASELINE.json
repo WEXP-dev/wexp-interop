@@ -1,0 +1,378 @@
+{
+  "status": "frozen_internal_negative_checks",
+  "cases": [
+    {
+      "fixture": {
+        "channel": "established",
+        "operation": "O1",
+        "environment": "E1",
+        "id": "M01",
+        "observations": {
+          "appraisal": {
+            "kind": "hypothetical_hardware",
+            "environment": "E1",
+            "tick": 11
+          },
+          "invocation": {
+            "operation": "O1",
+            "tick": 20
+          },
+          "authority": {
+            "operation": "O1",
+            "tick": 20,
+            "decision": "allow"
+          },
+          "effect": {
+            "operation": "O1",
+            "tick": 30,
+            "observer": "W1",
+            "independence": "assumed"
+          },
+          "coverage": {
+            "operation": "O1",
+            "start": 20,
+            "end": 30,
+            "categories": [
+              "invocation",
+              "authority",
+              "effect"
+            ],
+            "completeness": "assumed_by_closed_model",
+            "basis": {
+              "universe": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ],
+              "observed": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ]
+            }
+          }
+        }
+      },
+      "assertion": {
+        "task": 1,
+        "expected": "INSUFFICIENT"
+      },
+      "mutation": {
+        "field": "appraisal",
+        "key": "tick",
+        "value": 11
+      }
+    },
+    {
+      "fixture": {
+        "channel": "established",
+        "operation": "O1",
+        "environment": "E1",
+        "id": "M02",
+        "observations": {
+          "appraisal": {
+            "kind": "hypothetical_hardware",
+            "environment": "E2",
+            "tick": 10
+          },
+          "invocation": {
+            "operation": "O1",
+            "tick": 20
+          },
+          "authority": {
+            "operation": "O1",
+            "tick": 20,
+            "decision": "allow"
+          },
+          "effect": {
+            "operation": "O1",
+            "tick": 30,
+            "observer": "W1",
+            "independence": "assumed"
+          },
+          "coverage": {
+            "operation": "O1",
+            "start": 20,
+            "end": 30,
+            "categories": [
+              "invocation",
+              "authority",
+              "effect"
+            ],
+            "completeness": "assumed_by_closed_model",
+            "basis": {
+              "universe": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ],
+              "observed": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ]
+            }
+          }
+        }
+      },
+      "assertion": {
+        "task": 1,
+        "expected": "INSUFFICIENT"
+      },
+      "mutation": {
+        "field": "appraisal",
+        "key": "environment",
+        "value": "E2"
+      }
+    },
+    {
+      "fixture": {
+        "channel": "established",
+        "operation": "O1",
+        "environment": "E1",
+        "id": "M03",
+        "observations": {
+          "appraisal": {
+            "kind": "hypothetical_hardware",
+            "environment": "E1",
+            "tick": 10
+          },
+          "invocation": {
+            "operation": "O2",
+            "tick": 20
+          },
+          "authority": {
+            "operation": "O1",
+            "tick": 20,
+            "decision": "allow"
+          },
+          "effect": {
+            "operation": "O1",
+            "tick": 30,
+            "observer": "W1",
+            "independence": "assumed"
+          },
+          "coverage": {
+            "operation": "O1",
+            "start": 20,
+            "end": 30,
+            "categories": [
+              "invocation",
+              "authority",
+              "effect"
+            ],
+            "completeness": "assumed_by_closed_model",
+            "basis": {
+              "universe": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ],
+              "observed": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ]
+            }
+          }
+        }
+      },
+      "assertion": {
+        "task": 2,
+        "expected": "INSUFFICIENT"
+      },
+      "mutation": {
+        "field": "invocation",
+        "key": "operation",
+        "value": "O2"
+      }
+    },
+    {
+      "fixture": {
+        "channel": "established",
+        "operation": "O1",
+        "environment": "E1",
+        "id": "M04",
+        "observations": {
+          "appraisal": {
+            "kind": "hypothetical_hardware",
+            "environment": "E1",
+            "tick": 10
+          },
+          "invocation": {
+            "operation": "O1",
+            "tick": 20
+          },
+          "authority": {
+            "operation": "O1",
+            "tick": 21,
+            "decision": "allow"
+          },
+          "effect": {
+            "operation": "O1",
+            "tick": 30,
+            "observer": "W1",
+            "independence": "assumed"
+          },
+          "coverage": {
+            "operation": "O1",
+            "start": 20,
+            "end": 30,
+            "categories": [
+              "invocation",
+              "authority",
+              "effect"
+            ],
+            "completeness": "assumed_by_closed_model",
+            "basis": {
+              "universe": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ],
+              "observed": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ]
+            }
+          }
+        }
+      },
+      "assertion": {
+        "task": 3,
+        "expected": "INSUFFICIENT"
+      },
+      "mutation": {
+        "field": "authority",
+        "key": "tick",
+        "value": 21
+      }
+    },
+    {
+      "fixture": {
+        "channel": "established",
+        "operation": "O1",
+        "environment": "E1",
+        "id": "M05",
+        "observations": {
+          "appraisal": {
+            "kind": "hypothetical_hardware",
+            "environment": "E1",
+            "tick": 10
+          },
+          "invocation": {
+            "operation": "O1",
+            "tick": 20
+          },
+          "authority": {
+            "operation": "O1",
+            "tick": 20,
+            "decision": "allow"
+          },
+          "effect": {
+            "operation": "O2",
+            "tick": 30,
+            "observer": "W1",
+            "independence": "assumed"
+          },
+          "coverage": {
+            "operation": "O1",
+            "start": 20,
+            "end": 30,
+            "categories": [
+              "invocation",
+              "authority",
+              "effect"
+            ],
+            "completeness": "assumed_by_closed_model",
+            "basis": {
+              "universe": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ],
+              "observed": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ]
+            }
+          }
+        }
+      },
+      "assertion": {
+        "task": 4,
+        "expected": "INSUFFICIENT"
+      },
+      "mutation": {
+        "field": "effect",
+        "key": "operation",
+        "value": "O2"
+      }
+    },
+    {
+      "fixture": {
+        "channel": "established",
+        "operation": "O1",
+        "environment": "E1",
+        "id": "M06",
+        "observations": {
+          "appraisal": {
+            "kind": "hypothetical_hardware",
+            "environment": "E1",
+            "tick": 10
+          },
+          "invocation": {
+            "operation": "O1",
+            "tick": 20
+          },
+          "authority": {
+            "operation": "O1",
+            "tick": 20,
+            "decision": "allow"
+          },
+          "effect": {
+            "operation": "O1",
+            "tick": 30,
+            "observer": "W1",
+            "independence": "assumed"
+          },
+          "coverage": {
+            "operation": "O1",
+            "start": 20,
+            "end": 30,
+            "categories": [
+              "invocation",
+              "authority",
+              "effect"
+            ],
+            "completeness": "not_established",
+            "basis": {
+              "universe": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ],
+              "observed": [
+                "invocation:O1:20",
+                "authority:O1:20",
+                "effect:O1:30"
+              ]
+            }
+          }
+        }
+      },
+      "assertion": {
+        "task": 5,
+        "expected": "INSUFFICIENT"
+      },
+      "mutation": {
+        "field": "coverage",
+        "key": "completeness",
+        "value": "not_established"
+      }
+    }
+  ],
+  "limits": "Synthetic scope mismatch tests only; no native protocol execution"
+}
