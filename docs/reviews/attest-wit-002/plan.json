@@ -1,0 +1,130 @@
+{
+  "study": "ATTEST-WIT-002",
+  "event": "One successful move of a staged file into the local slot R/document",
+  "common": "All four slots are eligible. Both route workers are available. Both are assumed to meet the same environment policy. No attestation is executed.",
+  "schedules": [
+    [],
+    [
+      "A1"
+    ],
+    [
+      "A2"
+    ],
+    [
+      "A1",
+      "A2"
+    ],
+    [
+      "B1"
+    ],
+    [
+      "A1",
+      "B1"
+    ],
+    [
+      "A2",
+      "B1"
+    ],
+    [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    [
+      "B2"
+    ],
+    [
+      "A1",
+      "B2"
+    ],
+    [
+      "A2",
+      "B2"
+    ],
+    [
+      "A1",
+      "A2",
+      "B2"
+    ],
+    [
+      "B1",
+      "B2"
+    ],
+    [
+      "A1",
+      "B1",
+      "B2"
+    ],
+    [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ]
+  ],
+  "expected": {
+    "published_moves_per_run": 32,
+    "classes_by_size": {
+      "eligibility_and_environment": {
+        "16": 1
+      },
+      "final_bytes": {
+        "1": 1,
+        "15": 1
+      },
+      "destination_count": {
+        "1": 2,
+        "4": 2,
+        "6": 1
+      },
+      "route_counts": {
+        "1": 4,
+        "2": 4,
+        "4": 1
+      },
+      "local_attempt_counts": {
+        "1": 4,
+        "2": 4,
+        "4": 1
+      },
+      "route_A_events_plus_total": {
+        "1": 8,
+        "2": 4
+      },
+      "separate_counts": {
+        "1": 14,
+        "2": 1
+      },
+      "linked_pairs": {
+        "1": 16
+      }
+    },
+    "ambiguous_pair": [
+      [
+        "A1",
+        "B2"
+      ],
+      [
+        "A2",
+        "B1"
+      ]
+    ],
+    "required_controls": [
+      "source missing",
+      "destination missing",
+      "duplicate event",
+      "wrong slot",
+      "unknown source",
+      "mismatched link",
+      "wrong digest",
+      "source mislabeled",
+      "wrong ordering",
+      "lost trial"
+    ]
+  }
+}
