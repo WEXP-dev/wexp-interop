@@ -1,0 +1,100 @@
+{
+ "expected": {
+  "asserted_claim": {
+   "base": "execution",
+   "qualifiers": []
+  },
+  "asserted_claim_supported": false,
+  "boundary_ceiling": null,
+  "boundary_grounding": "asserted-only",
+  "counter_evidence": [
+   {
+    "affected_claims": [],
+    "basis_refs": [],
+    "limitations": [],
+    "reasons": [],
+    "status": "not-supplied"
+   }
+  ],
+  "evaluation_context": {
+   "evaluated_at": "2026-12-19T00:00:00Z",
+   "id": "attest-wit-001/attribution-suffices",
+   "profile_identifiers": [
+    "wexp/interop/attest-wit-001/review-1"
+   ],
+   "trust_configuration": "attest-wit-001/attribution-suffices"
+  },
+  "evaluation_gap_entries": [],
+  "evaluation_gaps": [],
+  "evaluation_scope": [
+   {
+    "capability": "carrier-mapping",
+    "status": "evaluated"
+   },
+   {
+    "capability": "authenticity",
+    "status": "evaluated"
+   },
+   {
+    "capability": "target-binding",
+    "status": "evaluated"
+   },
+   {
+    "capability": "boundary-grounding",
+    "status": "evaluated"
+   },
+   {
+    "capability": "observation-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "intent-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "invocation-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "execution-support",
+    "status": "evaluated"
+   },
+   {
+    "capability": "provenance-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "independent-verification",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "composition",
+    "status": "evaluated"
+   },
+   {
+    "capability": "counter-evidence",
+    "status": "evaluated"
+   }
+  ],
+  "fatal_reasons": [],
+  "inherited_limitations": [
+   [
+    "wexp/interop/attest-wit-001/review-1",
+    "synthetic-scope-only"
+   ]
+  ],
+  "maximal_supported_claims": [],
+  "recorder_relations": [],
+  "semantics_version": "wexp-core-2",
+  "substantive_reasons": [
+   "E_BOUNDARY_NOT_SUPPORTED",
+   "E_MISSING_REQUIRED_EVIDENCE"
+  ],
+  "support_entries": [],
+  "support_relations": [],
+  "supported_claims": [],
+  "target": "service:S/document:X/recipient:R/release:O1/attempt:1",
+  "verdict": "downgrade"
+ },
+ "id": "C2-decision"
+}

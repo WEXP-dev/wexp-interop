@@ -1,0 +1,9 @@
+# Study design · revision 1
+
+Exploratory reading preceded these expectations. No blinded assessment or preregistration is claimed.
+
+1. Read the pinned taxonomy and EXPAT texts as data. Locate the channel phase, message order and the party sending Evidence to the Verifier. Compare the figures with §3.4. Keep claim signing separate from transmission. A fixed source is a description only.
+2. Read both QUIC example modules as text. Compare the client return type and the attestation types in both examples. Check test declarations, mock validators and the pinned main development dependency. No build or protocol run.
+3. Instantiate the document example in draft-intra-handshake-fail-71 §14.4. At the last stoppable point consider just R, document X and attempt 1. For review-time scope require membership at review. For delivery-time scope require membership at release. Both require affirmative current entitlement. All other conditions are assumed satisfied. A stale record leaves present entitlement open. Withhold means the two prerequisites are not both established. Eligible expresses the two checks only. A report counts only for R and attempt 1. No matching report means unknown. A report can conflict with the rule. The group and document are fixed. No split delivery, all-path enforcement or delivery to an inbox is inferred.
+4. Pair each row with the three documented transport views, holding the application inputs constant. This checks a property of our mapping. It cannot compare security, overhead or the real outcomes of the protocols. Count each underlying row once. Check dependencies with population, time, recipient and attempt controls.
+5. Separately compare seven complete Core-02 logical results, including reason codes, against both engines. Use the frozen proposal as written. The earlier 13-case audit pilot is retained separately.

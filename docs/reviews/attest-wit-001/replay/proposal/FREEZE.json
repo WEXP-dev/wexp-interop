@@ -1,0 +1,26 @@
+{
+ "algorithm": "sha256",
+ "files": {
+  "FIELDS.md": "da1acad5209ac372d81982c63f95a6c62f5e02a5650aa1e79f8328b9fde885ce",
+  "MAPPING.md": "b5b18c08dbf0a14013cceac3fa3db5068b3818ec01a1a834d02a6e909b0bda4d",
+  "README.md": "8e82079214d7dde2efd40c5174b65e9dff018c64d503129c4161a7af9deb08d0",
+  "SOURCE-PINS.json": "39d2620d8e22a57408260158f19cce80f59602e5ac6c5b71ffa3c2187a35891f",
+  "expectations/C0-background.json": "bd0ab218f29ae38103f188a63be33b1db750e32f517d4efb176c0a85a4e6b907",
+  "expectations/C1-passport.json": "f163538f5e4f5cd73b2fe4d824b1041a44ec63f291e2e6cf4d2afc59577391eb",
+  "expectations/C2-decision.json": "53681af78ee7f5f04d54b7e62f894efe4979b69c46cc89e28222dd9291acef61",
+  "expectations/C3-release.json": "64de1eddb0eb7472b6077e831e76452dbb603f7a8c48bdb2b09eab2be8b1609b",
+  "expectations/C4-strict.json": "e53ba6f056a2901ae7cca395f245f1f25d4fcaf5fb1c68d3330aeae5afb5d2f6",
+  "expectations/C5-other-recipient.json": "698e23c242f098b483e564218c2237ba77477387ee0469818f04506e0ee672c2",
+  "expectations/C6-passport-release.json": "29f662d20799c48a39b85498f6fff6fe53fb69cc776ee857410a8c2092392d8e",
+  "inputs/C0-background.json": "3c0fa275b81f4c1ecd075bc815c14e090d0f56e965309a7635316476fa13e23e",
+  "inputs/C1-passport.json": "dd6ec491c6879ddc1afdaf6ab3922432fd91e74ba8fee777b270872c2b71a74f",
+  "inputs/C2-decision.json": "dcff831c35e619545871549beffe44d2be400c23356940a77a66e6e2d224eb86",
+  "inputs/C3-release.json": "bef80b5a0e214033f2ebc51b54302afe1784ce5f2036d72684f6a0eb78da357a",
+  "inputs/C4-strict.json": "6819450d1966eb3d6053f9d33b6a161ba0bd3656f22d1e43bcef8e19a2d31707",
+  "inputs/C5-other-recipient.json": "a1d09e12f2a808a617f59d6e71fd7d2aeed24c59b8c059156659ccd61b96ea7b",
+  "inputs/C6-passport-release.json": "8529cb92523cc9bdd6123786f0e1a579794210f2ddb3ec2f186221bbce70a107",
+  "profiles.json": "42bcee51c7361a9d89d609929a3ddeca8eec46f459fbf87638df5d20c4935412",
+  "records.json": "19d81c34659ad51d6e5f5ccefd8772caab9097af00a0acc70baf94c382b411b7"
+ },
+ "note": "committed before the first appraiser run on any input of this proposal"
+}

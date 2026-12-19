@@ -1,0 +1,32 @@
+{
+ "background": {
+  "kind": "protocol description",
+  "rp_receives": "Evidence",
+  "source": "EXPAT -05 Fig. 2"
+ },
+ "decision": {
+  "decision": "allow",
+  "kind": "synthetic decision",
+  "target": "service:S/document:X/recipient:R/release:O1/attempt:1",
+  "time": 20
+ },
+ "other": {
+  "kind": "synthetic report",
+  "observed": "release at controlled service egress",
+  "recorder": "service-S",
+  "target": "service:S/document:X/recipient:B/release:O1/attempt:1",
+  "time": 30
+ },
+ "passport": {
+  "kind": "protocol description",
+  "rp_receives": "Attestation Result",
+  "source": "EXPAT -05 Fig. 1"
+ },
+ "release": {
+  "kind": "synthetic report",
+  "observed": "release at controlled service egress",
+  "recorder": "service-S",
+  "target": "service:S/document:X/recipient:R/release:O1/attempt:1",
+  "time": 30
+ }
+}

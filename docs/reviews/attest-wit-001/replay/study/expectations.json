@@ -1,0 +1,7 @@
+{
+  "intra": ["within", "Evidence"],
+  "passport": ["after", "Attestation Result", "client", "before authenticator"],
+  "background": ["after", "Evidence", "server", "after authenticator"],
+  "main": ["connection", ["DcapTdx", "None"], ["DcapTdx", "DcapTdx"]],
+  "measurements": ["connection and measurements", ["DcapTdx", "None"], ["DcapTdx", "DcapTdx"]]
+}

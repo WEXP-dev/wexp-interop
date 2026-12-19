@@ -1,0 +1,109 @@
+{
+ "id": "C1-passport",
+ "input": {
+  "asserted_claim": {
+   "base": "execution",
+   "qualifiers": []
+  },
+  "base_findings": [],
+  "boundary_finding": {
+   "basis_refs": [
+    [
+     "wexp/interop/attest-wit-001/review-1",
+     "passport"
+    ]
+   ],
+   "evaluation_context_ref": "attest-wit-001/attribution-suffices",
+   "grounding": "asserted-only",
+   "limitations": [
+    [
+     "wexp/interop/attest-wit-001/review-1",
+     "synthetic-scope-only"
+    ]
+   ],
+   "reasons": [],
+   "status": "unsupported",
+   "target": "service:S/document:X/recipient:R/release:O1/attempt:1",
+   "target_binding": "supported"
+  },
+  "counter_evidence": [
+   {
+    "affected_claims": [],
+    "basis_refs": [],
+    "limitations": [],
+    "reasons": [],
+    "status": "not-supplied"
+   }
+  ],
+  "evaluation_context": {
+   "evaluated_at": "2026-12-19T00:00:00Z",
+   "id": "attest-wit-001/attribution-suffices",
+   "profile_identifiers": [
+    "wexp/interop/attest-wit-001/review-1"
+   ],
+   "trust_configuration": "attest-wit-001/attribution-suffices"
+  },
+  "evaluation_scope": [
+   {
+    "capability": "carrier-mapping",
+    "status": "evaluated"
+   },
+   {
+    "capability": "authenticity",
+    "status": "evaluated"
+   },
+   {
+    "capability": "target-binding",
+    "status": "evaluated"
+   },
+   {
+    "capability": "boundary-grounding",
+    "status": "evaluated"
+   },
+   {
+    "capability": "observation-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "intent-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "invocation-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "execution-support",
+    "status": "evaluated"
+   },
+   {
+    "capability": "provenance-support",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "independent-verification",
+    "status": "not-evaluated"
+   },
+   {
+    "capability": "composition",
+    "status": "evaluated"
+   },
+   {
+    "capability": "counter-evidence",
+    "status": "evaluated"
+   }
+  ],
+  "fatal_conditions": [],
+  "inherited_limitations": [
+   [
+    "wexp/interop/attest-wit-001/review-1",
+    "synthetic-scope-only"
+   ]
+  ],
+  "profile_evaluation_gaps": [],
+  "qualifier_findings": [],
+  "recorder_relations": [],
+  "semantics_version": "wexp-core-2",
+  "target": "service:S/document:X/recipient:R/release:O1/attempt:1"
+ }
+}

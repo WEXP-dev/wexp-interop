@@ -1,0 +1,463 @@
+{
+  "expectations": [
+    {
+      "expected": [
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A01"
+    },
+    {
+      "expected": [
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A02"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A03"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A04"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A05"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A06"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A07"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A08"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "id": "A09"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT"
+      ],
+      "id": "A10"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT"
+      ],
+      "id": "A11"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "INSUFFICIENT"
+      ],
+      "id": "A12"
+    },
+    {
+      "expected": [
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED",
+        "MODEL_SUPPORTED"
+      ],
+      "id": "A13"
+    }
+  ],
+  "fixtures": [
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A01",
+      "observations": {},
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A02",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "mock",
+          "tick": 10
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A03",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A04",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A05",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        },
+        "later_environment": "unknown"
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A06",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A07",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "delegation": {
+          "operation": "O1",
+          "tick": 19
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A08",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "governance": {
+          "application": "unknown",
+          "operation": "O1",
+          "tick": 21
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A09",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "governance": {
+          "application": {
+            "observed": true,
+            "tick": 22
+          },
+          "operation": "O1",
+          "tick": 21
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A10",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "effect": {
+          "independence": "assumed",
+          "observer": "W1",
+          "operation": "O1",
+          "tick": 30
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A11",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "coverage": "unknown",
+        "effect": {
+          "independence": "assumed",
+          "observer": "W1",
+          "operation": "O1",
+          "tick": 30
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A12",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "coverage": {
+          "categories": [
+            "invocation",
+            "authority",
+            "effect"
+          ],
+          "completeness": "not_established",
+          "end": 30,
+          "operation": "O1",
+          "start": 20
+        },
+        "effect": {
+          "independence": "assumed",
+          "observer": "W1",
+          "operation": "O1",
+          "tick": 30
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    },
+    {
+      "channel": "established",
+      "environment": "E1",
+      "id": "A13",
+      "observations": {
+        "appraisal": {
+          "environment": "E1",
+          "kind": "hypothetical_hardware",
+          "tick": 10
+        },
+        "authority": {
+          "decision": "allow",
+          "operation": "O1",
+          "tick": 20
+        },
+        "coverage": {
+          "basis": {
+            "observed": [
+              "invocation:O1:20",
+              "authority:O1:20",
+              "effect:O1:30"
+            ],
+            "universe": [
+              "invocation:O1:20",
+              "authority:O1:20",
+              "effect:O1:30"
+            ]
+          },
+          "categories": [
+            "invocation",
+            "authority",
+            "effect"
+          ],
+          "completeness": "assumed_by_closed_model",
+          "end": 30,
+          "operation": "O1",
+          "start": 20
+        },
+        "effect": {
+          "independence": "assumed",
+          "observer": "W1",
+          "operation": "O1",
+          "tick": 30
+        },
+        "invocation": {
+          "operation": "O1",
+          "tick": 20
+        }
+      },
+      "operation": "O1"
+    }
+  ],
+  "tasks": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5"
+  ]
+}
