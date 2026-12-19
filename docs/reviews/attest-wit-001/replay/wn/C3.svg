@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1271 471" width="1271" height="471" class="wn" role="img" aria-labelledby="wn-c3-attribution-accepted-120b09-title wn-c3-attribution-accepted-120b09-desc" data-wn="0.7">
+<title id="wn-c3-attribution-accepted-120b09-title">C3  /  Attribution accepted</title><desc id="wn-c3-attribution-accepted-120b09-desc">Boundary diagram: C3  /  Attribution accepted. Action: Appraise release O1 at service S. Bands: Constructed case: Service S / release to R (attributed). Records: Decision at t20 (assertion at Service S / release to R, no observation point); Egress report at t30 (assertion at Service S / release to R, no observation point); Report and perimeter (assertion at Service S / release to R, no observation point). Claims by kind, stronger first: audit: not ranked, no order of strength: “Allow was recorded for O1.”, “Report names R and attempt 1.”, “S released X to R on attempt 1.”. Findings: Decision at t20 → “Allow was recorded for O1.”: supported (P1; Record content; reported by run); Egress report at t30 → “Report names R and attempt 1.”: supported (P1; Binding passes; reported by run); Report and perimeter → “S released X to R on attempt 1.”: supported (P1, P2; Attribution suffices; reported by core). Evaluator: Lab; materials considered: Decision at t20, Egress report at t30, Report and perimeter; claims in scope: “Allow was recorded for O1.”, “Report names R and attempt 1.”, “S released X to R on attempt 1.”. Not evaluated: Actual deployment, recipient entitlement, inbox receipt and observer independence.. Appraisals: core, a WEXP appraisal (wexp-core-2), profile wexp/interop/attest-wit-001/review-1, target service:S/document:X/recipient:R/release:O1/attempt:1, context attest-wit-001/attribution-suffices, full appraisal: proposal/evidence/comparison.json / C3-release. Reports: run, Record inspection, proposal/records.json. Verdicts, stated, not drawn: “S released X to R on attempt 1.”: accept, by appraisal core, asserted claim (execution, {}). The arrows drawn are not the whole basis of a verdict; the full appraisal is named with it. No verdict is stated for: “Allow was recorded for O1.”, “Report names R and attempt 1.” (no verdict is not an acceptance). Premises: P1 The same constructed decision and report appear in C3 and C4. The report matches the target and describes release.; P2 This context accepts attribution to service S for its egress report.. Witnessability Notation v0.7.</desc>
+<style>
+.wn{font-family:'IBM Plex Sans',Arial,sans-serif;color:var(--wn-ink,#141412)}
+.wn-mono{font-family:'IBM Plex Mono',Menlo,monospace}
+.wn-claim{font-size:13px}
+.wn-rec{font-size:12px}
+.wn-eyebrow{font-size:11px;letter-spacing:.08em;text-transform:uppercase;fill:var(--wn-secondary,#5B5853)}
+.wn-label{font-size:11px;fill:var(--wn-secondary,#5B5853)}
+.wn-prem{font-size:11px;fill:var(--wn-secondary,#5B5853)}
+.wn-ink{fill:currentColor}
+.wn-sec{fill:var(--wn-secondary,#5B5853)}
+.wn-line{stroke:currentColor;stroke-width:1;fill:none}
+.wn-declared{stroke-dasharray:4 3}
+.wn-tie{stroke:var(--wn-secondary,#5B5853);stroke-width:1;fill:none}
+.wn-tie-unestablished{stroke-dasharray:6 3}
+.wn-sq{fill:var(--wn-paper,#F6F3EE);stroke:var(--wn-secondary,#5B5853);stroke-width:1}
+.wn-junction{fill:currentColor;stroke:none}
+.wn-arrow{stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.wn-noteval{stroke-dasharray:0.5 4}
+.wn-band{fill:var(--wn-tint,#EAE5DC)}
+.wn-point{fill:var(--wn-accent,#9A3B26)}
+.wn-ring{fill:var(--wn-paper,#F6F3EE);stroke:var(--wn-accent,#9A3B26);stroke-width:1.5}
+.wn-box{fill:var(--wn-paper,#F6F3EE);stroke:currentColor;stroke-width:1}
+.wn-assertion{stroke-dasharray:4 3}
+.wn-absent{stroke-dasharray:1 3}
+.wn-rule{stroke:var(--wn-line,#D4D0C9);stroke-width:1}
+.wn-bar{stroke:currentColor;stroke-width:2}
+</style>
+<defs><marker id="wn-c3-attribution-accepted-120b09-head" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible" markerUnits="strokeWidth"><path d="M0 0 L4 2 L0 4 Z" fill="currentColor" stroke="none"/></marker><marker id="wn-c3-attribution-accepted-120b09-head-open" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible" markerUnits="strokeWidth"><path d="M0 0 L4 2 L0 4 Z" style="fill:var(--wn-paper,#F6F3EE);stroke:currentColor;stroke-width:0.9;stroke-dasharray:none"/></marker></defs>
+<rect x="24" y="59.0" width="536" height="194.0" class="wn-band"/>
+<line x1="275" y1="109.0" x2="275" y2="241.0" class="wn-line"/>
+<rect x="291" y="121.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="301" y="139.0" class="wn-mono wn-rec wn-ink">Decision at t20<tspan class="wn-sec"> · asserted</tspan></text>
+<rect x="291" y="161.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="301" y="179.0" class="wn-mono wn-rec wn-ink">Egress report at t30<tspan class="wn-sec"> · asserted</tspan></text>
+<rect x="291" y="201.0" width="243" height="28" class="wn-box wn-assertion"/>
+<text x="301" y="219.0" class="wn-mono wn-rec wn-ink">Report and perimeter<tspan class="wn-sec"> · asserted</tspan></text>
+<path d="M 534.0 135.0 L 963.0 135.0" class="wn-arrow" marker-end="url(#wn-c3-attribution-accepted-120b09-head)"/>
+<text x="960.0" y="127.0" class="wn-mono wn-label" text-anchor="end">supported · from run · P1 · Record content</text>
+<path d="M 534.0 166.0 L 574.0 166.0 L 574.0 165.0 L 963.0 165.0" class="wn-arrow" marker-end="url(#wn-c3-attribution-accepted-120b09-head)"/>
+<text x="960.0" y="157.0" class="wn-mono wn-label" text-anchor="end">supported · from run</text>
+<text x="960.0" y="181.0" class="wn-mono wn-label" text-anchor="end">P1 · Binding passes</text>
+<path d="M 534.0 206.0 L 586.0 206.0 L 586.0 207.0 L 963.0 207.0" class="wn-arrow" marker-end="url(#wn-c3-attribution-accepted-120b09-head)"/>
+<text x="960.0" y="199.0" class="wn-mono wn-label" text-anchor="end">supported · from core</text>
+<text x="960.0" y="223.0" class="wn-mono wn-label" text-anchor="end">P1, P2 · Attribution suffices</text>
+<text x="36.0" y="80.0" class="wn-mono wn-eyebrow" text-anchor="start">Constructed case</text>
+<text x="36.0" y="100.0" class="wn-mono wn-eyebrow" text-anchor="start">action</text>
+<text x="36" y="122.0" class="wn-mono wn-claim wn-ink"><tspan x="36" dy="0">Appraise release O1 at</tspan><tspan x="36" dy="18">service S</tspan></text>
+<text x="275.0" y="100.0" class="wn-mono wn-eyebrow" text-anchor="start">Service S / release to R · attributed</text>
+<text x="967.0" y="101.0" class="wn-mono wn-eyebrow" text-anchor="start">kind · audit</text>
+<text x="967.0" y="119.0" class="wn-mono wn-eyebrow" text-anchor="start">not ranked · no order of strength</text>
+<text x="967" y="139.0" class="wn-mono wn-claim wn-ink" data-claim="q1"><tspan x="967" dy="0">Allow was recorded for O1.</tspan></text>
+<text x="967" y="169.0" class="wn-mono wn-claim wn-ink" data-claim="q2"><tspan x="967" dy="0">Report names R and attempt 1.</tspan></text>
+<text x="967" y="211.0" class="wn-mono wn-claim wn-ink" data-claim="q3"><tspan x="967" dy="0">S released X to R on attempt 1.</tspan></text>
+<line x1="24" y1="273.0" x2="1247" y2="273.0" class="wn-rule"/>
+<text x="24.0" y="294.0" class="wn-mono wn-eyebrow" text-anchor="start">premises and scope</text>
+<text x="24.0" y="314.0" class="wn-mono wn-prem" text-anchor="start">Lab  evaluator · materials: Decision at t20, Egress report at t30, Report and perimeter · claims in scope: all drawn</text>
+<text x="24.0" y="330.0" class="wn-mono wn-prem" text-anchor="start">core WEXP appraisal · wexp-core-2 · profile wexp/interop/attest-wit-001/review-1 · target service:S/document:X/recipient:R/release:O1/attempt:1 · context</text>
+<text x="57.0" y="346.0" class="wn-mono wn-prem" text-anchor="start">attest-wit-001/attribution-suffices · full appraisal: proposal/evidence/comparison.json / C3-release</text>
+<text x="24.0" y="362.0" class="wn-mono wn-prem" text-anchor="start">run  report · Record inspection · proposal/records.json</text>
+<text x="24.0" y="378.0" class="wn-mono wn-prem" text-anchor="start">P1   The same constructed decision and report appear in C3 and C4. The report matches the target and describes release.</text>
+<text x="24.0" y="394.0" class="wn-mono wn-prem" text-anchor="start">P2   This context accepts attribution to service S for its egress report.</text>
+<text x="24.0" y="410.0" class="wn-mono wn-prem" text-anchor="start">—    not evaluated: Actual deployment, recipient entitlement, inbox receipt and observer independence.</text>
+<text x="24.0" y="426.0" class="wn-mono wn-prem" text-anchor="start">—    verdict · accept · “S released X to R on attempt 1.” · appraisal core · asserted (execution, {})</text>
+<text x="24.0" y="442.0" class="wn-mono wn-prem" text-anchor="start">—    no verdict stated for the other claims</text>
+</svg>

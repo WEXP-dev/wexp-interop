@@ -1,0 +1,290 @@
+[
+  {
+    "id": "D01",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D01",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D01",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D02",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D02",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D02",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D03",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D03",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D03",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D04",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D04",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D04",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D05",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D05",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D05",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D06",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D06",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D06",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D07",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D07",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D07",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D08",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "reported"
+  },
+  {
+    "id": "D08",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "eligible",
+    "record": "reported"
+  },
+  {
+    "id": "D08",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "reported"
+  },
+  {
+    "id": "D09",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D09",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D09",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D10",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D10",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D10",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "eligible",
+    "record": "unknown"
+  },
+  {
+    "id": "D11",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "reported"
+  },
+  {
+    "id": "D11",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "reported"
+  },
+  {
+    "id": "D11",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "reported"
+  },
+  {
+    "id": "D12",
+    "view": "intra",
+    "timing": "within",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D12",
+    "view": "passport",
+    "timing": "after",
+    "at_peer": "Attestation Result",
+    "gate": "withhold",
+    "record": "unknown"
+  },
+  {
+    "id": "D12",
+    "view": "background",
+    "timing": "after",
+    "at_peer": "Evidence",
+    "gate": "withhold",
+    "record": "unknown"
+  }
+]

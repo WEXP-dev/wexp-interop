@@ -6,7 +6,26 @@ What lets an auditor tell a permission check from a handoff to one recipient on 
 
 ## Review materials
 
-The preparation commit fixes the inputs and comparison rules. The completed review has a report, six diagrams, replay archive and run record alongside this page. The links to results are added with the observed outputs.
+[Report (PDF)](ATTEST-WIT-001-report.pdf) · [Six WN diagrams (PDF)](ATTEST-WIT-001-WN.pdf) · [Replay archive (ZIP)](ATTEST-WIT-001-replay.zip) · [Browse the files](replay) · [SHA-256](SHA256SUMS)
+
+The service can decide that a handoff is allowed and still stop before writing a file. In the controlled file test, B2 and B3 share that decision. Only B2 produced the target file. In C3 and C4 the report stays the same. Changing the required evidence about the recorder changes which conclusion the report supports.
+
+| Comparison | Observed result | Evidence |
+| --- | --- | --- |
+| Twelve document cases | Five eligible, seven withhold. Two cases include matching release reports, including one that conflicts with the rule. | [Paired observations](replay/results/delivery.json) |
+| Eight file trials | B2 and B8 matched the path and bytes. B6 and B7 produced the right bytes for a different attempt or recipient. | [Before and after inventories](replay/results/bench.json) |
+| Seven Core-02 inputs | Both appraisers matched all seven expected logical results. C3 and C6 received accept. The other five received downgrade. | [Full outputs](replay/proposal/evidence/comparison.json) |
+| Earlier synthetic pilot | 65 task results and six targeted controls matched. Closed-set completeness is conditional on a supplied universe. | [Pilot results](replay/pilot/node-output.json) |
+
+### Read C3 and C4 together
+
+The first two arrows describe record contents. In [C3](replay/wn/C3.svg) the evaluation context accepts attribution to service S. In [C4](replay/wn/C4.svg) it requires attested placement and control. The first two findings survive. Only the third arrow loses support, with `E_BOUNDARY_NOT_SUPPORTED`. The slash does not refute the release claim. See [the six sources and diagrams](replay/wn) or open `wn/index.html` after extracting the ZIP.
+
+### Reproduce the review
+
+With Python 3.11 or later, run `python3 -B verify.py` inside the extracted ZIP directory. In a checkout, run `python3 -B verify_distribution.py` from this review directory to include archive and document checks. Add `--node` for the original Node evaluator on the public pilot fixtures. These offline commands compare the **saved** Core results. For a fresh run of both engines and a fresh extraction of the seven sources, follow the [full instructions](replay/README.md).
+
+The [preparation commit](https://github.com/WEXP-dev/wexp-interop/commit/c66d764741bc20128315f57fb3158bd8d865387b) precedes this public replay. The [run record](RUN.json) lists the environment, commands, logs and comparison with the earlier research copy. The complete Core comparison reproduced byte for byte. The pilot fixture outside the archive omits internal wrapper metadata. The test data and expectations are unchanged.
 
 ## What was tested
 

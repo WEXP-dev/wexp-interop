@@ -1,0 +1,183 @@
+{
+  "wn": "0.7",
+  "title": "A13  /  Closed set assumed",
+  "action": "Review the synthetic O1 file",
+  "evaluator": "Lab",
+  "kinds": [
+    "audit"
+  ],
+  "bands": [
+    {
+      "id": "lab",
+      "label": "Constructed case",
+      "boundaries": [
+        {
+          "id": "area",
+          "label": "Fixture inventory and set check",
+          "grounding": "not-evaluated",
+          "assertions": [
+            {
+              "id": "r1",
+              "label": "E1 appraisal at t10"
+            },
+            {
+              "id": "r2",
+              "label": "O1 invocation at t20"
+            },
+            {
+              "id": "r3",
+              "label": "O1 allow at t20"
+            },
+            {
+              "id": "r4",
+              "label": "O1 effect at t30"
+            },
+            {
+              "id": "r5",
+              "label": "Closed set, IDs matched"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "q1",
+      "text": "Q1  E1 appraised at t10",
+      "kind": "audit",
+      "rank": null
+    },
+    {
+      "id": "q2",
+      "text": "Q2  O1 invocation recorded at t20",
+      "kind": "audit",
+      "rank": null
+    },
+    {
+      "id": "q3",
+      "text": "Q3  Allow recorded for O1 at t20",
+      "kind": "audit",
+      "rank": null
+    },
+    {
+      "id": "q4",
+      "text": "Q4  O1 effect recorded at t30",
+      "kind": "audit",
+      "rank": null
+    },
+    {
+      "id": "q5",
+      "text": "Q5  O1 set complete at t20–30",
+      "kind": "audit",
+      "rank": null
+    }
+  ],
+  "premises": [
+    {
+      "id": "P1",
+      "text": "Inventory labels summarize the fixture. A hypothetical appraisal applies to E1 at t10 only."
+    },
+    {
+      "id": "P2",
+      "text": "The model assumes observer independence where an effect is recorded. Q4 checks only ID and time."
+    },
+    {
+      "id": "P3",
+      "text": "Q5 requires Q2–Q4, exact scope, assumed closure and identical required and observed ID sets. Q1 is separate."
+    }
+  ],
+  "arrows": [
+    {
+      "from": "r1",
+      "to": "q1",
+      "state": "supported",
+      "premises": [
+        "P1"
+      ],
+      "note": "At t10 only",
+      "reported_by": "run"
+    },
+    {
+      "from": "r2",
+      "to": "q2",
+      "state": "supported",
+      "premises": [
+        "P1"
+      ],
+      "note": "ID and time match",
+      "reported_by": "run"
+    },
+    {
+      "from": "r3",
+      "to": "q3",
+      "state": "supported",
+      "premises": [
+        "P1"
+      ],
+      "note": "Decision only",
+      "reported_by": "run"
+    },
+    {
+      "from": "r4",
+      "to": "q4",
+      "state": "supported",
+      "premises": [
+        "P1",
+        "P2"
+      ],
+      "note": "ID and time match",
+      "reported_by": "run"
+    },
+    {
+      "from": "r5",
+      "to": "q5",
+      "state": "supported",
+      "premises": [
+        "P1",
+        "P3"
+      ],
+      "note": "Conditional only",
+      "reported_by": "run"
+    }
+  ],
+  "reports": [
+    {
+      "id": "run",
+      "kind": "Pilot predicates",
+      "ref": "pilot/node-output.json / A13"
+    }
+  ],
+  "scope": {
+    "materials": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5"
+    ],
+    "claims": [
+      "q1",
+      "q2",
+      "q3",
+      "q4",
+      "q5"
+    ],
+    "not_evaluated": {
+      "items": [
+        "Hardware, TLS, actual authority, observer independence and real-world completeness."
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "boundary": "area",
+      "channels": [
+        "invocation",
+        "authority",
+        "effect"
+      ],
+      "interval": "ticks 20–30"
+    }
+  ]
+}
