@@ -1,0 +1,64 @@
+{
+  "study": "ATTEST-WIT-002",
+  "preparation_commit": "25dff875d8636554c4f7c3edc859f0ae6e7f55bc",
+  "preparation_tree": "dfc1ecdbd54e7884b4ed5d6199c49fb7b6fb19c8",
+  "started_utc": "2026-12-19T23:27:14.185317+00:00",
+  "live_system": "Linux",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "runs": [
+    {
+      "command": "python3 -B capture.py",
+      "python": "Python 3.12.16",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "12a5d6dfc7d1f1293aae79cacdac5cb56985a094645438eda80bcb13f97d28c7",
+      "expected_file": "forward.json"
+    },
+    {
+      "command": "python3 -B capture.py --reverse",
+      "python": "Python 3.12.16",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "b5be7513942ecbbc4543395825d50854991ed5d1e2fe01809628655270c01619",
+      "expected_file": "reverse.json"
+    },
+    {
+      "command": "python3 -B verify.py",
+      "python": "Python 3.12.16",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "9750050d09d0e81b2867b877a7ff85464d0820bf3644c8eeaf18b61037e1a97a",
+      "expected_file": "partitions.json"
+    },
+    {
+      "command": "/usr/bin/python3.13 -B capture.py",
+      "python": "Python 3.13.5",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "12a5d6dfc7d1f1293aae79cacdac5cb56985a094645438eda80bcb13f97d28c7",
+      "expected_file": "forward.json"
+    },
+    {
+      "command": "/usr/bin/python3.13 -B capture.py --reverse",
+      "python": "Python 3.13.5",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "b5be7513942ecbbc4543395825d50854991ed5d1e2fe01809628655270c01619",
+      "expected_file": "reverse.json"
+    },
+    {
+      "command": "/usr/bin/python3.13 -B verify.py",
+      "python": "Python 3.13.5",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "9750050d09d0e81b2867b877a7ff85464d0820bf3644c8eeaf18b61037e1a97a",
+      "expected_file": "partitions.json"
+    }
+  ],
+  "isolation": "Local processes on one host, fresh temporary directories. Network sockets disabled by the host launcher.",
+  "scope": "Direct kernel file event observations. No network, TLS, hardware attestation or external reproduction.",
+  "completed_utc": "2026-12-19T23:27:18.819624+00:00",
+  "differences_from_predictions": [],
+  "repeat": "Both capture files and all partitions agreed byte for byte across interpreter versions after within-trial cookie normalization."
+}
