@@ -15,6 +15,10 @@ historical; carrier verification adds no suite run or WEXP mapping.
 compares a permission check with an observed file handoff. It includes the report,
 six Witnessability Notation diagrams, a replay archive and seven Core-02 cases.
 
+[Which path released the document?](docs/reviews/attest-wit-002/README.md)
+shows how two different handoff histories yield identical files and separate
+counts by path and attempt. It includes Linux event captures and a replay.
+
 ## Experimental records
 
 | Experiment | Package | Recorded result | Scope |
