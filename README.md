@@ -22,10 +22,14 @@ counts by path and attempt. It includes Linux event captures and a replay.
 [Signing, conveyance, association and delivery attribution](docs/reviews/attest-wit-003/README.md)
 separates signing time, conveyance, explicit association and application-attempt attribution in a controlled synthetic study.
 
-[Did the missing record ever exist?](docs/reviews/attest-wit-004/README.md)
-compares eight synthetic file histories and shows why a complete search of retained
-records can leave production and delivery attribution unresolved.
-[Download the replay archive](docs/reviews/attest-wit-004/ATTEST-WIT-004-public-v1.zip).
+[Did the missing record ever exist?](docs/reviews/attest-wit-004-v1.1/README.md)
+compares eight synthetic histories. Seven searches of retained originals gave
+the same empty result. Version 1.1 corrects two boundary checks and preserves all
+eight case results.
+[Download v1.1](docs/reviews/attest-wit-004-v1.1/ATTEST-WIT-004-public-v1.1.zip) ·
+[Corrections](docs/reviews/attest-wit-004-v1.1/ERRATA.md) ·
+[Original v1](docs/reviews/attest-wit-004/README.md) ·
+[Download v1](docs/reviews/attest-wit-004/ATTEST-WIT-004-public-v1.zip).
 
 ## Experimental records
 

@@ -1,0 +1,102 @@
+{
+  "freeze_sha256": "afd9de4fb95255211c02c5a898d7c89a819a883c7b4d92d6dfe989e8161b9142",
+  "orders": {
+    "forward": {
+      "capture": {
+        "case_order": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8"
+        ],
+        "views": 16
+      },
+      "changed_predicates_vs_v1": {
+        "node": [
+          "N16",
+          "N20"
+        ],
+        "python": [
+          "N16",
+          "N20",
+          "N21",
+          "N22",
+          "N23",
+          "N24",
+          "N25",
+          "N26"
+        ]
+      },
+      "controls_checked": 26,
+      "matching_v1_control_objects": 14,
+      "matching_v1_files": [
+        "views.json",
+        "results.json",
+        "ground-truth.json",
+        "capture-ledger.json"
+      ],
+      "subprocess_exit": {
+        "appraise": 0,
+        "capture": 0,
+        "controls": 0,
+        "crosscheck": 0
+      }
+    },
+    "reverse": {
+      "capture": {
+        "case_order": [
+          "C8",
+          "C7",
+          "C6",
+          "C5",
+          "C4",
+          "C3",
+          "C2",
+          "C1"
+        ],
+        "views": 16
+      },
+      "changed_predicates_vs_v1": {
+        "node": [
+          "N16",
+          "N20"
+        ],
+        "python": [
+          "N16",
+          "N20",
+          "N21",
+          "N22",
+          "N23",
+          "N24",
+          "N25",
+          "N26"
+        ]
+      },
+      "controls_checked": 26,
+      "matching_v1_control_objects": 14,
+      "matching_v1_files": [
+        "views.json",
+        "results.json",
+        "ground-truth.json",
+        "capture-ledger.json"
+      ],
+      "subprocess_exit": {
+        "appraise": 0,
+        "capture": 0,
+        "controls": 0,
+        "crosscheck": 0
+      }
+    }
+  },
+  "pre_execution_commit": "0b979b1bc081c7a790075052fc12b6160a584d8c",
+  "revision": "1.1",
+  "runner": "python3 -B run_experiment.py OUTPUT",
+  "runner_exit": 0,
+  "scope": "First local run. Each checked subprocess returned zero. Capture summaries omit the local output directory. Changed predicates compare both versions on the new control inputs.",
+  "stderr": "",
+  "stdout": "verification.json"
+}
