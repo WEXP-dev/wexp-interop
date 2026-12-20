@@ -1,0 +1,347 @@
+{
+  "cases": [
+    {
+      "case_id": "C8",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "7836e1e5b0c49fecf900b88ff20fcb02dcf786561530623a71d4935677843c9b"
+        },
+        {
+          "action": "produce_retrospective",
+          "path": "S1/assertion.json",
+          "sha256": "4c707b235f27f54e3b1857969fb4e2e38492bf54230060c563c96384210c270e",
+          "tick": 75
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "dbc97cca70f8a25400d03d2bba40459f9f2e01c65a38a1d7bbf58d20701b539d"
+        }
+      ]
+    },
+    {
+      "case_id": "C7",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "produce_original",
+          "path": "S1/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "tick": 20
+        },
+        {
+          "action": "copy",
+          "path": "S2/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "source": "S1/original.json",
+          "tick": 22
+        },
+        {
+          "action": "delete",
+          "path": "S1/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "a4d74131c911fa57c99bec6b32ba5b6d9d08cae6bf846ba2a62dd6e8ee442a1d",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "81a19e3868cdd7814d8893b692210cb68747c700d9776060c78bcf93b92d4f0e"
+        },
+        {
+          "action": "release_copy",
+          "path": "S2/original.json",
+          "tick": 75
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "59b4eff4fddc53128bd35c0556bbd9f43a527769857afe0eb7ac3361d76edc0c"
+        }
+      ]
+    },
+    {
+      "case_id": "C6",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "ab72ec5b4899afaae416def8987c139a329c48a50eb7685f3b848fa381697b4d",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "12e40242f2d6f7996c3a4abf4b3d9da826ec68410eec822770c7f442113ae54a"
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "55c0d27920a0e9be9fcd3fbf19ae62ba9ef17b1a1756701f018d80fd6b00287d"
+        }
+      ]
+    },
+    {
+      "case_id": "C5",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "7836e1e5b0c49fecf900b88ff20fcb02dcf786561530623a71d4935677843c9b"
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "900f2d998ee25f3aa55c23face7ff9135b5496b6ee6f416d75de6522a3d6caa8"
+        }
+      ]
+    },
+    {
+      "case_id": "C4",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "produce_original",
+          "path": "S2/original.json",
+          "sha256": "ee04a22187c37149b4da695bb2fba4a02d483fd82bb5fa6c6ce64cbb9941481a",
+          "tick": 20
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "7836e1e5b0c49fecf900b88ff20fcb02dcf786561530623a71d4935677843c9b"
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "900f2d998ee25f3aa55c23face7ff9135b5496b6ee6f416d75de6522a3d6caa8"
+        }
+      ]
+    },
+    {
+      "case_id": "C3",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "produce_original",
+          "path": "S1/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "tick": 20
+        },
+        {
+          "action": "delete",
+          "path": "S1/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "a4d74131c911fa57c99bec6b32ba5b6d9d08cae6bf846ba2a62dd6e8ee442a1d",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "81a19e3868cdd7814d8893b692210cb68747c700d9776060c78bcf93b92d4f0e"
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "917c15e5a9d329f003fd4d7c82f047f922701efc34c049125c41b5a1893a52ec"
+        }
+      ]
+    },
+    {
+      "case_id": "C2",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "produce_original",
+          "path": "pending/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "tick": 20
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "a4d74131c911fa57c99bec6b32ba5b6d9d08cae6bf846ba2a62dd6e8ee442a1d",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "81a19e3868cdd7814d8893b692210cb68747c700d9776060c78bcf93b92d4f0e"
+        },
+        {
+          "action": "copy",
+          "path": "S1/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "source": "pending/original.json",
+          "tick": 75
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "8aad7484ff0f987b621e48576065dfc2ae94706c521d8797c1a089238efdfd0b"
+        }
+      ]
+    },
+    {
+      "case_id": "C1",
+      "events": [
+        {
+          "action": "write",
+          "path": "arrival.json",
+          "sha256": "42eabfb1c8b8ba49d2a761f25b18b372769e0b239b6893d168b67594838df9f7",
+          "tick": 20
+        },
+        {
+          "action": "produce_original",
+          "path": "S1/original.json",
+          "sha256": "60f212740d1b698326ded51062c9255372f5fcfb7b58f9421c79c5c0395539cf",
+          "tick": 20
+        },
+        {
+          "action": "write",
+          "path": "catalogue.json",
+          "sha256": "a4d74131c911fa57c99bec6b32ba5b6d9d08cae6bf846ba2a62dd6e8ee442a1d",
+          "tick": 25
+        },
+        {
+          "action": "write",
+          "path": "production-basis.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "tick": 40
+        },
+        {
+          "action": "snapshot",
+          "tick": 50,
+          "view_sha256": "3557f478303dbdcc4de493cd94414df7c827862b7afcf4424a01aecfbcaaa96f"
+        },
+        {
+          "action": "snapshot",
+          "tick": 90,
+          "view_sha256": "a442f764873180c755a0b878b5a8d537fef592d3fe265e0db1ff9cabc2dfd46c"
+        }
+      ]
+    }
+  ],
+  "order": [
+    "C8",
+    "C7",
+    "C6",
+    "C5",
+    "C4",
+    "C3",
+    "C2",
+    "C1"
+  ],
+  "python": "3.12.16",
+  "schema": "ATTEST-WIT-004-ledger-v1"
+}

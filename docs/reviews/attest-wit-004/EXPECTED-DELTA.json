@@ -1,0 +1,9 @@
+{
+  "comparison": "Compare normalized views, results, controls, and ground truth for each order against the included reference bytes. Check both order-specific ledgers. Runtime version may differ. Capture runner paths are outside the comparison.",
+  "documentation": [
+    "Updated reader navigation and method description. Added source pins, comparison rule and checksums. Original design and programs preserved."
+  ],
+  "input_differences": [],
+  "reference_result_sha256": "eb65014cca8e9d7c4f30bfb11e96b5e29850025d3ccd81021af3af2e1c175edf",
+  "result_differences": []
+}
