@@ -1,0 +1,201 @@
+{
+  "cases": [
+    {
+      "arrival": "supported",
+      "attribution": "supported",
+      "available_original_count": 1,
+      "case_id": "C1",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "supported",
+      "available_original_count": 1,
+      "case_id": "C1",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C2",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "supported",
+      "available_original_count": 1,
+      "case_id": "C2",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C3",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C3",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C4",
+      "production": "undetermined",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C4",
+      "production": "undetermined",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C5",
+      "production": "undetermined",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C5",
+      "production": "undetermined",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C6",
+      "production": "bounded_nonproduction_under_assumptions",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C6",
+      "production": "bounded_nonproduction_under_assumptions",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C7",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "supported",
+      "available_original_count": 1,
+      "case_id": "C7",
+      "production": "produced_supported",
+      "retrospective_account_present": false,
+      "review": 2
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C8",
+      "production": "undetermined",
+      "retrospective_account_present": false,
+      "review": 1
+    },
+    {
+      "arrival": "supported",
+      "attribution": "unresolved",
+      "available_original_count": 0,
+      "case_id": "C8",
+      "production": "undetermined",
+      "retrospective_account_present": true,
+      "review": 2
+    }
+  ],
+  "partitions": {
+    "full_view_r1": [
+      [
+        "C1"
+      ],
+      [
+        "C2",
+        "C3",
+        "C7"
+      ],
+      [
+        "C4",
+        "C5",
+        "C8"
+      ],
+      [
+        "C6"
+      ]
+    ],
+    "retained_original_query_r1": [
+      [
+        "C1"
+      ],
+      [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    ]
+  },
+  "schema": "ATTEST-WIT-004-results-v1",
+  "totals": {
+    "review_1": {
+      "arrival_supported": 8,
+      "attribution_supported": 1,
+      "bounded_nonproduction_under_assumptions": 1,
+      "produced_supported": 4,
+      "production_undetermined": 3,
+      "retrospective_accounts": 0
+    },
+    "review_2": {
+      "arrival_supported": 8,
+      "attribution_supported": 3,
+      "bounded_nonproduction_under_assumptions": 1,
+      "produced_supported": 4,
+      "production_undetermined": 3,
+      "retrospective_accounts": 1
+    }
+  }
+}

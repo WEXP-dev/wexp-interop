@@ -1,0 +1,70 @@
+{
+  "controls_per_run": 26,
+  "earlier_snapshots_preserved": 8,
+  "external_reproduction": false,
+  "false_supported_attributions": 0,
+  "forward_reverse_byte_equal": {
+    "controls.json": "c189307ce3742fcd2cf472938a4e63ea3a70d4286daa91411d0177ecb2a093d3",
+    "ground-truth.json": "749a5ebbc33824352fbab87a0a5c886c4ae73a280f7b746286e9be408793f8c4",
+    "results.json": "eb65014cca8e9d7c4f30bfb11e96b5e29850025d3ccd81021af3af2e1c175edf",
+    "views.json": "74a579b3dd90412147b9cd769d5b8000388150e9a1bf7ab9f9af42735cfbdc27"
+  },
+  "histories_per_run": 8,
+  "partitions": {
+    "full_view_r1": [
+      [
+        "C1"
+      ],
+      [
+        "C2",
+        "C3",
+        "C7"
+      ],
+      [
+        "C4",
+        "C5",
+        "C8"
+      ],
+      [
+        "C6"
+      ]
+    ],
+    "retained_original_query_r1": [
+      [
+        "C1"
+      ],
+      [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    ]
+  },
+  "runs": 2,
+  "schema": "ATTEST-WIT-004-verification-v1",
+  "separate_internal_checker": true,
+  "status": "PASS",
+  "totals_per_run": {
+    "review_1": {
+      "arrival_supported": 8,
+      "attribution_supported": 1,
+      "bounded_nonproduction_under_assumptions": 1,
+      "produced_supported": 4,
+      "production_undetermined": 3,
+      "retrospective_accounts": 0
+    },
+    "review_2": {
+      "arrival_supported": 8,
+      "attribution_supported": 3,
+      "bounded_nonproduction_under_assumptions": 1,
+      "produced_supported": 4,
+      "production_undetermined": 3,
+      "retrospective_accounts": 1
+    }
+  },
+  "views_per_run": 16
+}

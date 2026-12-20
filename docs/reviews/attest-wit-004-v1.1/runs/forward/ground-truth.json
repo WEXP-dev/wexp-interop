@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "P1_original_produced": true,
+      "P2_original_produced": false,
+      "actual_attempt": 1,
+      "case_id": "C1",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "3557f478303dbdcc4de493cd94414df7c827862b7afcf4424a01aecfbcaaa96f"
+    },
+    {
+      "P1_original_produced": true,
+      "P2_original_produced": false,
+      "actual_attempt": 1,
+      "case_id": "C2",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "81a19e3868cdd7814d8893b692210cb68747c700d9776060c78bcf93b92d4f0e"
+    },
+    {
+      "P1_original_produced": true,
+      "P2_original_produced": false,
+      "actual_attempt": 1,
+      "case_id": "C3",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "81a19e3868cdd7814d8893b692210cb68747c700d9776060c78bcf93b92d4f0e"
+    },
+    {
+      "P1_original_produced": false,
+      "P2_original_produced": true,
+      "actual_attempt": 1,
+      "case_id": "C4",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "7836e1e5b0c49fecf900b88ff20fcb02dcf786561530623a71d4935677843c9b"
+    },
+    {
+      "P1_original_produced": false,
+      "P2_original_produced": false,
+      "actual_attempt": 2,
+      "case_id": "C5",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "7836e1e5b0c49fecf900b88ff20fcb02dcf786561530623a71d4935677843c9b"
+    },
+    {
+      "P1_original_produced": false,
+      "P2_original_produced": false,
+      "actual_attempt": 2,
+      "case_id": "C6",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "12e40242f2d6f7996c3a4abf4b3d9da826ec68410eec822770c7f442113ae54a"
+    },
+    {
+      "P1_original_produced": true,
+      "P2_original_produced": false,
+      "actual_attempt": 1,
+      "case_id": "C7",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "81a19e3868cdd7814d8893b692210cb68747c700d9776060c78bcf93b92d4f0e"
+    },
+    {
+      "P1_original_produced": false,
+      "P2_original_produced": false,
+      "actual_attempt": 2,
+      "case_id": "C8",
+      "earlier_snapshot_preserved": true,
+      "original_snapshot_sha256": "7836e1e5b0c49fecf900b88ff20fcb02dcf786561530623a71d4935677843c9b"
+    }
+  ],
+  "schema": "ATTEST-WIT-004-truth-v1"
+}

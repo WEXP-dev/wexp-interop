@@ -1,0 +1,1559 @@
+{
+  "controls": [
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N01-query-alone",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N02-catalogue-is-not-binding",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "original-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N03-received-after-cutoff",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "original-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [
+          {
+            "available_tick": 75,
+            "record": {
+              "allocation_scope": "epoch-1",
+              "attempt": 1,
+              "boundary": "B1",
+              "created_tick": 20,
+              "document": "doc-1",
+              "observed_tick": 20,
+              "path": "A",
+              "producer": "P1",
+              "recipient": "recipient-1",
+              "record_id": "original-1",
+              "record_type": "handoff-binding"
+            },
+            "source": "S1"
+          }
+        ],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [
+            {
+              "record_id": "original-1"
+            }
+          ],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N04-new-retrospective-account",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 90,
+        "items": [
+          {
+            "available_tick": 75,
+            "record": {
+              "allocation_scope": "epoch-1",
+              "attempt": 1,
+              "boundary": "B1",
+              "created_tick": 75,
+              "document": "doc-1",
+              "observed_tick": 20,
+              "path": "A",
+              "producer": "P1",
+              "recipient": "recipient-1",
+              "record_id": "retrospective-1",
+              "record_type": "retrospective-assertion"
+            },
+            "source": "S1"
+          }
+        ],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N05-wrong-allocation-scope",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "original-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [
+          {
+            "available_tick": 20,
+            "record": {
+              "allocation_scope": "epoch-2",
+              "attempt": 1,
+              "boundary": "B1",
+              "created_tick": 20,
+              "document": "doc-1",
+              "observed_tick": 20,
+              "path": "A",
+              "producer": "P1",
+              "recipient": "recipient-1",
+              "record_id": "original-1",
+              "record_type": "handoff-binding"
+            },
+            "source": "S1"
+          }
+        ],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [
+            {
+              "record_id": "original-1"
+            }
+          ],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N06-expectation-missing",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": false,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N07-wrong-producer",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P2",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N08-short-interval",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            21,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N09-capture-unestablished",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": false,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N10-preservation-unestablished",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": false,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N11-inventory-incomplete",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": false,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N12-query-incomplete",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": false,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N13-production-inventory-nonempty",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [
+            "original-1"
+          ],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N14-basis-after-cutoff",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 75,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N15-monitor-tick-29",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 29,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N16-monitor-tick-30",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 30,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "bounded_nonproduction_under_assumptions",
+      "expected": "bounded_nonproduction_under_assumptions",
+      "id": "N17-monitor-tick-31",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 31,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "bounded_nonproduction_under_assumptions",
+      "expected": "bounded_nonproduction_under_assumptions",
+      "id": "N18-monitor-tick-50",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 50,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N19-monitor-tick-51",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 51,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            30
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N20-wider-monitor-end",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": {
+          "assumptions": [
+            "lab_monitor_complete_and_trusted",
+            "all_P1_production_in_scope_observed"
+          ],
+          "available_tick": 40,
+          "boundary": "B1",
+          "capture_effective": true,
+          "expectation_established": true,
+          "interval": [
+            10,
+            40
+          ],
+          "inventory_complete": true,
+          "preservation_established": true,
+          "produced_record_ids": [],
+          "producer": "P1",
+          "record_type": "handoff-binding",
+          "source": "S1"
+        },
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N21-original-id-missing",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "original-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [
+          {
+            "available_tick": 20,
+            "record": {
+              "allocation_scope": "epoch-1",
+              "attempt": 1,
+              "boundary": "B1",
+              "created_tick": 20,
+              "document": "doc-1",
+              "observed_tick": 20,
+              "path": "A",
+              "producer": "P1",
+              "recipient": "recipient-1",
+              "record_type": "handoff-binding"
+            },
+            "source": "S1"
+          }
+        ],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [
+            {
+              "record_id": "original-1"
+            }
+          ],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N22-original-id-empty",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "original-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [
+          {
+            "available_tick": 20,
+            "record": {
+              "allocation_scope": "epoch-1",
+              "attempt": 1,
+              "boundary": "B1",
+              "created_tick": 20,
+              "document": "doc-1",
+              "observed_tick": 20,
+              "path": "A",
+              "producer": "P1",
+              "recipient": "recipient-1",
+              "record_id": "",
+              "record_type": "handoff-binding"
+            },
+            "source": "S1"
+          }
+        ],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [
+            {
+              "record_id": "original-1"
+            }
+          ],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "id": "N23-original-id-numeric",
+      "passed": true,
+      "predicate": "attribution",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "original-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [
+          {
+            "available_tick": 20,
+            "record": {
+              "allocation_scope": "epoch-1",
+              "attempt": 1,
+              "boundary": "B1",
+              "created_tick": 20,
+              "document": "doc-1",
+              "observed_tick": 20,
+              "path": "A",
+              "producer": "P1",
+              "recipient": "recipient-1",
+              "record_id": 7,
+              "record_type": "handoff-binding"
+            },
+            "source": "S1"
+          }
+        ],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [
+            {
+              "record_id": "original-1"
+            }
+          ],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N24-catalogue-id-missing",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N25-catalogue-id-empty",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": "",
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    },
+    {
+      "actual": "undetermined",
+      "expected": "undetermined",
+      "id": "N26-catalogue-id-numeric",
+      "passed": true,
+      "predicate": "production",
+      "view": {
+        "arrival": {
+          "available_tick": 20,
+          "boundary": "B1",
+          "document": "doc-1",
+          "event_tick": 20,
+          "recipient": "recipient-1"
+        },
+        "catalogue": [
+          {
+            "available_tick": 25,
+            "boundary": "B1",
+            "created_tick": 20,
+            "document": "doc-1",
+            "producer": "P1",
+            "recipient": "recipient-1",
+            "record_id": 7,
+            "record_type": "handoff-binding"
+          }
+        ],
+        "cutoff": 50,
+        "items": [],
+        "production_basis": null,
+        "query": {
+          "complete": true,
+          "record_type": "handoff-binding",
+          "retained_originals": [],
+          "source": "S1"
+        },
+        "schema": "ATTEST-WIT-004-view-v1",
+        "task": {
+          "allocation_scope": "epoch-1",
+          "attempt": 1,
+          "boundary": "B1",
+          "document": "doc-1",
+          "interval": [
+            10,
+            30
+          ],
+          "path": "A",
+          "producer": "P1",
+          "recipient": "recipient-1"
+        }
+      }
+    }
+  ],
+  "passed": 26,
+  "schema": "ATTEST-WIT-004-controls-v1",
+  "total": 26
+}

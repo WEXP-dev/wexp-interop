@@ -1,0 +1,69 @@
+{
+  "schema": "ATTEST-WIT-004-internal-crosscheck-v1",
+  "status": "PASS",
+  "assurance": "Separately implemented internal checker; same team/operator; not external reproduction or an independent witness.",
+  "checked_rows": 16,
+  "inputs": {
+    "views_sha256": "74a579b3dd90412147b9cd769d5b8000388150e9a1bf7ab9f9af42735cfbdc27",
+    "results_sha256": "eb65014cca8e9d7c4f30bfb11e96b5e29850025d3ccd81021af3af2e1c175edf",
+    "controls_sha256": "c189307ce3742fcd2cf472938a4e63ea3a70d4286daa91411d0177ecb2a093d3"
+  },
+  "partitions": {
+    "retained_original_query_r1": [
+      [
+        "C1"
+      ],
+      [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    ],
+    "full_view_r1": [
+      [
+        "C1"
+      ],
+      [
+        "C2",
+        "C3",
+        "C7"
+      ],
+      [
+        "C4",
+        "C5",
+        "C8"
+      ],
+      [
+        "C6"
+      ]
+    ]
+  },
+  "totals": {
+    "review_1": {
+      "arrival_supported": 8,
+      "attribution_supported": 1,
+      "produced_supported": 4,
+      "bounded_nonproduction_under_assumptions": 1,
+      "production_undetermined": 3,
+      "retrospective_accounts": 0
+    },
+    "review_2": {
+      "arrival_supported": 8,
+      "attribution_supported": 3,
+      "produced_supported": 4,
+      "bounded_nonproduction_under_assumptions": 1,
+      "production_undetermined": 3,
+      "retrospective_accounts": 1
+    }
+  },
+  "controls": {
+    "checked": 26,
+    "matching": 26,
+    "status": "PASS"
+  },
+  "differences": []
+}
