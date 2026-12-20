@@ -1,0 +1,6 @@
+{
+  "case_time": "logical ticks",
+  "node": "v24.24.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16"
+}

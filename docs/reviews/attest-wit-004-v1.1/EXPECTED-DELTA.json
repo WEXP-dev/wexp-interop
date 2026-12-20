@@ -1,0 +1,108 @@
+{
+  "changed_run_files": [
+    "controls.json",
+    "crosscheck.json",
+    "verification.json"
+  ],
+  "controls_per_order": 26,
+  "expected_case_result_changes": [],
+  "expected_v1_to_v1_1_changes_on_added_inputs": {
+    "node": [
+      "N16",
+      "N20"
+    ],
+    "python": [
+      "N16",
+      "N20",
+      "N21",
+      "N22",
+      "N23",
+      "N24",
+      "N25",
+      "N26"
+    ]
+  },
+  "histories_changed": [],
+  "identical_to_v1_by_order": [
+    "views.json",
+    "results.json",
+    "ground-truth.json",
+    "capture-ledger.json"
+  ],
+  "layout": {
+    "archive_contains": [
+      "ENVIRONMENT.json",
+      "ERRATA.md",
+      "EXPECTED-DELTA.json",
+      "FREEZE.sha256",
+      "INTERFACE.md",
+      "PLAN.md",
+      "README.md",
+      "REPORT.md",
+      "SOURCE-PINS.json",
+      "appraise.py",
+      "capture.py",
+      "controls.py",
+      "crosscheck.mjs",
+      "run_experiment.py",
+      "runs/execution.json",
+      "runs/forward/capture-ledger.json",
+      "runs/forward/controls.json",
+      "runs/forward/crosscheck.json",
+      "runs/forward/ground-truth.json",
+      "runs/forward/results.json",
+      "runs/forward/views.json",
+      "runs/reverse/capture-ledger.json",
+      "runs/reverse/controls.json",
+      "runs/reverse/crosscheck.json",
+      "runs/reverse/ground-truth.json",
+      "runs/reverse/results.json",
+      "runs/reverse/views.json",
+      "runs/verification.json",
+      "SHA256SUMS"
+    ],
+    "archive_root": "ATTEST-WIT-004-v1.1/",
+    "navigation_only": "Repository README.md",
+    "outside_archive": [
+      "ATTEST-WIT-004-public-v1.1.zip",
+      "ATTEST-WIT-004-public-v1.1.zip.sha256"
+    ],
+    "sha256sums_covers": [
+      "ENVIRONMENT.json",
+      "ERRATA.md",
+      "EXPECTED-DELTA.json",
+      "FREEZE.sha256",
+      "INTERFACE.md",
+      "PLAN.md",
+      "README.md",
+      "REPORT.md",
+      "SOURCE-PINS.json",
+      "appraise.py",
+      "capture.py",
+      "controls.py",
+      "crosscheck.mjs",
+      "run_experiment.py",
+      "runs/execution.json",
+      "runs/forward/capture-ledger.json",
+      "runs/forward/controls.json",
+      "runs/forward/crosscheck.json",
+      "runs/forward/ground-truth.json",
+      "runs/forward/results.json",
+      "runs/forward/views.json",
+      "runs/reverse/capture-ledger.json",
+      "runs/reverse/controls.json",
+      "runs/reverse/crosscheck.json",
+      "runs/reverse/ground-truth.json",
+      "runs/reverse/results.json",
+      "runs/reverse/views.json",
+      "runs/verification.json"
+    ],
+    "under": "docs/reviews/attest-wit-004-v1.1"
+  },
+  "ledger_condition": "Compare with the same Python version or omit only the ledger python field.",
+  "new_controls": "N15-N26, as specified in PLAN.md",
+  "new_run_file": "execution.json",
+  "reference_result_sha256": "eb65014cca8e9d7c4f30bfb11e96b5e29850025d3ccd81021af3af2e1c175edf",
+  "revision": "1.1",
+  "unchanged_control_ids": "N01-N14, including views, expectations and actual predicates"
+}
