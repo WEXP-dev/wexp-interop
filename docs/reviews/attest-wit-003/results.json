@@ -1,0 +1,205 @@
+{
+  "carrier_and_reviews": {
+    "during / supported / supported": 4,
+    "during / unresolved / supported": 4,
+    "during / unresolved / unresolved": 4,
+    "post / supported / supported": 8,
+    "post / unresolved / supported": 6,
+    "post / unresolved / unresolved": 6
+  },
+  "conditions": [
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "before",
+      "review1": "supported",
+      "review2": "supported",
+      "sign": "during",
+      "via": "during"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "late",
+      "review1": "unresolved",
+      "review2": "supported",
+      "sign": "during",
+      "via": "during"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "none",
+      "review1": "unresolved",
+      "review2": "unresolved",
+      "sign": "during",
+      "via": "during"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "before",
+      "review1": "supported",
+      "review2": "supported",
+      "sign": "during",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "late",
+      "review1": "unresolved",
+      "review2": "supported",
+      "sign": "during",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "none",
+      "review1": "unresolved",
+      "review2": "unresolved",
+      "sign": "during",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "before",
+      "review1": "supported",
+      "review2": "supported",
+      "sign": "post",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "direct",
+      "review1": "supported",
+      "review2": "supported",
+      "sign": "post",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "late",
+      "review1": "unresolved",
+      "review2": "supported",
+      "sign": "post",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "none",
+      "review1": "unresolved",
+      "review2": "unresolved",
+      "sign": "post",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "before",
+      "review1": "supported",
+      "review2": "supported",
+      "sign": "pre",
+      "via": "during"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "late",
+      "review1": "unresolved",
+      "review2": "supported",
+      "sign": "pre",
+      "via": "during"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "none",
+      "review1": "unresolved",
+      "review2": "unresolved",
+      "sign": "pre",
+      "via": "during"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "before",
+      "review1": "supported",
+      "review2": "supported",
+      "sign": "pre",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "late",
+      "review1": "unresolved",
+      "review2": "supported",
+      "sign": "pre",
+      "via": "post"
+    },
+    {
+      "channels": 2,
+      "distinct_linked": true,
+      "matched_unlinked": true,
+      "mode": "none",
+      "review1": "unresolved",
+      "review2": "unresolved",
+      "sign": "pre",
+      "via": "post"
+    }
+  ],
+  "controls": {
+    "after late receipt": "supported",
+    "before late receipt": "unresolved",
+    "different client observation": "conflict",
+    "direct record without TLS observation": "unresolved",
+    "no client TLS observation": "unresolved",
+    "no disclosed association": "unresolved",
+    "no observed statement": "unresolved",
+    "post-handshake delivery alone": "unresolved",
+    "reference for other channel": "conflict",
+    "reference to a different signed object": "conflict"
+  },
+  "distinct_connections": 32,
+  "plain_statement_schedules": [
+    "during/during",
+    "during/post",
+    "post/post",
+    "pre/during",
+    "pre/post"
+  ],
+  "review_transitions": {
+    "supported / supported": 12,
+    "unresolved / supported": 10,
+    "unresolved / unresolved": 10
+  },
+  "signing_and_carrier": {
+    "during / during": 6,
+    "during / post": 6,
+    "post / post": 8,
+    "pre / during": 6,
+    "pre / post": 6
+  },
+  "study": "ATTEST-WIT-003"
+}

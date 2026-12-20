@@ -19,6 +19,9 @@ six Witnessability Notation diagrams, a replay archive and seven Core-02 cases.
 shows how two different handoff histories yield identical files and separate
 counts by path and attempt. It includes Linux event captures and a replay.
 
+[Signing, conveyance, association and delivery attribution](docs/reviews/attest-wit-003/README.md)
+separates signing time, conveyance, explicit association and application-attempt attribution in a controlled synthetic study.
+
 ## Experimental records
 
 | Experiment | Package | Recorded result | Scope |

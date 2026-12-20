@@ -1,0 +1,87 @@
+{
+  "node": "v24.24.0",
+  "captures": [
+    {
+      "file": "forward.json",
+      "connections": 32,
+      "verified": 52,
+      "statements": 32,
+      "references": 20,
+      "direct": 2,
+      "plain_statement": "e0938f368b4cd59881c13a72f223116944f4f3bc82842a8f968a629dc7e1556d",
+      "signing_phases_among_plain_post": [
+        6,
+        6,
+        6
+      ],
+      "associated_at_reviews": [
+        12,
+        22
+      ],
+      "pairs_with_both_associations": 11,
+      "equal_without_pairing": 16,
+      "distinct_with_pairing": 16,
+      "direct_case": {
+        "reduced": [
+          "7a72bd0671f46347e6e9888cb8f58fc124b6a0ad513894c9c6dcd9bd8c94f59a",
+          "7a72bd0671f46347e6e9888cb8f58fc124b6a0ad513894c9c6dcd9bd8c94f59a"
+        ],
+        "full": [
+          "85f7fcd5a7c2f8219f5adc8ca585327fc9c177d4b1f9b0d6ef2d0ab807da7f40",
+          "73534a25237a029242bcd0dcd7df7266f27a9522648f165aa79bd68fa7193732"
+        ],
+        "labels": [
+          [
+            "A1",
+            "B2"
+          ],
+          [
+            "A2",
+            "B1"
+          ]
+        ]
+      }
+    },
+    {
+      "file": "reverse.json",
+      "connections": 32,
+      "verified": 52,
+      "statements": 32,
+      "references": 20,
+      "direct": 2,
+      "plain_statement": "e353f569fe11c9177887454b1e5916662af454e1c9055926c51aac1366195ced",
+      "signing_phases_among_plain_post": [
+        6,
+        6,
+        6
+      ],
+      "associated_at_reviews": [
+        12,
+        22
+      ],
+      "pairs_with_both_associations": 11,
+      "equal_without_pairing": 16,
+      "distinct_with_pairing": 16,
+      "direct_case": {
+        "reduced": [
+          "74821401214e2cbf9a1b2ee922186cb345bc8e5e2f7c009b5850d0d3eb08f40e",
+          "74821401214e2cbf9a1b2ee922186cb345bc8e5e2f7c009b5850d0d3eb08f40e"
+        ],
+        "full": [
+          "0246b3e726d58c15bdb3521daa329e48b825fa621bd44dc017c10961892af1b0",
+          "3346e650b5ba851f3639add3424b9262689d4c47211684b47e8e8a52b81134a9"
+        ],
+        "labels": [
+          [
+            "A2",
+            "B1"
+          ],
+          [
+            "A1",
+            "B2"
+          ]
+        ]
+      }
+    }
+  ]
+}
