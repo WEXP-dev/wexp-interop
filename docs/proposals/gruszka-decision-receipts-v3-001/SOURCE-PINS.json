@@ -1,0 +1,79 @@
+{
+ "core02_xml": {
+  "bytes": 136043,
+  "name": "draft-sergeev-wexp-core",
+  "revision": "02",
+  "sha256": "de983051a1c6ea51ea9b7f965fe9eabf2d97af92ab2f074781bd44e3f99c8782",
+  "url": "https://www.ietf.org/archive/id/draft-sergeev-wexp-core-02.xml"
+ },
+ "core02_xml_sha256": "de983051a1c6ea51ea9b7f965fe9eabf2d97af92ab2f074781bd44e3f99c8782",
+ "external_files": [],
+ "historical_internet_drafts": [
+  {
+   "bytes": 184834,
+   "name": "draft-gruszka-audit-decision-receipts",
+   "revision": "11",
+   "sha256": "b37fab5601af97c23108afb1bb1043dc5902960cda64803296ace5c258038ac5",
+   "url": "https://www.ietf.org/archive/id/draft-gruszka-audit-decision-receipts-11.txt"
+  }
+ ],
+ "internet_drafts": [
+  {
+   "bytes": 158339,
+   "name": "draft-gruszka-audit-decision-receipts",
+   "revision": "12",
+   "sha256": "12482dd20ff0ba7203685a98520af322872e92fe337ed000359b1a3a5bb96499",
+   "url": "https://www.ietf.org/archive/id/draft-gruszka-audit-decision-receipts-12.txt"
+  },
+  {
+   "bytes": 143854,
+   "name": "draft-sergeev-wexp-core",
+   "revision": "02",
+   "sha256": "73f92a0d735acb4e77aa8ef907b2a695acf2b87073db0352459022398771da8b",
+   "url": "https://www.ietf.org/archive/id/draft-sergeev-wexp-core-02.txt"
+  }
+ ],
+ "interop_check_issue": 43,
+ "local_files": [],
+ "receipt_members": [
+  {
+   "bytes": 2689,
+   "path": "vectors/v3-decision.dsse.json",
+   "sha256": "4db9a5e6ec15fc407c0ec55ff1ff9c0e01ab33e52ce8c6f20a3c4a411d984332"
+  },
+  {
+   "bytes": 1189,
+   "path": "vectors/v3-outcome-good.dsse.json",
+   "sha256": "235e287380389d6ab9cd24ca03a779044f1a287e47068e11ae69c3be62bb2865"
+  },
+  {
+   "bytes": 1189,
+   "path": "vectors/v3-outcome-bad.dsse.json",
+   "sha256": "001a3bc2f239b7adda93f884a9e36e4ee3324da81c62fa1e819a11c87adb36af"
+  }
+ ],
+ "source_comparison_sha256": "27c66c550af2bd4e734af92ddf7ee4676692bd6e5d63220da69ab018fe3fd643",
+ "test_archives": {
+  "11": {
+   "bytes": 368979,
+   "role": "historical",
+   "sha256": "1e413b5b5885627a4c072752d3c753846f052e2038434d720bf09de8b48e225d",
+   "url": "https://signed-evidence.org/receipts/test-vectors/sha256-1e413b5b5885627a4c072752d3c753846f052e2038434d720bf09de8b48e225d/draft-gruszka-audit-decision-receipts-11-test-vectors.tar.gz"
+  },
+  "12": {
+   "bytes": 383886,
+   "role": "active",
+   "sha256": "baedffe6afc20c48ee8430ba57e76e73ac0d904cfde4a74ed416c979160c64d0",
+   "url": "https://signed-evidence.org/receipts/test-vectors/sha256-baedffe6afc20c48ee8430ba57e76e73ac0d904cfde4a74ed416c979160c64d0/draft-gruszka-audit-decision-receipts-12-test-vectors.tar.gz"
+  }
+ },
+ "track": "open",
+ "wexp_check": {
+  "commit": "63bde685c54fd6329f1217708d1c211b80c3712e",
+  "repository": "WEXP-dev/wexp-check"
+ },
+ "wexp_ref": {
+  "commit": "56289024c9ee748111f1f1d4f42728ffe04d8d69",
+  "repository": "WEXP-dev/wexp-ref"
+ }
+}
