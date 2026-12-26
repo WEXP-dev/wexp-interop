@@ -1,0 +1,43 @@
+{
+  "revision": "draft-gruszka-signed-evaluation-receipts-05",
+  "report": "https://github.com/b7n0de/proofbundle/issues/613",
+  "receiver": "https://github.com/WEXP-dev/signed-evaluation-receipts-checker/tree/879cf459193b73b46a68e2346a30a3c3f9566294",
+  "adapter_version": "1.0.0",
+  "adapter_manifest_sha256": "90e76336a57b972e4179e1806526646024831493239ca9fa7a299f75adf5ca17",
+  "comparison_version": "proofbundle 7.0.1",
+  "set_id": "ser-613-1",
+  "input_sha256": "80b72ebc0700fe69123aaabe6bf02c32250120de0dcbd1d485eb96a83ca4bb72",
+  "answers_jsonl_sha256": "ab83f74066e9bf07eb05e47ade6c55e5c32926964de7a8b20b33f1043d510c9c",
+  "answers_jsonl_bytes": 11323,
+  "comments": [
+    {
+      "url": "https://github.com/b7n0de/proofbundle/issues/613#issuecomment-8087050567",
+      "author": "b7n0de",
+      "created_utc": "2026-12-26T06:55:15Z",
+      "updated_utc": "2026-12-26T07:12:24Z",
+      "body_utf8_sha256": "e578fd6ac58fe0032a7e9fb40cf4a6fef383fbfa2eac8065ed04a11b907ba06e"
+    },
+    {
+      "url": "https://github.com/b7n0de/proofbundle/issues/613#issuecomment-8093322452",
+      "author": "MikhailSergeev369",
+      "created_utc": "2026-12-26T12:46:41Z",
+      "updated_utc": "2026-12-26T12:46:41Z",
+      "body_utf8_sha256": "bec9a2558aee6b88cae33cbf25ea0968069bae68933dd41abf2724b2d860ec04"
+    },
+    {
+      "url": "https://github.com/b7n0de/proofbundle/issues/613#issuecomment-8094993983",
+      "author": "b7n0de",
+      "created_utc": "2026-12-26T14:10:42Z",
+      "updated_utc": "2026-12-26T14:10:42Z",
+      "body_utf8_sha256": "7fbbc7b8fbc4e178f680bc207ff89af84fa33d63c1132c7cc87d555c7f13ac57"
+    }
+  ],
+  "digest_scope": "Raw UTF-8 GitHub comment body without an added newline. Answer hash covers the uncompressed JSONL.",
+  "report_sha256": "8f111d8546bb5d3dca237a5b3a66054cb41209484231c6740f395c17390f056f",
+  "input_url": "https://github.com/user-attachments/files/36858562/ser-613-1_challenge.txt",
+  "input_length_bytes": 288876,
+  "answer_archive_url": "https://github.com/user-attachments/files/36865399/answers.zip",
+  "answer_archive_sha256": "dafc20722f4e9c1b7629e3500c253da5999aa519f4230460bae5df36c7e55d70",
+  "known_expectations": "https://github.com/WEXP-dev/signed-evaluation-receipts-checker/blob/879cf459193b73b46a68e2346a30a3c3f9566294/docs/history/SER-05-experiment-2026-11-29.md",
+  "api_reproduction": "https://github.com/WEXP-dev/signed-evaluation-receipts-checker/blob/aa54c8cd115514f69cba07b623ff075845973c4d/docs/reproductions/2026-12-06.md"
+}
