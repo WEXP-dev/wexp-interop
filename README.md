@@ -31,6 +31,10 @@ eight case results.
 [Original v1](docs/reviews/attest-wit-004/README.md) ·
 [Download v1](docs/reviews/attest-wit-004/ATTEST-WIT-004-public-v1.zip).
 
+[SER -05 first-run comparison](docs/reviews/ser-05-challenge-001/README.md)
+records agreement on 66 published cases and 200 challenge inputs. It distinguishes
+the external API reproduction from the maintainer's comparison of submitted answers.
+
 ## Experimental records
 
 | Experiment | Package | Recorded result | Scope |
